@@ -1,0 +1,90 @@
+standard
+***Report Model: auto_created_cwc2 Device: DR1M90GEG484***
+
+Design Statistics
+#IO                       243   out of    201  120.90%
+  #input                  219
+  #output                  24
+  #inout                    0
+#lut                      537
+  #lut1                    68
+  #lut2                   260
+  #lut3                    10
+  #lut4                    57
+  #lut5                    55
+  #lut6                    87
+#reg                      755
+  #slice reg              755   out of 104960    0.72%
+  #pad reg                  0
+
+Utilization Statistics
+#slice*                   475   out of  52480    0.91%
+  #used ram                16
+    #dram lut               0
+    #shifter lut           16
+  #used logic             459
+    #with luts*           371
+    #with adder             0
+    #reg only*             88
+#f7mux                      0   out of  26240    0.00%
+#f8mux                      0   out of  13120    0.00%
+#eram                       2   out of    280    0.71%
+  #eram20k                  2
+  #fifo20k                  0
+#dsp                        0   out of    240    0.00%
+#pad                        0   out of    201    0.00%
+#pll                        0   out of      8    0.00%
+#gclk                       0   out of     32    0.00%
+#lclk                       0   out of     16    0.00%
+#sclk                       0   out of     72    0.00%
+#mlclk                      0   out of      8    0.00%
+#ioclk                      0   out of      8    0.00%
+
+* Note! The LUT and Slice count after Optimize-Gate is not the final value, Run Optimize-place for a more realistic count.
+
+Report Hierarchy Area:
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+|Instance                                                    |Module                 |logic lut |ripple  |seq     |eram    |dsp     |dram lut |shifter lut |f7mux   |f8mux   |pll     |adc    |soc     |
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+|top                                                         |auto_created_cwc2      |371       |0       |755     |2       |0       |0        |16          |0       |0       |0       |0      |0       |
+|  wrapper_cwc_top                                           |top_cwc_hub            |371       |0       |755     |2       |0       |0        |16          |0       |0       |0       |0      |0       |
+|    U_cwc                                                   |anlogic01_cwc          |367       |0       |663     |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|      TRIG_ONLY_MODE$U_emb_ctrl                             |anlogic04_cwc_emb_ctrl |31        |0       |36      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|      U_cwc_bus_top                                         |anlogic02_cwc_bus_top  |198       |0       |396     |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        CWC_BUS_DETECTOR[0]$NON_BUS_DETECTOR$U_cwc_bus_det  |anlogic03_cwc_bus_det  |6         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        CWC_BUS_DETECTOR[10]$NON_BUS_DETECTOR$U_cwc_bus_det |anlogic03_cwc_bus_det  |6         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        CWC_BUS_DETECTOR[11]$NON_BUS_DETECTOR$U_cwc_bus_det |anlogic03_cwc_bus_det  |6         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        CWC_BUS_DETECTOR[12]$NON_BUS_DETECTOR$U_cwc_bus_det |anlogic03_cwc_bus_det  |6         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        CWC_BUS_DETECTOR[13]$NON_BUS_DETECTOR$U_cwc_bus_det |anlogic03_cwc_bus_det  |6         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        CWC_BUS_DETECTOR[14]$NON_BUS_DETECTOR$U_cwc_bus_det |anlogic03_cwc_bus_det  |6         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        CWC_BUS_DETECTOR[15]$NON_BUS_DETECTOR$U_cwc_bus_det |anlogic03_cwc_bus_det  |6         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        CWC_BUS_DETECTOR[16]$NON_BUS_DETECTOR$U_cwc_bus_det |anlogic03_cwc_bus_det  |6         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        CWC_BUS_DETECTOR[17]$NON_BUS_DETECTOR$U_cwc_bus_det |anlogic03_cwc_bus_det  |6         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        CWC_BUS_DETECTOR[18]$NON_BUS_DETECTOR$U_cwc_bus_det |anlogic03_cwc_bus_det  |6         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        CWC_BUS_DETECTOR[19]$NON_BUS_DETECTOR$U_cwc_bus_det |anlogic03_cwc_bus_det  |6         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        CWC_BUS_DETECTOR[1]$NON_BUS_DETECTOR$U_cwc_bus_det  |anlogic03_cwc_bus_det  |6         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        CWC_BUS_DETECTOR[20]$NON_BUS_DETECTOR$U_cwc_bus_det |anlogic03_cwc_bus_det  |6         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        CWC_BUS_DETECTOR[21]$NON_BUS_DETECTOR$U_cwc_bus_det |anlogic03_cwc_bus_det  |6         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        CWC_BUS_DETECTOR[22]$NON_BUS_DETECTOR$U_cwc_bus_det |anlogic03_cwc_bus_det  |6         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        CWC_BUS_DETECTOR[23]$NON_BUS_DETECTOR$U_cwc_bus_det |anlogic03_cwc_bus_det  |6         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        CWC_BUS_DETECTOR[24]$NON_BUS_DETECTOR$U_cwc_bus_det |anlogic03_cwc_bus_det  |6         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        CWC_BUS_DETECTOR[25]$NON_BUS_DETECTOR$U_cwc_bus_det |anlogic03_cwc_bus_det  |6         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        CWC_BUS_DETECTOR[26]$NON_BUS_DETECTOR$U_cwc_bus_det |anlogic03_cwc_bus_det  |6         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        CWC_BUS_DETECTOR[27]$NON_BUS_DETECTOR$U_cwc_bus_det |anlogic03_cwc_bus_det  |6         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        CWC_BUS_DETECTOR[28]$NON_BUS_DETECTOR$U_cwc_bus_det |anlogic03_cwc_bus_det  |6         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        CWC_BUS_DETECTOR[29]$NON_BUS_DETECTOR$U_cwc_bus_det |anlogic03_cwc_bus_det  |6         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        CWC_BUS_DETECTOR[2]$NON_BUS_DETECTOR$U_cwc_bus_det  |anlogic03_cwc_bus_det  |6         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        CWC_BUS_DETECTOR[30]$NON_BUS_DETECTOR$U_cwc_bus_det |anlogic03_cwc_bus_det  |6         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        CWC_BUS_DETECTOR[31]$NON_BUS_DETECTOR$U_cwc_bus_det |anlogic03_cwc_bus_det  |6         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        CWC_BUS_DETECTOR[32]$NON_BUS_DETECTOR$U_cwc_bus_det |anlogic03_cwc_bus_det  |6         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        CWC_BUS_DETECTOR[3]$NON_BUS_DETECTOR$U_cwc_bus_det  |anlogic03_cwc_bus_det  |6         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        CWC_BUS_DETECTOR[4]$NON_BUS_DETECTOR$U_cwc_bus_det  |anlogic03_cwc_bus_det  |6         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        CWC_BUS_DETECTOR[5]$NON_BUS_DETECTOR$U_cwc_bus_det  |anlogic03_cwc_bus_det  |6         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        CWC_BUS_DETECTOR[6]$NON_BUS_DETECTOR$U_cwc_bus_det  |anlogic03_cwc_bus_det  |6         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        CWC_BUS_DETECTOR[7]$NON_BUS_DETECTOR$U_cwc_bus_det  |anlogic03_cwc_bus_det  |6         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        CWC_BUS_DETECTOR[8]$NON_BUS_DETECTOR$U_cwc_bus_det  |anlogic03_cwc_bus_det  |6         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        CWC_BUS_DETECTOR[9]$NON_BUS_DETECTOR$U_cwc_bus_det  |anlogic03_cwc_bus_det  |6         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|    U_cwc_ram                                               |anlogic05_cwc_ram      |1         |0       |0       |2       |0       |0        |0           |0       |0       |0       |0      |0       |
+|    status_pipe                                             |anlogic06_pipe         |1         |0       |17      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|    watch_pipe                                              |anlogic06_pipe         |0         |0       |71      |0       |0       |0        |16          |0       |0       |0       |0      |0       |
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+

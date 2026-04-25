@@ -1,0 +1,23 @@
+DATA_DEPTH_W : 8 : U : En :  : 2 : 256
+DATA_WIDTH_W : 8 : U : En :  : 1 : 256
+DATA_WIDTH_R : 8 : U : En : 1;;2;;4;;8;;16;;32 :  : 
+DATA_DEPTH_R : 8 : G : En :  :  : 
+READ_REG : 0 : G : En :  :  : 
+ASYNC : 0 : G : En :  :  : 
+None : 1 : U : En :  :  : 
+Load_Init_File : 0 : U : En :  :  : 
+ADDR_WIDTH_W : 3 : G : En :  :  : 
+ADDR_WIDTH_R : 3 : G : En :  :  : 
+INIT_FILE : NONE : G : En :  :  : 
+FILL_ALL : NONE : G : En :  :  : 
+Mif_File :  : U : Dis :  :  : 
+Fill_all_with_0 : 1 : U : Dis :  :  : 
+Fill_all_with_1 : 0 : U : Dis :  :  : 
+Enable : 0 : U : En :  :  : 
+Disable : 1 : U : En :  :  : 
+ASYNC_ASYNC : 0 : U : Dis :  :  : 
+ASYNC_SYNC : 1 : U : Dis :  :  : 
+Fill_Init_Val : 0 : U : En :  :  : 
+SF2 : 0 : G : En :  :  : 
+DR1P : 0 : G : En :  :  : 
+PH1P : 0 : G : En :  :  : 

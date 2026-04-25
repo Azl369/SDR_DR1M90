@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ipxact:root xmlns:xsi="http" xmlns:ipxact="http" xmlns:anlogic="http" xsi:schemaLocation="http">
+    <ipxact:compositeFile compositeFileTopName="design_0">
+        <ipxact:fileCollection>
+            <ipxact:file name="ip/design_0_ARM_Processor_System_0/design_0_ARM_Processor_System_0.xml">
+                <ipxact:instanceName>ARM_Processor_System_0</ipxact:instanceName>
+                <ipxact:customTool>use_ps</ipxact:customTool>
+            </ipxact:file>
+            <ipxact:file name="ip/design_0_Processor_System_Reset_0/design_0_Processor_System_Reset_0.xml">
+                <ipxact:instanceName>Processor_System_Reset_0</ipxact:instanceName>
+            </ipxact:file>
+            <ipxact:file name="ip/design_0_PLL_0/design_0_PLL_0.xml">
+                <ipxact:instanceName>PLL_0</ipxact:instanceName>
+            </ipxact:file>
+            <ipxact:file name="ip/design_0_AXI_Protocol_Converter_0/design_0_AXI_Protocol_Converter_0.xml">
+                <ipxact:instanceName>AXI_Protocol_Converter_0</ipxact:instanceName>
+            </ipxact:file>
+            <ipxact:file name="ip/design_0_axi_amm_bridge_v1_0_14_top_0/design_0_axi_amm_bridge_v1_0_14_top_0.xml">
+                <ipxact:instanceName>axi_amm_bridge_v1_0_14_top_0</ipxact:instanceName>
+                <ipxact:ipPath>E:/internal/dixinadc/project/RTL/axi_amm_bridge_v1_0_rfs.v</ipxact:ipPath>
+                <ipxact:customTool>use_rtl</ipxact:customTool>
+            </ipxact:file>
+            <ipxact:file name="ip/design_0_DRAM_0/design_0_DRAM_0.xml">
+                <ipxact:instanceName>DRAM_0</ipxact:instanceName>
+            </ipxact:file>
+        </ipxact:fileCollection>
+    </ipxact:compositeFile>
+</ipxact:root>

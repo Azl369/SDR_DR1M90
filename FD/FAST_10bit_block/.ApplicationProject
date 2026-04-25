@@ -1,0 +1,3 @@
+PROJECT_NAME=FAST_10bit_block
+BSP_NAME=sdr_bsp
+LANGUAGE_TYPE=C

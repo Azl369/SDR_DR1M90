@@ -1,0 +1,17 @@
+wrst; 1
+rrst; 1
+di; 1
+clk; 0
+clkw; 1
+clkr; 1
+we; 1
+re; 1
+dout; 1
+empty_flag; 1
+full_flag; 1
+fifo_wrpointer; 1
+fifo_rdpointer; 1
+ecc_sbiterr; 0
+ecc_dbiterr; 0
+aempty_flag; 0
+afull_flag; 0

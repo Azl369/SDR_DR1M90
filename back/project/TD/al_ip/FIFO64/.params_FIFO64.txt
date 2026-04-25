@@ -1,0 +1,19 @@
+ECC_ENCODE : DISABLE : U : En : DISABLE;;ENABLE :  : 
+ECC_DECODE : DISABLE : U : En : DISABLE;;ENABLE :  : 
+ADDR_WIDTH : 11 : U : En : 9;;10;;11;;12;;13;;14 : 9 : 14
+AEMPTY : 0 : U : En :  :  : 
+AFULL : 0 : U : En :  :  : 
+DATA_WIDTH : 64 : U : En :  : 1 : 80
+AE : 8 : U : Dis :  : 8 : 2040
+AF : 504 : U : Dis :  : 8 : 2040
+ASYNC_RESET_RELEASE : SYNC : U : En : SYNC;;ASYNC :  : 
+CLKMODE : ASYNC : U : En : SYNC;;ASYNC :  : 
+SSROVERCE : DISABLE : G : En :  :  : 
+OUTREG : 1 : U : En :  :  : 
+ECC_DEC : 0 : G : En :  :  : 
+COMMON_CLK : 0 : G : En :  :  : 
+DATA_WIDTH_Range : 1~80 : G : En :  :  : 
+Threshold_Range : 8~2040 : G : En :  :  : 
+SF2 : 0 : G : En :  :  : 
+DR1P : 0 : G : En :  :  : 
+PH1P : 0 : G : En :  :  : 

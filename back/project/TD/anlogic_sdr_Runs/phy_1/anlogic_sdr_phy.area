@@ -1,0 +1,247 @@
+standard
+***Report Model: FPGA_Z7020_TOP_PIN Device: DR1M90GEG484***
+
+Design Statistics
+#IO                        39   out of    201   19.40%
+  #input                   17
+  #output                  18
+  #inout                    4
+#lut6                    1180   out of  52480    2.25%
+#reg                     3740
+  #slice reg             3732   out of 104960    3.56%
+  #pad reg                  8
+
+Utilization Statistics
+#slice                   2259   out of  52480    4.30%
+  #used ram                40
+    #dram lut               0
+    #shifter lut           40
+  #used logic            2219
+    #with luts           1068
+    #with adder            72
+    #reg only            1079
+#feedthrough              233
+#f7mux                      0   out of  26240    0.00%
+#f8mux                      0   out of  13120    0.00%
+#eram                      19   out of    280    6.79%
+  #eram20k                  6
+  #fifo20k                 13
+#dsp                        0   out of    240    0.00%
+#soc                        1   out of      1  100.00%
+#pad                       55   out of    201   27.36%
+#pll                        2   out of      8   25.00%
+#gclk                       7   out of     32   21.88%
+#lclk                       0   out of     16    0.00%
+#sclk                      19   out of     72   26.39%
+#mlclk                      0   out of      8    0.00%
+#ioclk                      0   out of      8    0.00%
+
+
+Detailed IO Report
+
+        Name           Direction    Location    IOStandard    IOType    DriveStrength    PullType    PackReg    Diffresistor  
+      CTRL_OUT0          INPUT        P17        LVCMOS25      HRIO          N/A          PULLUP      NONE          NONE      
+      CTRL_OUT1          INPUT        P18        LVCMOS25      HRIO          N/A          PULLUP      NONE          NONE      
+      CTRL_OUT2          INPUT        J20        LVCMOS25      HRIO          N/A          PULLUP      NONE          NONE      
+      CTRL_OUT3          INPUT        K21        LVCMOS25      HRIO          N/A          PULLUP      NONE          NONE      
+      CTRL_OUT4          INPUT        N17        LVCMOS25      HRIO          N/A          PULLUP      NONE          NONE      
+      CTRL_OUT5          INPUT        N18        LVCMOS25      HRIO          N/A          PULLUP      NONE          NONE      
+      CTRL_OUT6          INPUT        E21        LVCMOS25      HRIO          N/A          PULLUP      NONE          NONE      
+      CTRL_OUT7          INPUT        D21        LVCMOS25      HRIO          N/A          PULLUP      NONE          NONE      
+     DATA_CLK_P          INPUT        P16         LVDS25       HRIO          N/A           NONE       NONE          100       
+    DATA_CLK_P(n)        INPUT        R16         LVDS25       HRIO          N/A           NONE       NONE          100       
+       RX_D0_P           INPUT        P20         LVDS25       HRIO          N/A           NONE       NONE          100       
+     RX_D0_P(n)          INPUT        P21         LVDS25       HRIO          N/A           NONE       NONE          100       
+       RX_D1_P           INPUT        R20         LVDS25       HRIO          N/A           NONE       NONE          100       
+     RX_D1_P(n)          INPUT        R21         LVDS25       HRIO          N/A           NONE       NONE          100       
+       RX_D2_P           INPUT        E19         LVDS25       HRIO          N/A           NONE       NONE          100       
+     RX_D2_P(n)          INPUT        E20         LVDS25       HRIO          N/A           NONE       NONE          100       
+       RX_D3_P           INPUT        M19         LVDS25       HRIO          N/A           NONE       NONE          100       
+     RX_D3_P(n)          INPUT        M20         LVDS25       HRIO          N/A           NONE       NONE          100       
+       RX_D4_P           INPUT        G19         LVDS25       HRIO          N/A           NONE       NONE          100       
+     RX_D4_P(n)          INPUT        F19         LVDS25       HRIO          N/A           NONE       NONE          100       
+       RX_D5_P           INPUT        D18         LVDS25       HRIO          N/A           NONE       NONE          100       
+     RX_D5_P(n)          INPUT        C19         LVDS25       HRIO          N/A           NONE       NONE          100       
+     RX_FRAME_P          INPUT        N19         LVDS25       HRIO          N/A           NONE       NONE          100       
+    RX_FRAME_P(n)        INPUT        N20         LVDS25       HRIO          N/A           NONE       NONE          100       
+       SYSCLK            INPUT        W17        LVCMOS25      HRIO          N/A          PULLUP      NONE          NONE      
+       CLK_OUT          OUTPUT        K19        LVCMOS25      HRIO           8            NONE       NONE          NONE      
+      CTRL_IN0          OUTPUT        J21        LVCMOS25      HRIO           8            NONE       NONE          NONE      
+      CTRL_IN1          OUTPUT        J22        LVCMOS25      HRIO           8            NONE       NONE          NONE      
+      CTRL_IN2          OUTPUT        M15        LVCMOS25      HRIO           8            NONE       NONE          NONE      
+      CTRL_IN3          OUTPUT        M16        LVCMOS25      HRIO           8            NONE       NONE          NONE      
+       ENABLE           OUTPUT        R19        LVCMOS25      HRIO           8            NONE       NONE          NONE      
+       EN_AGC           OUTPUT        L21        LVCMOS25      HRIO           8            NONE       NONE          NONE      
+       RESETB           OUTPUT        J18        LVCMOS25      HRIO           8            NONE       NONE          NONE      
+       SYNC_IN          OUTPUT        L22        LVCMOS25      HRIO           8            NONE       NONE          NONE      
+      S_FB_CLK          OUTPUT        H22         LVDS25       HRIO          N/A           NONE       DDRX1         NONE      
+     S_FB_CLK(n)        OUTPUT        G22         LVDS25       HRIO          N/A           NONE       NONE          NONE      
+     S_TX_PFRAME        OUTPUT        M21         LVDS25       HRIO          N/A           NONE       DDRX1         NONE      
+   S_TX_PFRAME(n)       OUTPUT        M22         LVDS25       HRIO          N/A           NONE       NONE          NONE      
+        TXNRX           OUTPUT        T19        LVCMOS25      HRIO           8            NONE       NONE          NONE      
+       TX_D0_P          OUTPUT        F21         LVDS25       HRIO          N/A           NONE       DDRX1         NONE      
+     TX_D0_P(n)         OUTPUT        F22         LVDS25       HRIO          N/A           NONE       NONE          NONE      
+       TX_D1_P          OUTPUT        R18         LVDS25       HRIO          N/A           NONE       DDRX1         NONE      
+     TX_D1_P(n)         OUTPUT        T18         LVDS25       HRIO          N/A           NONE       NONE          NONE      
+       TX_D2_P          OUTPUT        N22         LVDS25       HRIO          N/A           NONE       DDRX1         NONE      
+     TX_D2_P(n)         OUTPUT        P22         LVDS25       HRIO          N/A           NONE       NONE          NONE      
+       TX_D3_P          OUTPUT        G20         LVDS25       HRIO          N/A           NONE       DDRX1         NONE      
+     TX_D3_P(n)         OUTPUT        G21         LVDS25       HRIO          N/A           NONE       NONE          NONE      
+       TX_D4_P          OUTPUT        T16         LVDS25       HRIO          N/A           NONE       DDRX1         NONE      
+     TX_D4_P(n)         OUTPUT        T17         LVDS25       HRIO          N/A           NONE       NONE          NONE      
+       TX_D5_P          OUTPUT        H19         LVDS25       HRIO          N/A           NONE       DDRX1         NONE      
+     TX_D5_P(n)         OUTPUT        H20         LVDS25       HRIO          N/A           NONE       NONE          NONE      
+  SPI0_spi0_miso_io      INOUT        B22        LVCMOS25      HRIO           8           PULLUP      NONE          NONE      
+  SPI0_spi0_mosi_io      INOUT        B21        LVCMOS25      HRIO           8           PULLUP      NONE          NONE      
+  SPI0_spi0_sclk_io      INOUT        C22        LVCMOS25      HRIO           8           PULLUP      NONE          NONE      
+  SPI0_spi0_ss_0_io      INOUT        D22        LVCMOS25      HRIO           8           PULLUP      NONE          NONE      
+
+Report Clock Domain Luts:
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Index   |  Name                                                                                                                     |  Frequency   |  LUT As Logic   |  LUT As Shifter   |  LUT As Dram   |  BRAM   |  DSP
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  #1      |  CPU_ARM/design_0/ARM_Processor_System_0/ARM_Processor_System_4bef71d81efc_Inst/DR1_PHY_PROCESSOR_SYSTEM_Inst.GEN_PL_HP0  |  50MHz       |  0              |  0                |  0             |  7      |  0
+  #2      |  SYSCLK_50M                                                                                                               |  50MHz       |  1327           |  74               |  0             |  19     |  0
+  #3      |  config_inst.cwc_tck_o                                                                                                    |  10MHz       |  179            |  0                |  0             |  0      |  0
+  #4      |  config_inst.tck_i                                                                                                        |  10MHz       |  14             |  0                |  0             |  0      |  0
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Clock Resource Statistics
+Index     ClockNet                                            Type            DriverType         Driver                                                                      ClockFanout        GclkLocation
+#1        FPGA_TOP_U/SYS_CLK_U/clk0_buf                       UserGclk        pll                FPGA_TOP_U/SYS_CLK_U/dr1_phy_pll_5fae269c6054_Inst/u_DR1_PHY_PLL.clkc0      880                x79y59z0
+#2        auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/clka    InferredGclk    io                 SYSCLK_syn_4.di                                                             634                x79y59z2
+#3        cwc_jtck                                            InferredGclk    config             config_inst.cwc_tck_o                                                       566                x79y59z16
+#4        FPGA_TOP_U/S_DATA_CLK_D                             UserGclk        gclk               FPGA_TOP_U/LVDS_3489$DR1_LOGIC_BUFG_RX_CLK.clkout                           46                 x79y59z18
+#5        CPU_ARM/design_0/PLL_0/clk0_buf                     UserGclk        pll                CPU_ARM/design_0/PLL_0/dr1_phy_pll_63064c9f2a60_Inst/u_DR1_PHY_PLL.clkc0    28                 x79y59z1
+#6        DATA_CLK_P_dup_1                                    UserGclk        io                 DATA_CLK_P_syn_2.di                                                         0                  x79y59z17
+#7        FPGA_TOP_U/FPGA_Reg_U/S_reset_cnt[7]                UserGclk        lslice             FPGA_TOP_U/FPGA_Reg_U/S_reset_cnt_reg[7]_syn_2.oqa                          0                  x79y59z3
+
+Report Hierarchy Area:
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+|Instance                                                      |Module                            |logic lut |ripple  |seq     |eram    |dsp     |dram lut |shifter lut |f7mux   |f8mux   |pll     |adc    |soc     |
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+|top                                                           |FPGA_Z7020_TOP_PIN                |1068      |72      |3740    |19      |0       |0        |40          |0       |0       |2       |0      |1       |
+|  CPU_ARM                                                     |design_0_wrapper                  |18        |0       |42      |0       |0       |0        |0           |0       |0       |1       |0      |1       |
+|    design_0                                                  |design_0                          |18        |0       |42      |0       |0       |0        |0           |0       |0       |1       |0      |1       |
+|      ARM_Processor_System_0                                  |design_0_ARM_Processor_System_0   |0         |0       |0       |0       |0       |0        |0           |0       |0       |0       |0      |1       |
+|        ARM_Processor_System_4bef71d81efc_Inst                |ARM_Processor_System_4bef71d81efc |0         |0       |0       |0       |0       |0        |0           |0       |0       |0       |0      |1       |
+|      PLL_0                                                   |design_0_PLL_0                    |0         |0       |0       |0       |0       |0        |0           |0       |0       |1       |0      |0       |
+|        dr1_phy_pll_63064c9f2a60_Inst                         |dr1_phy_pll_63064c9f2a60          |0         |0       |0       |0       |0       |0        |0           |0       |0       |1       |0      |0       |
+|      Processor_System_Reset_0                                |design_0_Processor_System_Reset_0 |16        |0       |42      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        proc_sys_reset_a51ad0454263_Inst                      |proc_sys_reset_a51ad0454263       |16        |0       |42      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          u_sequence                                          |sequence_psr_a51ad0454263         |12        |0       |15      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|            u_upcnt_n                                         |upcnt_n_a51ad0454263              |6         |0       |6       |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          u_low_per_fun                                       |low_per_fun_a51ad0454263          |3         |0       |26      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|  FPGA_TOP_U                                                  |FPGA_TOP                          |91        |49      |258     |13      |0       |0        |0           |0       |0       |1       |0      |0       |
+|    ADC_Interface_U                                           |ADC_Interface                     |2         |0       |98      |9       |0       |0        |0           |0       |0       |0       |0      |0       |
+|      FIFO_50_U1                                              |DR1FIFO_50                        |0         |0       |0       |2       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        fifo_ddfbd3b28dad_Inst                                |fifo_ddfbd3b28dad                 |0         |0       |0       |2       |0       |0        |0           |0       |0       |0       |0      |0       |
+|      FIFO_64_U1                                              |FIFO64                            |0         |0       |0       |7       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        fifo_68aca6abbd78_Inst                                |fifo_68aca6abbd78                 |0         |0       |0       |7       |0       |0        |0           |0       |0       |0       |0      |0       |
+|    DAC_Interface_U                                           |DAC_Interface                     |18        |0       |51      |4       |0       |0        |0           |0       |0       |0       |0      |0       |
+|      FIFO_50_U0                                              |DR1FIFO_50                        |0         |0       |0       |2       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        fifo_ddfbd3b28dad_Inst                                |fifo_ddfbd3b28dad                 |0         |0       |0       |2       |0       |0        |0           |0       |0       |0       |0      |0       |
+|      FIFO_50_U1                                              |DR1FIFO_50                        |0         |0       |0       |2       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        fifo_ddfbd3b28dad_Inst                                |fifo_ddfbd3b28dad                 |0         |0       |0       |2       |0       |0        |0           |0       |0       |0       |0      |0       |
+|      u_fb_clk_en                                             |cdc_level_sync                    |3         |0       |5       |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|    FPGA_Reg_U                                                |FPGA_Reg                          |71        |49      |109     |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|    SYS_CLK_U                                                 |PLLF9F0D0P0_0                     |0         |0       |0       |0       |0       |0        |0           |0       |0       |1       |0      |0       |
+|      dr1_phy_pll_5fae269c6054_Inst                           |dr1_phy_pll_5fae269c6054          |0         |0       |0       |0       |0       |0        |0           |0       |0       |1       |0      |0       |
+|  auto_created_cwc1                                           |auto_created_cwc1                 |238       |4       |580     |3       |0       |0        |24          |0       |0       |0       |0      |0       |
+|    wrapper_cwc_top                                           |                                  |238       |4       |580     |3       |0       |0        |24          |0       |0       |0       |0      |0       |
+|      U_cwc                                                   |                                  |220       |4       |479     |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        TRIG_ONLY_MODE$U_emb_ctrl                             |                                  |21        |0       |35      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        U_cwc_bus_top                                         |                                  |145       |4       |268     |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          CWC_BUS_DETECTOR[0]$BUS_DETECTOR$U_cwc_bus_det      |                                  |27        |0       |55      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          CWC_BUS_DETECTOR[2]$BUS_DETECTOR$U_cwc_bus_det      |                                  |105       |4       |183     |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          CWC_BUS_DETECTOR[3]$NON_BUS_DETECTOR$U_cwc_bus_det  |                                  |7         |0       |16      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          CWC_BUS_DETECTOR[1]$NON_BUS_DETECTOR$U_cwc_bus_det  |                                  |6         |0       |14      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|      watch_pipe                                              |                                  |8         |0       |71      |0       |0       |0        |24          |0       |0       |0       |0      |0       |
+|      status_pipe                                             |                                  |8         |0       |26      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|      U_cwc_ram                                               |                                  |0         |0       |0       |3       |0       |0        |0           |0       |0       |0       |0      |0       |
+|  auto_created_cwc2                                           |auto_created_cwc2                 |358       |0       |755     |2       |0       |0        |16          |0       |0       |0       |0      |0       |
+|    wrapper_cwc_top                                           |                                  |358       |0       |755     |2       |0       |0        |16          |0       |0       |0       |0      |0       |
+|      U_cwc                                                   |                                  |337       |0       |666     |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        TRIG_ONLY_MODE$U_emb_ctrl                             |                                  |30        |0       |34      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        U_cwc_bus_top                                         |                                  |205       |0       |445     |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          CWC_BUS_DETECTOR[16]$NON_BUS_DETECTOR$U_cwc_bus_det |                                  |7         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          CWC_BUS_DETECTOR[0]$NON_BUS_DETECTOR$U_cwc_bus_det  |                                  |7         |0       |16      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          CWC_BUS_DETECTOR[17]$NON_BUS_DETECTOR$U_cwc_bus_det |                                  |5         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          CWC_BUS_DETECTOR[3]$NON_BUS_DETECTOR$U_cwc_bus_det  |                                  |7         |0       |16      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          CWC_BUS_DETECTOR[12]$NON_BUS_DETECTOR$U_cwc_bus_det |                                  |7         |0       |14      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          CWC_BUS_DETECTOR[1]$NON_BUS_DETECTOR$U_cwc_bus_det  |                                  |7         |0       |16      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          CWC_BUS_DETECTOR[20]$NON_BUS_DETECTOR$U_cwc_bus_det |                                  |7         |0       |14      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          CWC_BUS_DETECTOR[2]$NON_BUS_DETECTOR$U_cwc_bus_det  |                                  |5         |0       |10      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          CWC_BUS_DETECTOR[21]$NON_BUS_DETECTOR$U_cwc_bus_det |                                  |6         |0       |14      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          CWC_BUS_DETECTOR[10]$NON_BUS_DETECTOR$U_cwc_bus_det |                                  |6         |0       |14      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          CWC_BUS_DETECTOR[9]$NON_BUS_DETECTOR$U_cwc_bus_det  |                                  |6         |0       |14      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          CWC_BUS_DETECTOR[14]$NON_BUS_DETECTOR$U_cwc_bus_det |                                  |5         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          CWC_BUS_DETECTOR[11]$NON_BUS_DETECTOR$U_cwc_bus_det |                                  |7         |0       |14      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          CWC_BUS_DETECTOR[24]$NON_BUS_DETECTOR$U_cwc_bus_det |                                  |5         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          CWC_BUS_DETECTOR[29]$NON_BUS_DETECTOR$U_cwc_bus_det |                                  |7         |0       |14      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          CWC_BUS_DETECTOR[18]$NON_BUS_DETECTOR$U_cwc_bus_det |                                  |7         |0       |16      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          CWC_BUS_DETECTOR[28]$NON_BUS_DETECTOR$U_cwc_bus_det |                                  |7         |0       |16      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          CWC_BUS_DETECTOR[26]$NON_BUS_DETECTOR$U_cwc_bus_det |                                  |5         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          CWC_BUS_DETECTOR[27]$NON_BUS_DETECTOR$U_cwc_bus_det |                                  |6         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          CWC_BUS_DETECTOR[25]$NON_BUS_DETECTOR$U_cwc_bus_det |                                  |6         |0       |14      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          CWC_BUS_DETECTOR[30]$NON_BUS_DETECTOR$U_cwc_bus_det |                                  |8         |0       |16      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          CWC_BUS_DETECTOR[15]$NON_BUS_DETECTOR$U_cwc_bus_det |                                  |6         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          CWC_BUS_DETECTOR[5]$NON_BUS_DETECTOR$U_cwc_bus_det  |                                  |6         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          CWC_BUS_DETECTOR[4]$NON_BUS_DETECTOR$U_cwc_bus_det  |                                  |7         |0       |14      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          CWC_BUS_DETECTOR[13]$NON_BUS_DETECTOR$U_cwc_bus_det |                                  |6         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          CWC_BUS_DETECTOR[8]$NON_BUS_DETECTOR$U_cwc_bus_det  |                                  |6         |0       |13      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          CWC_BUS_DETECTOR[22]$NON_BUS_DETECTOR$U_cwc_bus_det |                                  |4         |0       |10      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          CWC_BUS_DETECTOR[19]$NON_BUS_DETECTOR$U_cwc_bus_det |                                  |6         |0       |14      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          CWC_BUS_DETECTOR[32]$NON_BUS_DETECTOR$U_cwc_bus_det |                                  |6         |0       |14      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          CWC_BUS_DETECTOR[7]$NON_BUS_DETECTOR$U_cwc_bus_det  |                                  |6         |0       |14      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          CWC_BUS_DETECTOR[23]$NON_BUS_DETECTOR$U_cwc_bus_det |                                  |7         |0       |14      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          CWC_BUS_DETECTOR[31]$NON_BUS_DETECTOR$U_cwc_bus_det |                                  |6         |0       |14      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          CWC_BUS_DETECTOR[6]$NON_BUS_DETECTOR$U_cwc_bus_det  |                                  |6         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|      U_cwc_ram                                               |                                  |0         |0       |0       |2       |0       |0        |0           |0       |0       |0       |0      |0       |
+|      watch_pipe                                              |                                  |18        |0       |62      |0       |0       |0        |16          |0       |0       |0       |0      |0       |
+|      status_pipe                                             |                                  |1         |0       |23      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|  auto_created_cwc4                                           |auto_created_cwc4                 |115       |0       |248     |1       |0       |0        |0           |0       |0       |0       |0      |0       |
+|    wrapper_cwc_top                                           |                                  |115       |0       |248     |1       |0       |0        |0           |0       |0       |0       |0      |0       |
+|      U_cwc                                                   |                                  |107       |0       |196     |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        U_cwc_bus_top                                         |                                  |31        |0       |67      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          CWC_BUS_DETECTOR[4]$NON_BUS_DETECTOR$U_cwc_bus_det  |                                  |6         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          CWC_BUS_DETECTOR[3]$NON_BUS_DETECTOR$U_cwc_bus_det  |                                  |7         |0       |16      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          CWC_BUS_DETECTOR[1]$NON_BUS_DETECTOR$U_cwc_bus_det  |                                  |6         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          CWC_BUS_DETECTOR[0]$NON_BUS_DETECTOR$U_cwc_bus_det  |                                  |6         |0       |14      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          CWC_BUS_DETECTOR[2]$NON_BUS_DETECTOR$U_cwc_bus_det  |                                  |6         |0       |13      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        TRIG_ONLY_MODE$U_emb_ctrl                             |                                  |21        |0       |34      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|      status_pipe                                             |                                  |1         |0       |13      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|      watch_pipe                                              |                                  |5         |0       |35      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|      U_cwc_ram                                               |                                  |0         |0       |0       |1       |0       |0        |0           |0       |0       |0       |0      |0       |
+|  debug_hub_top                                               |top_debug_hub                     |243       |0       |1829    |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|    U_0_handshake_sync_ctrl                                   |                                  |31        |0       |366     |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|      U_handshake_sync                                        |                                  |4         |0       |8       |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|    U_0_register                                              |                                  |66        |0       |366     |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|    U_1_handshake_sync_ctrl                                   |                                  |23        |0       |324     |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|      U_handshake_sync                                        |                                  |3         |0       |8       |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|    U_1_handshake_sync_stat                                   |                                  |10        |0       |82      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|      U_handshake_sync                                        |                                  |2         |0       |13      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|    U_2_handshake_sync_stat                                   |                                  |10        |0       |59      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|      U_handshake_sync                                        |                                  |6         |0       |8       |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|    U_2_register                                              |                                  |17        |0       |73      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|    U_jtdo_sel_mux                                            |                                  |3         |0       |0       |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|    U_tap                                                     |                                  |7         |0       |2       |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|    U_1_register                                              |                                  |16        |0       |110     |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|    U_2_handshake_sync_ctrl                                   |                                  |5         |0       |72      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|      U_handshake_sync                                        |                                  |3         |0       |12      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|    U_0_handshake_sync_stat                                   |                                  |14        |0       |56      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|      U_handshake_sync                                        |                                  |4         |0       |8       |0       |0       |0        |0           |0       |0       |0       |0      |0       |
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+
+DataNet Average Fanout:
+
+   Index     Fanout    Nets  
+    #1         1       3686  
+    #2         2       488   
+    #3         3       378   
+    #4         4       135   
+    #5        5-10     275   
+    #6       11-50      21   
+  Average     1.72           

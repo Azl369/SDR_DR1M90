@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ipxact:design xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ipxact="http://www.accellera.org/XMLSchema/IPXACT/1685-2014" xmlns:anlogic="http" xsi:schemaLocation="http://www.accellera.org/XMLSchema/IPXACT/1685-2014 http://www.accellera.org/XMLSchema/IPXACT/1685-2014/index.xsd">
+    <ipxact:vendor>anlogic.com</ipxact:vendor>
+    <ipxact:library>customized</ipxact:library>
+    <ipxact:name>design_DR1FIFO_50</ipxact:name>
+    <ipxact:version>1.0</ipxact:version>
+    <ipxact:componentInstances>
+        <ipxact:componentInstance>
+            <ipxact:instanceName>fifo_ddfbd3b28dad_Inst</ipxact:instanceName>
+            <ipxact:componentRef vendor="anlogic.com" library="ip" name="FIFOF9F0D0P0" version="1.0"/>
+            <ipxact:configurableElementValues>
+                <ipxact:configurableElementValue referenceId="ECC_ENCODE">&quot;DISABLE&quot;</ipxact:configurableElementValue>
+                <ipxact:configurableElementValue referenceId="ECC_DECODE">&quot;DISABLE&quot;</ipxact:configurableElementValue>
+                <ipxact:configurableElementValue referenceId="ADDR_WIDTH">9</ipxact:configurableElementValue>
+                <ipxact:configurableElementValue referenceId="AEMPTY">0</ipxact:configurableElementValue>
+                <ipxact:configurableElementValue referenceId="AFULL">0</ipxact:configurableElementValue>
+                <ipxact:configurableElementValue referenceId="DATA_WIDTH">50</ipxact:configurableElementValue>
+                <ipxact:configurableElementValue referenceId="ASYNC_RESET_RELEASE">&quot;SYNC&quot;</ipxact:configurableElementValue>
+                <ipxact:configurableElementValue referenceId="CLKMODE">&quot;ASYNC&quot;</ipxact:configurableElementValue>
+                <ipxact:configurableElementValue referenceId="SSROVERCE">&quot;DISABLE&quot;</ipxact:configurableElementValue>
+                <ipxact:configurableElementValue referenceId="OUTREG">1</ipxact:configurableElementValue>
+                <ipxact:configurableElementValue referenceId="ECC_DEC">0</ipxact:configurableElementValue>
+                <ipxact:configurableElementValue referenceId="COMMON_CLK">0</ipxact:configurableElementValue>
+                <ipxact:configurableElementValue referenceId="DATA_WIDTH_Range">&quot;1~320&quot;</ipxact:configurableElementValue>
+                <ipxact:configurableElementValue referenceId="Threshold_Range">&quot;8~504&quot;</ipxact:configurableElementValue>
+                <ipxact:configurableElementValue referenceId="SF2">0</ipxact:configurableElementValue>
+                <ipxact:configurableElementValue referenceId="DR1P">0</ipxact:configurableElementValue>
+                <ipxact:configurableElementValue referenceId="PH1P">0</ipxact:configurableElementValue>
+            </ipxact:configurableElementValues>
+        </ipxact:componentInstance>
+    </ipxact:componentInstances>
+    <ipxact:adHocConnections>
+        <ipxact:adHocConnection>
+            <ipxact:name>wrst</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="fifo_ddfbd3b28dad_Inst" portRef="wrst"/>
+                <ipxact:externalPortReference portRef="wrst"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>rrst</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="fifo_ddfbd3b28dad_Inst" portRef="rrst"/>
+                <ipxact:externalPortReference portRef="rrst"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>di</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="fifo_ddfbd3b28dad_Inst" portRef="di"/>
+                <ipxact:externalPortReference portRef="di"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>clkw</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="fifo_ddfbd3b28dad_Inst" portRef="clkw"/>
+                <ipxact:externalPortReference portRef="clkw"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>clkr</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="fifo_ddfbd3b28dad_Inst" portRef="clkr"/>
+                <ipxact:externalPortReference portRef="clkr"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>we</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="fifo_ddfbd3b28dad_Inst" portRef="we"/>
+                <ipxact:externalPortReference portRef="we"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>re</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="fifo_ddfbd3b28dad_Inst" portRef="re"/>
+                <ipxact:externalPortReference portRef="re"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>dout</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="fifo_ddfbd3b28dad_Inst" portRef="dout"/>
+                <ipxact:externalPortReference portRef="dout"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>empty_flag</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="fifo_ddfbd3b28dad_Inst" portRef="empty_flag"/>
+                <ipxact:externalPortReference portRef="empty_flag"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>full_flag</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="fifo_ddfbd3b28dad_Inst" portRef="full_flag"/>
+                <ipxact:externalPortReference portRef="full_flag"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>fifo_wrpointer</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="fifo_ddfbd3b28dad_Inst" portRef="fifo_wrpointer"/>
+                <ipxact:externalPortReference portRef="fifo_wrpointer"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>fifo_rdpointer</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="fifo_ddfbd3b28dad_Inst" portRef="fifo_rdpointer"/>
+                <ipxact:externalPortReference portRef="fifo_rdpointer"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+    </ipxact:adHocConnections>
+    <ipxact:vendorExtensions>
+        <anlogic:device>DR1M90GEG484</anlogic:device>
+        <anlogic:speed>-2</anlogic:speed>
+        <anlogic:displayname>FIFO</anlogic:displayname>
+        <anlogic:ipGenVersion value="168610 2025/07/15">1.0</anlogic:ipGenVersion>
+    </ipxact:vendorExtensions>
+</ipxact:design>

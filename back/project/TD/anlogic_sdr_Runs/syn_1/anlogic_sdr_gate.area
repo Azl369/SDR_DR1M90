@@ -1,0 +1,77 @@
+standard
+***Report Model: FPGA_Z7020_TOP_PIN Device: DR1M90GEG484***
+
+Design Statistics
+#IO                        39   out of    201   19.40%
+  #input                   17
+  #output                  18
+  #inout                    4
+#lut                      250
+  #lut1                    11
+  #lut2                    44
+  #lut3                    29
+  #lut4                    52
+  #lut5                    23
+  #lut6                    91
+#reg                      328
+  #slice reg              320   out of 104960    0.30%
+  #pad reg                  8
+
+Utilization Statistics
+#slice*                   221   out of  52480    0.42%
+  #used ram                 0
+    #dram lut               0
+    #shifter lut            0
+  #used logic             221
+    #with luts*           117
+    #with adder            68
+    #reg only*             36
+#f7mux                      0   out of  26240    0.00%
+#f8mux                      0   out of  13120    0.00%
+#eram                      13   out of    280    4.64%
+  #eram20k                  0
+  #fifo20k                 13
+#dsp                        0   out of    240    0.00%
+#soc                        1   out of      1  100.00%
+#pad                       55   out of    201   27.36%
+#pll                        2   out of      8   25.00%
+#gclk                       5   out of     32   15.62%
+#lclk                       0   out of     16    0.00%
+#sclk                       0   out of     72    0.00%
+#mlclk                      0   out of      8    0.00%
+#ioclk                      0   out of      8    0.00%
+
+* Note! The LUT and Slice count after Optimize-Gate is not the final value, Run Optimize-place for a more realistic count.
+
+Report Hierarchy Area:
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+|Instance                                       |Module                            |logic lut |ripple  |seq     |eram    |dsp     |dram lut |shifter lut |f7mux   |f8mux   |pll     |adc    |soc     |
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+|top                                            |FPGA_Z7020_TOP_PIN                |117       |68      |328     |13      |0       |0        |0           |0       |0       |2       |0      |1       |
+|  CPU_ARM                                      |design_0_wrapper                  |18        |0       |42      |0       |0       |0        |0           |0       |0       |1       |0      |1       |
+|    design_0                                   |design_0                          |18        |0       |42      |0       |0       |0        |0           |0       |0       |1       |0      |1       |
+|      ARM_Processor_System_0                   |design_0_ARM_Processor_System_0   |0         |0       |0       |0       |0       |0        |0           |0       |0       |0       |0      |1       |
+|        ARM_Processor_System_4bef71d81efc_Inst |ARM_Processor_System_4bef71d81efc |0         |0       |0       |0       |0       |0        |0           |0       |0       |0       |0      |1       |
+|      PLL_0                                    |design_0_PLL_0                    |0         |0       |0       |0       |0       |0        |0           |0       |0       |1       |0      |0       |
+|        dr1_phy_pll_63064c9f2a60_Inst          |dr1_phy_pll_63064c9f2a60          |0         |0       |0       |0       |0       |0        |0           |0       |0       |1       |0      |0       |
+|      Processor_System_Reset_0                 |design_0_Processor_System_Reset_0 |14        |0       |42      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        proc_sys_reset_a51ad0454263_Inst       |proc_sys_reset_a51ad0454263       |14        |0       |42      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          u_low_per_fun                        |low_per_fun_a51ad0454263          |2         |0       |26      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|          u_sequence                           |sequence_psr_a51ad0454263         |11        |0       |15      |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|            u_upcnt_n                          |upcnt_n_a51ad0454263              |6         |0       |6       |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|  FPGA_TOP_U                                   |FPGA_TOP                          |94        |49      |258     |13      |0       |0        |0           |0       |0       |1       |0      |0       |
+|    ADC_Interface_U                            |ADC_Interface                     |3         |0       |97      |9       |0       |0        |0           |0       |0       |0       |0      |0       |
+|      FIFO_50_U1                               |DR1FIFO_50                        |0         |0       |0       |2       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        fifo_ddfbd3b28dad_Inst                 |fifo_ddfbd3b28dad                 |0         |0       |0       |2       |0       |0        |0           |0       |0       |0       |0      |0       |
+|      FIFO_64_U1                               |FIFO64                            |0         |0       |0       |7       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        fifo_68aca6abbd78_Inst                 |fifo_68aca6abbd78                 |0         |0       |0       |7       |0       |0        |0           |0       |0       |0       |0      |0       |
+|    DAC_Interface_U                            |DAC_Interface                     |15        |0       |52      |4       |0       |0        |0           |0       |0       |0       |0      |0       |
+|      FIFO_50_U0                               |DR1FIFO_50                        |0         |0       |0       |2       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        fifo_ddfbd3b28dad_Inst                 |fifo_ddfbd3b28dad                 |0         |0       |0       |2       |0       |0        |0           |0       |0       |0       |0      |0       |
+|      FIFO_50_U1                               |DR1FIFO_50                        |0         |0       |0       |2       |0       |0        |0           |0       |0       |0       |0      |0       |
+|        fifo_ddfbd3b28dad_Inst                 |fifo_ddfbd3b28dad                 |0         |0       |0       |2       |0       |0        |0           |0       |0       |0       |0      |0       |
+|      u_fb_clk_en                              |cdc_level_sync                    |2         |0       |5       |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|    FPGA_Reg_U                                 |FPGA_Reg                          |76        |49      |109     |0       |0       |0        |0           |0       |0       |0       |0      |0       |
+|    SYS_CLK_U                                  |PLLF9F0D0P0_0                     |0         |0       |0       |0       |0       |0        |0           |0       |0       |1       |0      |0       |
+|      dr1_phy_pll_5fae269c6054_Inst            |dr1_phy_pll_5fae269c6054          |0         |0       |0       |0       |0       |0        |0           |0       |0       |1       |0      |0       |
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+

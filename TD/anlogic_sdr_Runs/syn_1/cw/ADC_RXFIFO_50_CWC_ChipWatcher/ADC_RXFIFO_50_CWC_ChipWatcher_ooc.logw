@@ -1,0 +1,55 @@
+============================================================
+   Tang Dynasty, V6.3.193540
+   Copyright (c) 2012-2026 Anlogic Inc.
+   Executable = D:/anlogic/TD6.3/bin/run.exe
+   Built at =   15:23:14 Mar 27 2026
+   Run by =     Administrator
+   Run Date =   Sat Apr 25 22:02:32 2026
+
+   Run on =     COMPUTER
+============================================================
+Copyright (c) 1998-2019 The OpenSSL Project.  All rights reserved.
+This product includes software developed by the OpenSSL Project
+for use in the OpenSSL Toolkit (http://www.openssl.org/)
+Copyright (C) 1995-1998 Eric Young (eay@cryptsoft.com)
+All rights reserved.
+This product includes cryptographic software written by Eric Young (eay@cryptsoft.com)
+HDL-5317 WARNING: input port '**' is not connected on this instance in D:\anlogic\TD6.3\ip/apm/apm_cwc/apm_cwc.sv(636)
+SYN-5014 WARNING: Port "trig_in" in model chip_watcher01_cwc(CWC_CTRL_LEN=184,BUS_NUM=3,BUS_DIN_NUM=59,BUS_CTRL_LEN=128,RAM_ADDR_WIDTH=12,RAM_DATA_DEPTH=4096,BUS_WIDTH='{8,1,50},BUS_DIN_POS='{0,8,9},BUS_CTRL_POS='{0,20,24}) is either unconnected or has no load.
+SYN-5014 WARNING: Port "trig_out_ack" in model chip_watcher01_cwc(CWC_CTRL_LEN=184,BUS_NUM=3,BUS_DIN_NUM=59,BUS_CTRL_LEN=128,RAM_ADDR_WIDTH=12,RAM_DATA_DEPTH=4096,BUS_WIDTH='{8,1,50},BUS_DIN_POS='{0,8,9},BUS_CTRL_POS='{0,20,24}) is either unconnected or has no load.
+SYN-5014 WARNING: Port "capture_en" in model chip_watcher04_cwc_emb_ctrl(RAM_ADDR_WIDTH=12) is either unconnected or has no load.
+SYN-5014 WARNING: Port "overflow" in model chip_watcher04_cwc_emb_ctrl(RAM_ADDR_WIDTH=12) is either unconnected or has no load.
+SYN-5014 WARNING: Port "trig_en_befor_stop_once_flag" in model chip_watcher04_cwc_emb_ctrl(RAM_ADDR_WIDTH=12) is either unconnected or has no load.
+SYN-5014 WARNING: Port "trig_length[11]" in model chip_watcher04_cwc_emb_ctrl(RAM_ADDR_WIDTH=12) is either unconnected or has no load.
+SYN-5014 WARNING: Port "trig_length[10]" in model chip_watcher04_cwc_emb_ctrl(RAM_ADDR_WIDTH=12) is either unconnected or has no load.
+SYN-5014 WARNING: Port "trig_length[9]" in model chip_watcher04_cwc_emb_ctrl(RAM_ADDR_WIDTH=12) is either unconnected or has no load.
+SYN-5014 WARNING: Port "trig_length[8]" in model chip_watcher04_cwc_emb_ctrl(RAM_ADDR_WIDTH=12) is either unconnected or has no load.
+SYN-5014 WARNING: Port "trig_length[7]" in model chip_watcher04_cwc_emb_ctrl(RAM_ADDR_WIDTH=12) is either unconnected or has no load.
+SYN-5014 WARNING: Port "trig_length[6]" in model chip_watcher04_cwc_emb_ctrl(RAM_ADDR_WIDTH=12) is either unconnected or has no load.
+SYN-5014 WARNING: Port "trig_length[5]" in model chip_watcher04_cwc_emb_ctrl(RAM_ADDR_WIDTH=12) is either unconnected or has no load.
+SYN-5014 WARNING: Port "trig_length[4]" in model chip_watcher04_cwc_emb_ctrl(RAM_ADDR_WIDTH=12) is either unconnected or has no load.
+SYN-5014 WARNING: Port "trig_length[3]" in model chip_watcher04_cwc_emb_ctrl(RAM_ADDR_WIDTH=12) is either unconnected or has no load.
+SYN-5014 WARNING: Port "trig_length[2]" in model chip_watcher04_cwc_emb_ctrl(RAM_ADDR_WIDTH=12) is either unconnected or has no load.
+SYN-5014 WARNING: Port "trig_length[1]" in model chip_watcher04_cwc_emb_ctrl(RAM_ADDR_WIDTH=12) is either unconnected or has no load.
+SYN-5014 WARNING: Port "trig_length[0]" in model chip_watcher04_cwc_emb_ctrl(RAM_ADDR_WIDTH=12) is either unconnected or has no load.
+SYN-5014 WARNING: Port "trig_position[11]" in model chip_watcher04_cwc_emb_ctrl(RAM_ADDR_WIDTH=12) is either unconnected or has no load.
+SYN-5014 WARNING: Port "trig_position[10]" in model chip_watcher04_cwc_emb_ctrl(RAM_ADDR_WIDTH=12) is either unconnected or has no load.
+SYN-5014 WARNING: Port "trig_position[9]" in model chip_watcher04_cwc_emb_ctrl(RAM_ADDR_WIDTH=12) is either unconnected or has no load.
+SYN-5014 WARNING: Port "trig_position[8]" in model chip_watcher04_cwc_emb_ctrl(RAM_ADDR_WIDTH=12) is either unconnected or has no load.
+SYN-5014 WARNING: Port "trig_position[7]" in model chip_watcher04_cwc_emb_ctrl(RAM_ADDR_WIDTH=12) is either unconnected or has no load.
+SYN-5014 WARNING: Port "trig_position[6]" in model chip_watcher04_cwc_emb_ctrl(RAM_ADDR_WIDTH=12) is either unconnected or has no load.
+SYN-5014 WARNING: Port "trig_position[5]" in model chip_watcher04_cwc_emb_ctrl(RAM_ADDR_WIDTH=12) is either unconnected or has no load.
+SYN-5014 WARNING: Port "trig_position[4]" in model chip_watcher04_cwc_emb_ctrl(RAM_ADDR_WIDTH=12) is either unconnected or has no load.
+SYN-5014 WARNING: Port "trig_position[3]" in model chip_watcher04_cwc_emb_ctrl(RAM_ADDR_WIDTH=12) is either unconnected or has no load.
+SYN-5014 WARNING: Port "trig_position[2]" in model chip_watcher04_cwc_emb_ctrl(RAM_ADDR_WIDTH=12) is either unconnected or has no load.
+SYN-5014 WARNING: Port "trig_position[1]" in model chip_watcher04_cwc_emb_ctrl(RAM_ADDR_WIDTH=12) is either unconnected or has no load.
+SYN-5014 WARNING: Port "trig_position[0]" in model chip_watcher04_cwc_emb_ctrl(RAM_ADDR_WIDTH=12) is either unconnected or has no load.
+SYN-5014 WARNING: Port "trigger_en" in model chip_watcher04_cwc_emb_ctrl(RAM_ADDR_WIDTH=12) is either unconnected or has no load.
+SYN-5014 WARNING: Port "trig_rstn" in model chip_watcher02_cwc_bus_top(BUS_NODE_NUM=3,BUS_DIN_NUM=59,BUS_CTRL_LEN=128,BUS_WIDTH='{8,1,50},BUS_DIN_POS='{0,8,9},BUS_CTRL_POS='{0,20,24}) is either unconnected or has no load.
+SYN-5014 WARNING: Port "clk" in model chip_watcher06_pipe(BUS_WIDTH=59) is either unconnected or has no load.
+SYN-5014 WARNING: Port "clk" in model chip_watcher06_pipe(BUS_WIDTH=24) is either unconnected or has no load.
+SYN-5014 WARNING: Port "clk" in model chip_watcher06_pipe is either unconnected or has no load.
+SYN-5014 WARNING: Port "clk" in model chip_watcher06_pipe(BUS_WIDTH=12) is either unconnected or has no load.
+SYN-5013 WARNING: Undriven net: model "ADC_RXFIFO_50_CWC_ChipWatcher" / net "wrapper_cwc_top/status_pipe/data_in[16]" in D:\anlogic\TD6.3\ip/apm/apm_cwc/apm_cwc.sv(0)
+		the net's pin: pin "d[16]" in D:\anlogic\TD6.3\ip/apm/apm_cwc/apm_cwc.sv(0)
+SYN-5025 WARNING: Using 0 for all undriven pins and nets

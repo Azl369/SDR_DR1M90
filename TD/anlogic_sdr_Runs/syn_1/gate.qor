@@ -1,0 +1,108 @@
+-----------------------------------------------------------
+| QoR metrics               |         value               |
+-----------------------------------------------------------
+| Timing                    |                             |
+|     Setup WNS             |         -324                |
+|     Setup TNS             |         -833                |
+|     Num of violated S-EP  |            6                |
+-----------------------------------------------------------
+| Utilization               |                             |
+|     #registers            |         7391                |
+|     #luts                 |         4777                |
+|     #lut1                 |           64                |
+|     #lut1(~A)             |            0                |
+|     #slices               |         1394                |
+|     slices percentage     |        2.66%                |
+|     #RAMs                 |           57                |
+|     #DSPs                 |            0                |
+|     #f7mux                |        0.70%                |
+|     #MACROs               |          154                |
+|     #insts in MACRO       |         1492                |
+-----------------------------------------------------------
+| kept_net                  |                             |
+|     #syn_keep             |          753                |
+|     #keep_hier            |          140                |
+|     #dont_touch           |          111                |
+|     #mark_debug           |          384                |
+|     #max_fanout_keep      |            0                |
+|     #async_reg            |            0                |
+-----------------------------------------------------------
+| Top 1% datanet fanout#    |        49.35                |
+| dff(single fanout)->dff   |          319                |
+| dff(single fanout)->dram  |            0                |
+-----------------------------------------------------------
+| Over-quota path num*      |                             |
+|     FPGA_TOP...           |           14                |
+|     Total Number          |           14                |
+|     Total Level Slack     |          -26                |
+|     Worst Level Slack     |           -2                |
+-----------------------------------------------------------
+| Rent**                    |                             |
+-----------------------------------------------------------
+Note*: Over-quota path shows the over-path-level-threshold path number of each clock.
+       The clock will not be shown if no path is with path level over the threshold.
+       The threshold is defined as worst path_margin / 800ps.
+Note**: Rent shows the rent exponent value of the modules whose rent value exceeds the threshold.
+        Only modules under top are reported, and the threshold is defined as 0.7.
+
+Over-quota Path Details
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+                                   Clock                                    |  Index  |  Budget(Period)  |  Level(Quota)  |                                            Cell Type List                                             |  Reason  |  Slack  
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  FPGA_TOP_U/SYS_CLK_U/dr1_phy_pll_5fae269c6054_Inst/u_DR1_PHY_PLL.clkc[0]  |    1    |    3849(4000)    |      6(5)      |  SEQ,ADDER,ADDER,ADDER,ADDER,ADDER,ADDER,ADDER,ADDER,ADDER,ADDER,ADDER,ADDER,LUT6,LUT2,LUT6,LUT5,SEQ  |  normal  |   617   
+                                                                            |    2    |    3849(4000)    |      6(5)      |  SEQ,ADDER,ADDER,ADDER,ADDER,ADDER,ADDER,ADDER,ADDER,ADDER,ADDER,ADDER,ADDER,LUT6,LUT2,LUT6,LUT5,SEQ  |  normal  |   617   
+                                                                            |    3    |    3849(4000)    |      6(5)      |  SEQ,ADDER,ADDER,ADDER,ADDER,ADDER,ADDER,ADDER,ADDER,ADDER,ADDER,ADDER,ADDER,LUT6,LUT2,LUT6,LUT5,SEQ  |  normal  |   617   
+                                                                            |    4    |    3849(4000)    |      6(5)      |  SEQ,ADDER,ADDER,ADDER,ADDER,ADDER,ADDER,ADDER,ADDER,ADDER,ADDER,ADDER,ADDER,LUT6,LUT2,LUT6,LUT5,SEQ  |  normal  |   617   
+                                                                            |    5    |    3849(4000)    |      6(5)      |  SEQ,ADDER,ADDER,ADDER,ADDER,ADDER,ADDER,ADDER,ADDER,ADDER,ADDER,ADDER,ADDER,LUT6,LUT2,LUT6,LUT5,SEQ  |  normal  |   617   
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Note: Table only show top 5 paths for each clock group in default
+
+Logic Level Distribution
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Clock                                                                                                                                           |  Period             |  0     |  1     |  2     |  3     |  4    |  5   |  6   |  7  |  8  |  9  |  10
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  CPU_ARM/design_0/design_0_ARM_Processor_System_0_Inst/ARM_Processor_System_4bef71d81efc_Inst/DR1_PHY_PROCESSOR_SYSTEM_Inst.GEN_PL_GP0S          |  4.000ns (250MHz)   |  64    |  0     |  0     |  0     |  0    |  0   |  0   |  0  |  0  |  0  |  0
+  CPU_ARM/design_0/design_0_ARM_Processor_System_0_Inst/ARM_Processor_System_4bef71d81efc_Inst/DR1_PHY_PROCESSOR_SYSTEM_Inst.GEN_PL_HP0           |  4.000ns (250MHz)   |  148   |  0     |  2     |  0     |  0    |  0   |  0   |  0  |  0  |  0  |  0
+  CPU_ARM/design_0/design_0_ARM_Processor_System_0_Inst/ARM_Processor_System_4bef71d81efc_Inst/DR1_PHY_PROCESSOR_SYSTEM_Inst.master_gp0_axi_aclk  |  4.000ns (250MHz)   |  0     |  0     |  0     |  0     |  0    |  0   |  0   |  0  |  0  |  0  |  0
+  CPU_ARM/design_0/design_0_ARM_Processor_System_0_Inst/ARM_Processor_System_4bef71d81efc_Inst/DR1_PHY_PROCESSOR_SYSTEM_Inst.slave_hp0_axi_aclk   |  4.000ns (250MHz)   |  0     |  0     |  0     |  0     |  0    |  0   |  0   |  0  |  0  |  0  |  0
+  CPU_ARM/design_0/design_0_PLL_0_Inst/dr1_phy_pll_63064c9f2a60_Inst/u_DR1_PHY_PLL.clkc[0]                                                        |  10.000ns (100MHz)  |  0     |  0     |  0     |  0     |  0    |  0   |  0   |  0  |  0  |  0  |  0
+  DATA_CLK_P                                                                                                                                      |  16.276ns (61MHz)   |  558   |  660   |  193   |  117   |  86   |  16  |  27  |  4  |  1  |  1  |  1
+  FPGA_TOP_U/SYS_CLK_U/dr1_phy_pll_5fae269c6054_Inst/u_DR1_PHY_PLL.clkc[0]                                                                        |  4.000ns (250MHz)   |  7355  |  5181  |  1231  |  2070  |  88   |  2   |  12  |  0  |  0  |  0  |  0
+  FPGA_TOP_U/SYS_CLK_U/dr1_phy_pll_5fae269c6054_Inst/u_DR1_PHY_PLL.clkc[2]                                                                        |  5.000ns (200MHz)   |  21    |  2     |  0     |  20    |  0    |  0   |  0   |  0  |  0  |  0  |  0
+  SYSCLK_50M                                                                                                                                      |  20.000ns (50MHz)   |  0     |  1     |  18    |  20    |  0    |  0   |  0   |  0  |  0  |  0  |  0
+  Total                                                                                                                                           |  NA                 |  8146  |  5844  |  1444  |  2227  |  174  |  18  |  39  |  4  |  1  |  1  |  1
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Hierarchical Rent Exponent Report
++------------------------------------------------------------------------+
+|Inst         |Model              |Rent     |Cell     |Pin     |Term     |
++------------------------------------------------------------------------+
+|top          |FPGA_Z7020_TOP_PIN |0.24     |16401    |69081   |43       |
+|  CPU_ARM    |design_0_wrapper_1 |0.57     |3561     |16793   |515      |
+|  FPGA_TOP_U |FPGA_TOP_2         |0.53     |12752    |51922   |594      |
++------------------------------------------------------------------------+
+Note: Cell represents total number of cells inside module; Pin represents total number of pins
+      which have net connection inside module; Term represents total number of PIs and POs of module.
+      Rent represents the relationship between number of terms and number of cells in module.
+      A module with higher rent corresponds to highly connected logic and strong connectivity with others.
+Report gate stage QoR done.
+
+QoR Evaluation
+---------------------------------------------------------------------------------------------------------------------------------------------------------------
+  ID        |  Priority  |  Description                                                     |  Suggestion
+---------------------------------------------------------------------------------------------------------------------------------------------------------------
+  QOR-1002  |  HIGH      |  - 14 over-quota path exist.                                     |  - Try following setting to reduce over-quota:
+            |            |                                                                  |      set_param gate map_mode logic_level_prior
+            |            |                                                                  |      set_param gate map_strategy 2
+            |            |                                                                  |      set_param place logic_level_opt on
+            |            |                                                                  |  
+  QOR-3100  |  HIGH      |  - Long carry chain on over quota path, which may introduce lar  |  - Try to use directive "use_ripple = 0" to break the carry cha
+            |            |    ge data path delay.                                           |    in.
+            |            |                                                                  |    Try following method to reduce length of carry chain:
+            |            |                                                                  |      set_param rtl min_ripple_len 17
+---------------------------------------------------------------------------------------------------------------------------------------------------------------
+Note* (*) means this parameter has been set already.
+      (+) means this parameter has been set, suggest to upgrade higher effort level.
+Note** plesae resolve priority MUST FIX and HIGH issues firstly
+       because these have highly possible to block the timing convergence even stop the flow.
+Note*** some suggested settings are not suitable to use together
+        take care of using them separately if suggestion mentioned.

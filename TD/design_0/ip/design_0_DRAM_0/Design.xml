@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ipxact:design xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ipxact="http://www.accellera.org/XMLSchema/IPXACT/1685-2014" xmlns:anlogic="http" xsi:schemaLocation="http://www.accellera.org/XMLSchema/IPXACT/1685-2014 http://www.accellera.org/XMLSchema/IPXACT/1685-2014/index.xsd">
+    <ipxact:vendor>anlogic.com</ipxact:vendor>
+    <ipxact:library>customized</ipxact:library>
+    <ipxact:name>design_design_0_DRAM_0</ipxact:name>
+    <ipxact:version>1.0</ipxact:version>
+    <ipxact:componentInstances>
+        <ipxact:componentInstance>
+            <ipxact:instanceName>dram_7691227255ec_Inst</ipxact:instanceName>
+            <ipxact:componentRef vendor="anlogic.com" library="ip" name="DRAMF9F0D0P0" version="1.0"/>
+            <ipxact:configurableElementValues>
+                <ipxact:configurableElementValue referenceId="DATA_DEPTH_W">8</ipxact:configurableElementValue>
+                <ipxact:configurableElementValue referenceId="DATA_WIDTH_W">8</ipxact:configurableElementValue>
+                <ipxact:configurableElementValue referenceId="DATA_WIDTH_R">8</ipxact:configurableElementValue>
+                <ipxact:configurableElementValue referenceId="DATA_DEPTH_R">8</ipxact:configurableElementValue>
+                <ipxact:configurableElementValue referenceId="READ_REG">0</ipxact:configurableElementValue>
+                <ipxact:configurableElementValue referenceId="ASYNC">0</ipxact:configurableElementValue>
+                <ipxact:configurableElementValue referenceId="None">1</ipxact:configurableElementValue>
+                <ipxact:configurableElementValue referenceId="Load_Init_File">0</ipxact:configurableElementValue>
+                <ipxact:configurableElementValue referenceId="ADDR_WIDTH_W">3</ipxact:configurableElementValue>
+                <ipxact:configurableElementValue referenceId="ADDR_WIDTH_R">3</ipxact:configurableElementValue>
+                <ipxact:configurableElementValue referenceId="INIT_FILE">&quot;NONE&quot;</ipxact:configurableElementValue>
+                <ipxact:configurableElementValue referenceId="FILL_ALL">&quot;NONE&quot;</ipxact:configurableElementValue>
+                <ipxact:configurableElementValue referenceId="Enable">0</ipxact:configurableElementValue>
+                <ipxact:configurableElementValue referenceId="Disable">1</ipxact:configurableElementValue>
+                <ipxact:configurableElementValue referenceId="Fill_Init_Val">0</ipxact:configurableElementValue>
+                <ipxact:configurableElementValue referenceId="SF2">0</ipxact:configurableElementValue>
+                <ipxact:configurableElementValue referenceId="DR1P">0</ipxact:configurableElementValue>
+                <ipxact:configurableElementValue referenceId="PH1P">0</ipxact:configurableElementValue>
+            </ipxact:configurableElementValues>
+        </ipxact:componentInstance>
+    </ipxact:componentInstances>
+    <ipxact:adHocConnections>
+        <ipxact:adHocConnection>
+            <ipxact:name>di</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="dram_7691227255ec_Inst" portRef="di"/>
+                <ipxact:externalPortReference portRef="di"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>waddr</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="dram_7691227255ec_Inst" portRef="waddr"/>
+                <ipxact:externalPortReference portRef="waddr"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>raddr</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="dram_7691227255ec_Inst" portRef="raddr"/>
+                <ipxact:externalPortReference portRef="raddr"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>wclk</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="dram_7691227255ec_Inst" portRef="wclk"/>
+                <ipxact:externalPortReference portRef="wclk"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>we</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="dram_7691227255ec_Inst" portRef="we"/>
+                <ipxact:externalPortReference portRef="we"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>rdo</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="dram_7691227255ec_Inst" portRef="rdo"/>
+                <ipxact:externalPortReference portRef="rdo"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+    </ipxact:adHocConnections>
+    <ipxact:vendorExtensions>
+        <anlogic:device>DR1M90GEG484</anlogic:device>
+        <anlogic:displayname>DRAM</anlogic:displayname>
+        <anlogic:ipGenVersion value="171484 2025/08/11">1.0</anlogic:ipGenVersion>
+    </ipxact:vendorExtensions>
+</ipxact:design>

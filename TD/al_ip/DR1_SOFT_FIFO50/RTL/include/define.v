@@ -1,0 +1,2 @@
+`define ASYNC_CLK_c9319bef8023
+`define WRST_PIN_c9319bef8023

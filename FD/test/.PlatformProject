@@ -1,0 +1,7 @@
+CHIP=dr1m90
+MSS_FILE=system.mss
+OS=standalone
+PROJECT_LOCATION=E:/internal/dixinadc/project/FD/test
+PROCESSOR=apu-0
+HPF_FILE=AD101V20.hpf
+PROJECT_NAME=test

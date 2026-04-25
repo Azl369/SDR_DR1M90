@@ -1,0 +1,3 @@
+`define ADC_RXFIFO_50_CWC_P0_Available
+`define ADC_RXFIFO_50_CWC_P1_Available
+`define ADC_RXFIFO_50_CWC_P2_Available

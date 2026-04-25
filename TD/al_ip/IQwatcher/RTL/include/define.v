@@ -1,0 +1,5 @@
+`define IQwatcher_P0_Available
+`define IQwatcher_P1_Available
+`define IQwatcher_P2_Available
+`define IQwatcher_P3_Available
+`define IQwatcher_P4_Available

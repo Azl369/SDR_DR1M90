@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- HMAC is: e76ecf61f5ef8a4be2d875c40aa3ce358b780d3150fc299dc4eb89ea89110d67 -->
+<chipwatcher version="3.040000" project_name="anlogic_sdr" chip_name="DR1M90GEG484">
+	<watcher_nodes>
+		<net name="SPI_0_io0_i" clock="SYSCLK" inst="auto_created_cwc2" type="MARK_DEBUG_PROBE" is_enabled="yes" const="false" trig="enable" data="enable"/>
+		<net name="SPI_0_io0_o" clock="SYSCLK" inst="auto_created_cwc2" type="MARK_DEBUG_PROBE" is_enabled="yes" const="false" trig="enable" data="enable"/>
+		<net name="SPI_0_io0_t" clock="SYSCLK" inst="auto_created_cwc2" type="MARK_DEBUG_PROBE" is_enabled="yes" const="false" trig="enable" data="enable"/>
+		<net name="SPI_0_io1_i" clock="SYSCLK" inst="auto_created_cwc2" type="MARK_DEBUG_PROBE" is_enabled="yes" const="false" trig="enable" data="enable"/>
+		<net name="SPI_0_io1_o" clock="SYSCLK" inst="auto_created_cwc2" type="MARK_DEBUG_PROBE" is_enabled="yes" const="false" trig="enable" data="enable"/>
+		<net name="SPI_0_io1_t" clock="SYSCLK" inst="auto_created_cwc2" type="MARK_DEBUG_PROBE" is_enabled="yes" const="false" trig="enable" data="enable"/>
+		<net name="SPI_0_sck_i" clock="SYSCLK" inst="auto_created_cwc2" type="MARK_DEBUG_PROBE" is_enabled="yes" const="false" trig="enable" data="enable"/>
+		<net name="SPI_0_sck_o" clock="SYSCLK" inst="auto_created_cwc2" type="MARK_DEBUG_PROBE" is_enabled="yes" const="false" trig="enable" data="enable"/>
+		<net name="SPI_0_sck_t" clock="SYSCLK" inst="auto_created_cwc2" type="MARK_DEBUG_PROBE" is_enabled="yes" const="false" trig="enable" data="enable"/>
+		<net name="SPI_0_ss1_o" clock="SYSCLK" inst="auto_created_cwc2" type="MARK_DEBUG_PROBE" is_enabled="yes" const="false" trig="enable" data="enable"/>
+		<net name="SPI_0_ss2_o" clock="SYSCLK" inst="auto_created_cwc2" type="MARK_DEBUG_PROBE" is_enabled="yes" const="false" trig="enable" data="enable"/>
+		<net name="SPI_0_ss_i" clock="SYSCLK" inst="auto_created_cwc2" type="MARK_DEBUG_PROBE" is_enabled="yes" const="false" trig="enable" data="enable"/>
+		<net name="SPI_0_ss_o" clock="SYSCLK" inst="auto_created_cwc2" type="MARK_DEBUG_PROBE" is_enabled="yes" const="false" trig="enable" data="enable"/>
+		<net name="SPI_0_ss_t" clock="SYSCLK" inst="auto_created_cwc2" type="MARK_DEBUG_PROBE" is_enabled="yes" const="false" trig="enable" data="enable"/>
+		<net name="FPGA_TOP_U/ADC_Interface_U/O_fifo64_overflow" clock="SYSCLK" inst="auto_created_cwc2" type="MARK_DEBUG_PROBE" is_enabled="yes" const="false" trig="enable" data="enable"/>
+		<net name="FPGA_TOP_U/FPGA_Reg_U/o_wait_to_rx_flag" clock="FPGA_TOP_U/FPGA_Reg_U/I_sys_clk" inst="auto_created_cwc1" type="MARK_DEBUG_PROBE" is_enabled="yes" const="false" trig="enable" data="enable"/>
+		<bus name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[31:0]" clock="FPGA_TOP_U/FPGA_Reg_U/I_sys_clk" inst="auto_created_cwc1" type="MARK_DEBUG_PROBE" is_enabled="yes">
+			<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[31]" const="false" data="enable" trig="enable"/>
+			<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[30]" const="false" data="enable" trig="enable"/>
+			<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[29]" const="false" data="enable" trig="enable"/>
+			<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[28]" const="false" data="enable" trig="enable"/>
+			<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[27]" const="false" data="enable" trig="enable"/>
+			<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[26]" const="false" data="enable" trig="enable"/>
+			<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[25]" const="false" data="enable" trig="enable"/>
+			<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[24]" const="false" data="enable" trig="enable"/>
+			<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[23]" const="false" data="enable" trig="enable"/>
+			<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[22]" const="false" data="enable" trig="enable"/>
+			<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[21]" const="false" data="enable" trig="enable"/>
+			<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[20]" const="false" data="enable" trig="enable"/>
+			<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[19]" const="false" data="enable" trig="enable"/>
+			<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[18]" const="false" data="enable" trig="enable"/>
+			<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[17]" const="false" data="enable" trig="enable"/>
+			<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[16]" const="false" data="enable" trig="enable"/>
+			<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[15]" const="false" data="enable" trig="enable"/>
+			<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[14]" const="false" data="enable" trig="enable"/>
+			<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[13]" const="false" data="enable" trig="enable"/>
+			<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[12]" const="false" data="enable" trig="enable"/>
+			<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[11]" const="false" data="enable" trig="enable"/>
+			<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[10]" const="false" data="enable" trig="enable"/>
+			<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[9]" const="false" data="enable" trig="enable"/>
+			<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[8]" const="false" data="enable" trig="enable"/>
+			<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[7]" const="false" data="enable" trig="enable"/>
+			<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[6]" const="false" data="enable" trig="enable"/>
+			<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[5]" const="false" data="enable" trig="enable"/>
+			<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[4]" const="false" data="enable" trig="enable"/>
+			<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[3]" const="false" data="enable" trig="enable"/>
+			<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[2]" const="false" data="enable" trig="enable"/>
+			<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[1]" const="false" data="enable" trig="enable"/>
+			<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[0]" const="false" data="enable" trig="enable"/>
+		</bus>
+		<net name="SPI0_spi0_miso_in" clock="SYSCLK" inst="auto_created_cwc2" type="MARK_DEBUG_PROBE" is_enabled="yes" const="false" trig="enable" data="enable"/>
+		<net name="SPI0_spi0_miso_oe" clock="SYSCLK" inst="auto_created_cwc2" type="MARK_DEBUG_PROBE" is_enabled="yes" const="false" trig="enable" data="enable"/>
+		<net name="SPI0_spi0_miso_out" clock="SYSCLK" inst="auto_created_cwc2" type="MARK_DEBUG_PROBE" is_enabled="yes" const="false" trig="enable" data="enable"/>
+		<net name="SPI0_spi0_mosi_in" clock="SYSCLK" inst="auto_created_cwc2" type="MARK_DEBUG_PROBE" is_enabled="yes" const="false" trig="enable" data="enable"/>
+		<net name="SPI0_spi0_mosi_oe" clock="SYSCLK" inst="auto_created_cwc2" type="MARK_DEBUG_PROBE" is_enabled="yes" const="false" trig="enable" data="enable"/>
+		<net name="SPI0_spi0_mosi_out" clock="SYSCLK" inst="auto_created_cwc2" type="MARK_DEBUG_PROBE" is_enabled="yes" const="false" trig="enable" data="enable"/>
+		<net name="SPI0_spi0_sclk_in" clock="SYSCLK" inst="auto_created_cwc2" type="MARK_DEBUG_PROBE" is_enabled="yes" const="false" trig="enable" data="enable"/>
+		<net name="SPI0_spi0_sclk_oe" clock="SYSCLK" inst="auto_created_cwc2" type="MARK_DEBUG_PROBE" is_enabled="yes" const="false" trig="enable" data="enable"/>
+		<net name="SPI0_spi0_sclk_out" clock="SYSCLK" inst="auto_created_cwc2" type="MARK_DEBUG_PROBE" is_enabled="yes" const="false" trig="enable" data="enable"/>
+		<net name="SPI0_spi0_ss_0_in" clock="SYSCLK" inst="auto_created_cwc2" type="MARK_DEBUG_PROBE" is_enabled="yes" const="false" trig="enable" data="enable"/>
+		<net name="SPI0_spi0_ss_0_oe" clock="SYSCLK" inst="auto_created_cwc2" type="MARK_DEBUG_PROBE" is_enabled="yes" const="false" trig="enable" data="enable"/>
+		<net name="SPI0_spi0_ss_0_out" clock="SYSCLK" inst="auto_created_cwc2" type="MARK_DEBUG_PROBE" is_enabled="yes" const="false" trig="enable" data="enable"/>
+		<net name="SPI0_spi0_ss_1_out" clock="SYSCLK" inst="auto_created_cwc2" type="MARK_DEBUG_PROBE" is_enabled="yes" const="false" trig="enable" data="enable"/>
+		<net name="SPI0_spi0_ss_2_out" clock="SYSCLK" inst="auto_created_cwc2" type="MARK_DEBUG_PROBE" is_enabled="yes" const="false" trig="enable" data="enable"/>
+		<net name="SPI_CLK" clock="SYSCLK" inst="auto_created_cwc2" type="MARK_DEBUG_PROBE" is_enabled="yes" const="false" trig="enable" data="enable"/>
+		<net name="SPI_DO" clock="SYSCLK" inst="auto_created_cwc2" type="MARK_DEBUG_PROBE" is_enabled="yes" const="false" trig="enable" data="enable"/>
+		<net name="SPI_ENB" clock="SYSCLK" inst="auto_created_cwc2" type="MARK_DEBUG_PROBE" is_enabled="yes" const="false" trig="enable" data="enable"/>
+		<net name="SYSCLK" clock="SYSCLK" inst="" type="MARK_DEBUG_PROBE" is_enabled="no" const="false" trig="enable" data="enable"/>
+		<net name="SPI_DI" clock="SYSCLK" inst="auto_created_cwc2" type="MARK_DEBUG_PROBE" is_enabled="yes" const="false" trig="enable" data="enable"/>
+		<net name="SPI0_spi0_miso_io" clock="FPGA_TOP_U/SYS_CLK_U/clk0_buf" inst="auto_created_cwc4" type="MARK_DEBUG_PROBE" is_enabled="yes" const="false" trig="enable" data="enable"/>
+		<net name="SPI0_spi0_mosi_io" clock="FPGA_TOP_U/SYS_CLK_U/clk0_buf" inst="auto_created_cwc4" type="MARK_DEBUG_PROBE" is_enabled="yes" const="false" trig="enable" data="enable"/>
+		<net name="SPI0_spi0_sclk_io" clock="FPGA_TOP_U/SYS_CLK_U/clk0_buf" inst="auto_created_cwc4" type="MARK_DEBUG_PROBE" is_enabled="yes" const="false" trig="enable" data="enable"/>
+		<net name="SPI0_spi0_ss_0_io" clock="FPGA_TOP_U/SYS_CLK_U/clk0_buf" inst="auto_created_cwc4" type="MARK_DEBUG_PROBE" is_enabled="yes" const="false" trig="enable" data="enable"/>
+		<net name="FPGA_TOP_U/FPGA_Reg_U/S_reset_n" clock="FPGA_TOP_U/FPGA_Reg_U/I_sys_clk" inst="auto_created_cwc1" type="MARK_DEBUG_PROBE" is_enabled="yes" const="false" trig="enable" data="enable"/>
+		<bus name="FPGA_TOP_U/FPGA_Reg_U/S_reset_cnt[7:0]" clock="FPGA_TOP_U/FPGA_Reg_U/I_sys_clk" inst="auto_created_cwc1" type="MARK_DEBUG_PROBE" is_enabled="yes">
+			<net name="FPGA_TOP_U/FPGA_Reg_U/S_reset_cnt[7]" const="false" data="enable" trig="enable"/>
+			<net name="FPGA_TOP_U/FPGA_Reg_U/S_reset_cnt[6]" const="false" data="enable" trig="enable"/>
+			<net name="FPGA_TOP_U/FPGA_Reg_U/S_reset_cnt[5]" const="false" data="enable" trig="enable"/>
+			<net name="FPGA_TOP_U/FPGA_Reg_U/S_reset_cnt[4]" const="false" data="enable" trig="enable"/>
+			<net name="FPGA_TOP_U/FPGA_Reg_U/S_reset_cnt[3]" const="false" data="enable" trig="enable"/>
+			<net name="FPGA_TOP_U/FPGA_Reg_U/S_reset_cnt[2]" const="false" data="enable" trig="enable"/>
+			<net name="FPGA_TOP_U/FPGA_Reg_U/S_reset_cnt[1]" const="false" data="enable" trig="enable"/>
+			<net name="FPGA_TOP_U/FPGA_Reg_U/S_reset_cnt[0]" const="false" data="enable" trig="enable"/>
+		</bus>
+		<net name="CLK_OUT" clock="" inst="" type="MARK_DEBUG_PROBE" is_enabled="no" const="false" trig="enable" data="enable"/>
+		<net name="RESETB" clock="FPGA_TOP_U/SYS_CLK_U/clk0_buf" inst="auto_created_cwc4" type="MARK_DEBUG_PROBE" is_enabled="yes" const="false" trig="enable" data="enable"/>
+	</watcher_nodes>
+	<instance name="auto_created_cwc1" id="0" ipgen="false" inst_enable="true">
+		<clock clk_name="FPGA_TOP_U/FPGA_Reg_U/I_sys_clk"/>
+		<config bram_name="auto_created_cwc1/wrapper_cwc_top/U_cwc_ram" debughub_name="" input_pipe_num="0" output_pipe_num="0" pwr_on_trigger="disable" capture_mode="disable" sample_depth="1024"/>
+		<signal_vec>
+			<watcher_nodes>
+				<net name="FPGA_TOP_U/FPGA_Reg_U/o_wait_to_rx_flag" cond="any" capture_cond="any"/>
+				<bus name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[31:0]" op="dont_care" capture_op="dont_care">
+					<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[31]" cond="low" capture_cond="low"/>
+					<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[30]" cond="low" capture_cond="low"/>
+					<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[29]" cond="low" capture_cond="low"/>
+					<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[28]" cond="low" capture_cond="low"/>
+					<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[27]" cond="low" capture_cond="low"/>
+					<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[26]" cond="low" capture_cond="low"/>
+					<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[25]" cond="low" capture_cond="low"/>
+					<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[24]" cond="low" capture_cond="low"/>
+					<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[23]" cond="low" capture_cond="low"/>
+					<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[22]" cond="low" capture_cond="low"/>
+					<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[21]" cond="low" capture_cond="low"/>
+					<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[20]" cond="low" capture_cond="low"/>
+					<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[19]" cond="low" capture_cond="low"/>
+					<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[18]" cond="low" capture_cond="low"/>
+					<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[17]" cond="low" capture_cond="low"/>
+					<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[16]" cond="low" capture_cond="low"/>
+					<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[15]" cond="low" capture_cond="low"/>
+					<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[14]" cond="low" capture_cond="low"/>
+					<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[13]" cond="low" capture_cond="low"/>
+					<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[12]" cond="low" capture_cond="low"/>
+					<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[11]" cond="low" capture_cond="low"/>
+					<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[10]" cond="low" capture_cond="low"/>
+					<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[9]" cond="low" capture_cond="low"/>
+					<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[8]" cond="low" capture_cond="low"/>
+					<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[7]" cond="low" capture_cond="low"/>
+					<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[6]" cond="low" capture_cond="low"/>
+					<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[5]" cond="low" capture_cond="low"/>
+					<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[4]" cond="low" capture_cond="low"/>
+					<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[3]" cond="low" capture_cond="low"/>
+					<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[2]" cond="low" capture_cond="low"/>
+					<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[1]" cond="low" capture_cond="low"/>
+					<net name="FPGA_TOP_U/FPGA_Reg_U/cnt_wait_to_rx[0]" cond="low" capture_cond="low"/>
+				</bus>
+				<net name="FPGA_TOP_U/FPGA_Reg_U/S_reset_n" cond="any" capture_cond="any"/>
+				<bus name="FPGA_TOP_U/FPGA_Reg_U/S_reset_cnt[7:0]" op="dont_care" capture_op="dont_care">
+					<net name="FPGA_TOP_U/FPGA_Reg_U/S_reset_cnt[7]" cond="low" capture_cond="low"/>
+					<net name="FPGA_TOP_U/FPGA_Reg_U/S_reset_cnt[6]" cond="low" capture_cond="low"/>
+					<net name="FPGA_TOP_U/FPGA_Reg_U/S_reset_cnt[5]" cond="low" capture_cond="low"/>
+					<net name="FPGA_TOP_U/FPGA_Reg_U/S_reset_cnt[4]" cond="low" capture_cond="low"/>
+					<net name="FPGA_TOP_U/FPGA_Reg_U/S_reset_cnt[3]" cond="low" capture_cond="low"/>
+					<net name="FPGA_TOP_U/FPGA_Reg_U/S_reset_cnt[2]" cond="low" capture_cond="low"/>
+					<net name="FPGA_TOP_U/FPGA_Reg_U/S_reset_cnt[1]" cond="low" capture_cond="low"/>
+					<net name="FPGA_TOP_U/FPGA_Reg_U/S_reset_cnt[0]" cond="low" capture_cond="low"/>
+				</bus>
+			</watcher_nodes>
+		</signal_vec>
+		<trigger name="auto_created_cwc1_trigger" position="127" window_num="1" window_depth="1024">
+			<condition level="1" enabled="yes" type="basic_and" capture_type="basic_and"/>
+		</trigger>
+		<logic_eram name="auto_created_cwc1/wrapper_cwc_top/U_cwc_ram" width="42" depth="1024">
+			<phy_eram name="auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/ramread0_syn_9" wid="0X00000624" rid="0X00000624" model_type="AL_PHY_ERAM" width_a="20" width_b="20" debuggable="enable" initialized="enable" width="20" depth="1024" address_offset="0" data_offset="0" address_step="1" num_section="1" section_size="42" width_per_section="20" bytes_in_per_section="1" working_mode_depth="1024" working_mode_width="20" working_mode_ecc="disable" working_mode_num_byte="2" working_mode_super_wide="disable"/>
+			<phy_eram name="auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/ramread0_syn_51" wid="0X00000622" rid="0X00000622" model_type="AL_PHY_ERAM" width_a="2" width_b="2" debuggable="enable" initialized="enable" width="2" depth="1024" address_offset="0" data_offset="40" address_step="1" num_section="1" section_size="42" width_per_section="2" bytes_in_per_section="1" working_mode_depth="8192" working_mode_width="2" working_mode_ecc="disable" working_mode_num_byte="1" working_mode_super_wide="disable"/>
+			<phy_eram name="auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/ramread0_syn_30" wid="0X00000621" rid="0X00000621" model_type="AL_PHY_ERAM" width_a="20" width_b="20" debuggable="enable" initialized="enable" width="20" depth="1024" address_offset="0" data_offset="20" address_step="1" num_section="1" section_size="42" width_per_section="20" bytes_in_per_section="1" working_mode_depth="1024" working_mode_width="20" working_mode_ecc="disable" working_mode_num_byte="2" working_mode_super_wide="disable"/>
+		</logic_eram>
+	</instance>
+	<instance name="auto_created_cwc2" id="1" ipgen="false" inst_enable="true">
+		<clock clk_name="SYSCLK"/>
+		<config bram_name="auto_created_cwc2/wrapper_cwc_top/U_cwc_ram" debughub_name="" input_pipe_num="0" output_pipe_num="0" pwr_on_trigger="disable" capture_mode="disable" sample_depth="1024"/>
+		<signal_vec>
+			<watcher_nodes>
+				<net name="SPI_0_io0_i" cond="any" capture_cond="any"/>
+				<net name="SPI_0_io0_o" cond="any" capture_cond="any"/>
+				<net name="SPI_0_io0_t" cond="any" capture_cond="any"/>
+				<net name="SPI_0_io1_i" cond="any" capture_cond="any"/>
+				<net name="SPI_0_io1_o" cond="any" capture_cond="any"/>
+				<net name="SPI_0_io1_t" cond="any" capture_cond="any"/>
+				<net name="SPI_0_sck_i" cond="any" capture_cond="any"/>
+				<net name="SPI_0_sck_o" cond="any" capture_cond="any"/>
+				<net name="SPI_0_sck_t" cond="any" capture_cond="any"/>
+				<net name="SPI_0_ss1_o" cond="any" capture_cond="any"/>
+				<net name="SPI_0_ss2_o" cond="any" capture_cond="any"/>
+				<net name="SPI_0_ss_i" cond="any" capture_cond="any"/>
+				<net name="SPI_0_ss_o" cond="any" capture_cond="any"/>
+				<net name="SPI_0_ss_t" cond="any" capture_cond="any"/>
+				<net name="FPGA_TOP_U/ADC_Interface_U/O_fifo64_overflow" cond="any" capture_cond="any"/>
+				<net name="SPI0_spi0_miso_in" cond="any" capture_cond="any"/>
+				<net name="SPI0_spi0_miso_oe" cond="any" capture_cond="any"/>
+				<net name="SPI0_spi0_miso_out" cond="any" capture_cond="any"/>
+				<net name="SPI0_spi0_mosi_in" cond="any" capture_cond="any"/>
+				<net name="SPI0_spi0_mosi_oe" cond="any" capture_cond="any"/>
+				<net name="SPI0_spi0_mosi_out" cond="any" capture_cond="any"/>
+				<net name="SPI0_spi0_sclk_in" cond="any" capture_cond="any"/>
+				<net name="SPI0_spi0_sclk_oe" cond="any" capture_cond="any"/>
+				<net name="SPI0_spi0_sclk_out" cond="any" capture_cond="any"/>
+				<net name="SPI0_spi0_ss_0_in" cond="any" capture_cond="any"/>
+				<net name="SPI0_spi0_ss_0_oe" cond="any" capture_cond="any"/>
+				<net name="SPI0_spi0_ss_0_out" cond="any" capture_cond="any"/>
+				<net name="SPI0_spi0_ss_1_out" cond="any" capture_cond="any"/>
+				<net name="SPI0_spi0_ss_2_out" cond="any" capture_cond="any"/>
+				<net name="SPI_CLK" cond="any" capture_cond="any"/>
+				<net name="SPI_DO" cond="any" capture_cond="any"/>
+				<net name="SPI_ENB" cond="any" capture_cond="any"/>
+				<net name="SPI_DI" cond="any" capture_cond="any"/>
+			</watcher_nodes>
+		</signal_vec>
+		<trigger name="auto_created_cwc2_trigger" position="127" window_num="1" window_depth="1024">
+			<condition level="1" enabled="yes" type="basic_and" capture_type="basic_and"/>
+		</trigger>
+		<logic_eram name="auto_created_cwc2/wrapper_cwc_top/U_cwc_ram" width="33" depth="1024">
+			<phy_eram name="auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/ramread0_syn_30" wid="0X00000823" rid="0X00000823" model_type="AL_PHY_ERAM" width_a="20" width_b="20" debuggable="enable" initialized="enable" width="13" depth="1024" address_offset="0" data_offset="20" address_step="1" num_section="1" section_size="33" width_per_section="13" bytes_in_per_section="1" working_mode_depth="1024" working_mode_width="20" working_mode_ecc="disable" working_mode_num_byte="2" working_mode_super_wide="disable"/>
+			<phy_eram name="auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/ramread0_syn_9" wid="0X00000623" rid="0X00000623" model_type="AL_PHY_ERAM" width_a="20" width_b="20" debuggable="enable" initialized="enable" width="20" depth="1024" address_offset="0" data_offset="0" address_step="1" num_section="1" section_size="33" width_per_section="20" bytes_in_per_section="1" working_mode_depth="1024" working_mode_width="20" working_mode_ecc="disable" working_mode_num_byte="2" working_mode_super_wide="disable"/>
+		</logic_eram>
+	</instance>
+	<instance name="auto_created_cwc4" id="2" ipgen="false" inst_enable="true">
+		<clock clk_name="FPGA_TOP_U/SYS_CLK_U/clk0_buf"/>
+		<config bram_name="auto_created_cwc4/wrapper_cwc_top/U_cwc_ram" debughub_name="" input_pipe_num="0" output_pipe_num="0" pwr_on_trigger="disable" capture_mode="disable" sample_depth="1024"/>
+		<signal_vec>
+			<watcher_nodes>
+				<net name="SPI0_spi0_miso_io" cond="any" capture_cond="any"/>
+				<net name="SPI0_spi0_mosi_io" cond="any" capture_cond="any"/>
+				<net name="SPI0_spi0_sclk_io" cond="any" capture_cond="any"/>
+				<net name="SPI0_spi0_ss_0_io" cond="falling" capture_cond="any"/>
+				<net name="RESETB" cond="any" capture_cond="any"/>
+			</watcher_nodes>
+		</signal_vec>
+		<trigger name="auto_created_cwc4_trigger" position="127" window_num="1" window_depth="1024">
+			<condition level="1" enabled="yes" type="basic_and" capture_type="basic_and"/>
+			<log>
+				<data name="log: 2026/ 1/28 13:52:12" trigger_en="yes" trigger_pos="127" sample_num="1024" window_num="1" window_depth="1024">11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000011111000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000011111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111100000000000000000000000000000001111111111000000000000000000001111100000111110000011111000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000011100111001110011100111001110011100111001110011100111001110011100111000110001100011000110001100011000110001100011000110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111</data>
+			</log>
+		</trigger>
+		<logic_eram name="auto_created_cwc4/wrapper_cwc_top/U_cwc_ram" width="5" depth="1024">
+			<phy_eram name="auto_created_cwc4/wrapper_cwc_top/U_cwc_ram/ramread0_syn_9" wid="0X00000625" rid="0X00000625" model_type="AL_PHY_ERAM" width_a="5" width_b="5" debuggable="enable" initialized="enable" width="5" depth="1024" address_offset="0" data_offset="0" address_step="1" num_section="1" section_size="5" width_per_section="5" bytes_in_per_section="1" working_mode_depth="4096" working_mode_width="5" working_mode_ecc="disable" working_mode_num_byte="1" working_mode_super_wide="disable"/>
+		</logic_eram>
+	</instance>
+</chipwatcher>

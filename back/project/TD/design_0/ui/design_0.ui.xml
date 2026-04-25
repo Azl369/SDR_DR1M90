@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ipxact:position xmlns:xsi="http" xmlns:ipxact="http" xmlns:anlogic="http" xsi:schemaLocation="http">
+    <ipxact:instances>
+        <ipxact:instance vendor="anlogic.com" library="ip" name="ARM_Processor_System_0" version="1.0">
+            <ipxact:xPos>127</ipxact:xPos>
+            <ipxact:yPos>-1</ipxact:yPos>
+            <ipxact:width>289</ipxact:width>
+            <ipxact:height>678</ipxact:height>
+            <ipxact:isPin>false</ipxact:isPin>
+            <ipxact:instBusPorts>
+                <ipxact:instBusPort>
+                    <ipxact:name>S_AXI_HP0</ipxact:name>
+                    <ipxact:isExpanded>false</ipxact:isExpanded>
+                </ipxact:instBusPort>
+                <ipxact:instBusPort>
+                    <ipxact:name>M_AXI_GP0</ipxact:name>
+                    <ipxact:isExpanded>false</ipxact:isExpanded>
+                </ipxact:instBusPort>
+                <ipxact:instBusPort>
+                    <ipxact:name>SPI0</ipxact:name>
+                    <ipxact:isExpanded>true</ipxact:isExpanded>
+                </ipxact:instBusPort>
+                <ipxact:instBusPort>
+                    <ipxact:name>SPI1</ipxact:name>
+                    <ipxact:isExpanded>false</ipxact:isExpanded>
+                </ipxact:instBusPort>
+                <ipxact:instBusPort>
+                    <ipxact:name>TC0</ipxact:name>
+                    <ipxact:isExpanded>false</ipxact:isExpanded>
+                </ipxact:instBusPort>
+            </ipxact:instBusPorts>
+        </ipxact:instance>
+        <ipxact:instance vendor="anlogic.com" library="ip" name="Processor_System_Reset_0" version="1.0">
+            <ipxact:xPos>121</ipxact:xPos>
+            <ipxact:yPos>-235</ipxact:yPos>
+            <ipxact:width>301</ipxact:width>
+            <ipxact:height>184</ipxact:height>
+            <ipxact:isPin>false</ipxact:isPin>
+            <ipxact:instBusPorts/>
+        </ipxact:instance>
+        <ipxact:instance vendor="anlogic.com" library="ip" name="PLL_0" version="1.0">
+            <ipxact:xPos>-82</ipxact:xPos>
+            <ipxact:yPos>139</ipxact:yPos>
+            <ipxact:width>123</ipxact:width>
+            <ipxact:height>106</ipxact:height>
+            <ipxact:isPin>false</ipxact:isPin>
+            <ipxact:instBusPorts/>
+        </ipxact:instance>
+    </ipxact:instances>
+    <ipxact:designPorts>
+        <ipxact:designPort name="SPI0">
+            <ipxact:xPos>662</ipxact:xPos>
+            <ipxact:yPos>65</ipxact:yPos>
+            <ipxact:width>15</ipxact:width>
+            <ipxact:height>10</ipxact:height>
+            <ipxact:isPin>false</ipxact:isPin>
+        </ipxact:designPort>
+        <ipxact:designPort name="peripheral_aresetn">
+            <ipxact:xPos>662</ipxact:xPos>
+            <ipxact:yPos>-91</ipxact:yPos>
+            <ipxact:width>15</ipxact:width>
+            <ipxact:height>10</ipxact:height>
+            <ipxact:isPin>false</ipxact:isPin>
+        </ipxact:designPort>
+        <ipxact:designPort name="refclk">
+            <ipxact:xPos>-322</ipxact:xPos>
+            <ipxact:yPos>192</ipxact:yPos>
+            <ipxact:width>15</ipxact:width>
+            <ipxact:height>10</ipxact:height>
+            <ipxact:isPin>false</ipxact:isPin>
+        </ipxact:designPort>
+        <ipxact:designPort name="p2f_clk0">
+            <ipxact:xPos>662</ipxact:xPos>
+            <ipxact:yPos>637</ipxact:yPos>
+            <ipxact:width>15</ipxact:width>
+            <ipxact:height>10</ipxact:height>
+            <ipxact:isPin>false</ipxact:isPin>
+        </ipxact:designPort>
+        <ipxact:designPort name="p2f_clk1">
+            <ipxact:xPos>662</ipxact:xPos>
+            <ipxact:yPos>611</ipxact:yPos>
+            <ipxact:width>15</ipxact:width>
+            <ipxact:height>10</ipxact:height>
+            <ipxact:isPin>false</ipxact:isPin>
+        </ipxact:designPort>
+        <ipxact:designPort name="p2f_clk2">
+            <ipxact:xPos>662</ipxact:xPos>
+            <ipxact:yPos>585</ipxact:yPos>
+            <ipxact:width>15</ipxact:width>
+            <ipxact:height>10</ipxact:height>
+            <ipxact:isPin>false</ipxact:isPin>
+        </ipxact:designPort>
+        <ipxact:designPort name="p2f_clk3">
+            <ipxact:xPos>662</ipxact:xPos>
+            <ipxact:yPos>559</ipxact:yPos>
+            <ipxact:width>15</ipxact:width>
+            <ipxact:height>10</ipxact:height>
+            <ipxact:isPin>false</ipxact:isPin>
+        </ipxact:designPort>
+        <ipxact:designPort name="S_AXI_HP0">
+            <ipxact:xPos>-322</ipxact:xPos>
+            <ipxact:yPos>134.6</ipxact:yPos>
+            <ipxact:width>15</ipxact:width>
+            <ipxact:height>10</ipxact:height>
+            <ipxact:isPin>false</ipxact:isPin>
+        </ipxact:designPort>
+    </ipxact:designPorts>
+    <ipxact:scrollBar>
+        <ipxact:hValue>0</ipxact:hValue>
+        <ipxact:vValue>0</ipxact:vValue>
+    </ipxact:scrollBar>
+    <ipxact:scale>
+        <ipxact:xScale>1</ipxact:xScale>
+        <ipxact:yScale>1</ipxact:yScale>
+    </ipxact:scale>
+</ipxact:position>

@@ -1,0 +1,7 @@
+CHIP=dr1m90
+HPF_FILE=anlogic_sdr.hpf
+MSS_FILE=system.mss
+OS=standalone
+PROCESSOR=apu-0
+PROJECT_LOCATION=E:/internal/dixinadc/project/FD/sdr_bsp
+PROJECT_NAME=sdr_bsp

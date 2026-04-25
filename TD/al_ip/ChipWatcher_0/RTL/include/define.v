@@ -1,0 +1,5 @@
+`define ChipWatcher_0_P0_Available
+`define ChipWatcher_0_P1_Available
+`define ChipWatcher_0_P2_Available
+`define ChipWatcher_0_P3_Available
+`define ChipWatcher_0_P4_Available

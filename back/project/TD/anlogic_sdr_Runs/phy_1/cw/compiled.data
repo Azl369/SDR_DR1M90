@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chip_watcher_data>
+<cwc_data version="1.0">
+    <instance name="auto_created_cwc1">
+        <watcher_nodes/>
+        <trigger_config/>
+    </instance>
+    <instance name="auto_created_cwc2">
+        <watcher_nodes>
+            <net name="SPI0_spi0_miso_in" original_name="SPI0_spi0_miso_in" synchronizable="true" color="#00ff00"/>
+            <net name="SPI0_spi0_miso_oe" original_name="SPI0_spi0_miso_oe" synchronizable="true" color="#00ff00"/>
+            <net name="SPI0_spi0_miso_out" original_name="SPI0_spi0_miso_out" synchronizable="true" color="#00ff00"/>
+            <net name="SPI0_spi0_mosi_in" original_name="SPI0_spi0_mosi_in" synchronizable="true" color="#00ff00"/>
+            <net name="SPI0_spi0_mosi_oe" original_name="SPI0_spi0_mosi_oe" synchronizable="true" color="#00ff00"/>
+            <net name="SPI0_spi0_mosi_out" original_name="SPI0_spi0_mosi_out" synchronizable="true" color="#00ff00"/>
+            <net name="SPI0_spi0_sclk_in" original_name="SPI0_spi0_sclk_in" synchronizable="true" color="#00ff00"/>
+            <net name="SPI0_spi0_sclk_oe" original_name="SPI0_spi0_sclk_oe" synchronizable="true" color="#00ff00"/>
+            <net name="SPI0_spi0_sclk_out" original_name="SPI0_spi0_sclk_out" synchronizable="true" color="#00ff00"/>
+            <net name="SPI0_spi0_ss_0_in" original_name="SPI0_spi0_ss_0_in" synchronizable="true" color="#00ff00"/>
+            <net name="SPI0_spi0_ss_0_oe" original_name="SPI0_spi0_ss_0_oe" synchronizable="true" color="#00ff00"/>
+            <net name="SPI0_spi0_ss_0_out" original_name="SPI0_spi0_ss_0_out" synchronizable="true" color="#00ff00"/>
+            <net name="SPI0_spi0_ss_1_out" original_name="SPI0_spi0_ss_1_out" synchronizable="true" color="#00ff00"/>
+            <net name="SPI0_spi0_ss_2_out" original_name="SPI0_spi0_ss_2_out" synchronizable="true" color="#00ff00"/>
+            <net name="SPI_0_io0_i" original_name="SPI_0_io0_i" synchronizable="true" color="#00ff00"/>
+            <net name="SPI_0_io0_o" original_name="SPI_0_io0_o" synchronizable="true" color="#00ff00"/>
+            <net name="SPI_0_io0_t" original_name="SPI_0_io0_t" synchronizable="true" color="#00ff00"/>
+            <net name="SPI_0_io1_i" original_name="SPI_0_io1_i" synchronizable="true" color="#00ff00"/>
+            <net name="SPI_0_io1_o" original_name="SPI_0_io1_o" synchronizable="true" color="#00ff00"/>
+            <net name="SPI_0_io1_t" original_name="SPI_0_io1_t" synchronizable="true" color="#00ff00"/>
+            <net name="SPI_0_sck_i" original_name="SPI_0_sck_i" synchronizable="true" color="#00ff00"/>
+            <net name="SPI_0_sck_o" original_name="SPI_0_sck_o" synchronizable="true" color="#00ff00"/>
+            <net name="SPI_0_sck_t" original_name="SPI_0_sck_t" synchronizable="true" color="#00ff00"/>
+            <net name="SPI_0_ss1_o" original_name="SPI_0_ss1_o" synchronizable="true" color="#00ff00"/>
+            <net name="SPI_0_ss2_o" original_name="SPI_0_ss2_o" synchronizable="true" color="#00ff00"/>
+            <net name="SPI_0_ss_i" original_name="SPI_0_ss_i" synchronizable="true" color="#00ff00"/>
+            <net name="SPI_0_ss_o" original_name="SPI_0_ss_o" synchronizable="true" color="#00ff00"/>
+            <net name="SPI_0_ss_t" original_name="SPI_0_ss_t" synchronizable="true" color="#00ff00"/>
+            <net name="SPI_CLK" original_name="SPI_CLK" synchronizable="true" color="#00ff00"/>
+            <net name="SPI_DI" original_name="SPI_DI" synchronizable="true" color="#00ff00"/>
+            <net name="SPI_DO" original_name="SPI_DO" synchronizable="true" color="#00ff00"/>
+            <net name="SPI_ENB" original_name="SPI_ENB" synchronizable="true" color="#00ff00"/>
+        </watcher_nodes>
+        <trigger_config>
+            <net name="SPI0_spi0_mosi_out" original_name="SPI0_spi0_mosi_out"/>
+            <net name="SPI0_spi0_sclk_out" original_name="SPI0_spi0_sclk_out"/>
+            <net name="SPI0_spi0_ss_0_out" original_name="SPI0_spi0_ss_0_out"/>
+            <net name="SPI_CLK" original_name="SPI_CLK"/>
+        </trigger_config>
+    </instance>
+    <instance name="auto_created_cwc4">
+        <watcher_nodes>
+            <net name="RESETB" original_name="RESETB" synchronizable="true" color="#00ff00"/>
+            <net name="SPI0_spi0_miso_io" original_name="SPI0_spi0_miso_io" synchronizable="true" color="#00ff00"/>
+            <net name="SPI0_spi0_mosi_io" original_name="SPI0_spi0_mosi_io" synchronizable="true" color="#00ff00"/>
+            <net name="SPI0_spi0_sclk_io" original_name="SPI0_spi0_sclk_io" synchronizable="true" color="#00ff00"/>
+            <net name="SPI0_spi0_ss_0_io" original_name="SPI0_spi0_ss_0_io" synchronizable="true" color="#00ff00"/>
+        </watcher_nodes>
+        <trigger_config>
+            <net name="SPI0_spi0_ss_0_io" original_name="SPI0_spi0_ss_0_io"/>
+        </trigger_config>
+    </instance>
+</cwc_data>

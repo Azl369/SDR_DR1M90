@@ -1,0 +1,415 @@
+Copyright (c) 2012-2025 Anlogic Inc., All Rights Reserved.
+----------------------------------------------------------------------------
+| Tool Version : Tang Dynasty v6.2.168974 Jul 17 2025 11:56:22              
+| Date         : Wed Jan 28 13:49:03 2026                                   
+| Command      : report_clock_utilization -file route_clock_utilization.txt 
+| Design       : FPGA_Z7020_TOP_PIN                                         
+| Device       : dr1_90-DR1M90GEG484                                        
+| Speed        : 2                                                          
+----------------------------------------------------------------------------
+
+Table of Contents
+-----------------
+A. Clock Utilization Report.
+B. Clock Buffer Info.
+C. IP Stat.
+
+
+------------------------------------------------------------------------------------------------------------
+----------------------------------------A. Clock Utilization Report.----------------------------------------
+------------------------------------------------------------------------------------------------------------
+
+1. Clock Buffer Utilization
++---------------+------+-----------+
+| Type          | Used | Available |
++---------------+------+-----------+
+| DR1_PHY_GCLK  |    7 |        32 |
+| DR1_PHY_IOCLK |    0 |        16 |
+| DR1_PHY_LCLK  |    0 |        20 |
+| DR1_PHY_MLCLK |    0 |         8 |
+| DR1_PHY_SCLK  |   19 |        72 |
++---------------+------+-----------+
+
+
+2. Global Clock Resource Stat.
++------------+------------+--------------+--------------------------------------------------------------------------+------------+------+-----------+-------------------+-------------+-------------+--------------+-----------------------+--------------------------------------------------------------------------------+
+| Global Idx | Source Idx | Global Type  | Inst.Pin                                                                 | Constraint | site | Location  | Load Clock Region | Clock Loads | Total Loads | Clock Period | Clock                 | Net                                                                            |
++------------+------------+--------------+--------------------------------------------------------------------------+------------+------+-----------+-------------------+-------------+-------------+--------------+-----------------------+--------------------------------------------------------------------------------+
+| gclk_0     | src_0      | DR1_PHY_GCLK | FPGA_TOP_U/SYS_CLK_U/bufg_feedback.clkout                                | None       | B    | x79y59z0  |                 4 |         880 |         880 |       20.000 | SYSCLK_50M            | FPGA_TOP_U/FPGA_Reg_U/I_sys_clk                                                |
+| gclk_1     | src_1      | DR1_PHY_GCLK | auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/clka_created_gclkinst.clkout | None       | B    | x79y59z2  |                 4 |         633 |         633 |       20.000 | SYSCLK_50M            | auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/clka_syn_1                         |
+| gclk_2     | src_2      | DR1_PHY_GCLK | cwc_jtck_created_gclkinst.clkout                                         | None       | T    | x79y59z16 |                 3 |         566 |         566 |      100.000 | config_inst.cwc_tck_o | cwc_jtck_syn_1                                                                 |
+| gclk_3     | src_3      | DR1_PHY_GCLK | FPGA_TOP_U/FPGA_Reg_U/BUFG_RESET_N.clkout                                | None       | B    | x79y59z3  |                 2 |           0 |          73 |              |                       | FPGA_TOP_U/FPGA_Reg_U/S_reset_n                                                |
+| gclk_4     | src_4      | DR1_PHY_GCLK | FPGA_TOP_U/BUFG_inst.clkout                                              | None       | T    | x79y59z18 |                 3 |          46 |          46 |              |                       | FPGA_TOP_U/S_DATA_CLK_D0                                                       |
+| gclk_5     | src_5      | DR1_PHY_GCLK | CPU_ARM/design_0/PLL_0/bufg_feedback.clkout                              | None       | B    | x79y59z1  |                 3 |          28 |          28 |       20.000 | SYSCLK_50M            | CPU_ARM/design_0/Processor_System_Reset_0/proc_sys_reset_a51ad0454263_Inst/clk |
+| gclk_6     | src_6      | DR1_PHY_GCLK | FPGA_TOP_U/LVDS_3489$DR1_LOGIC_BUFG_RX_CLK.clkout                        | None       | T    | x79y59z17 |                 1 |           1 |           1 |              |                       | FPGA_TOP_U/S_DATA_CLK_D                                                        |
++------------+------------+--------------+--------------------------------------------------------------------------+------------+------+-----------+-------------------+-------------+-------------+--------------+-----------------------+--------------------------------------------------------------------------------+
+
+
+3. Global Clock Source Stat.
++------------+------------+----------------+----------------------------------------------------------------------------+------------+------+-----------+-------------+-----------------+---------------------+-----------------------+--------------------------------------------------+
+| Source Idx | Global Idx | Source Type    | Inst.Pin                                                                   | Constraint | Site | Location  | Clock Loads | Non Clock Loads | Source Clock Period | Source Clock          | Net                                              |
++------------+------------+----------------+----------------------------------------------------------------------------+------------+------+-----------+-------------+-----------------+---------------------+-----------------------+--------------------------------------------------+
+| src_0      | gclk_0     | DR1_PHY_PLL    | FPGA_TOP_U/SYS_CLK_U/dr1_phy_pll_5fae269c6054_Inst/u_DR1_PHY_PLL.clkc[0]   | None       | N/A  | x123y0z0  |           1 |               0 |              20.000 | SYSCLK_50M            | FPGA_TOP_U/SYS_CLK_U/clk0_buf                    |
+| src_1      | gclk_1     | DR1_PHY_PAD    | SYSCLK_syn_4.di                                                            | None       | N/A  | x123y17z2 |           2 |               0 |              20.000 | SYSCLK_50M            | auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/clka |
+| src_2      | gclk_2     | DR1_PHY_CONFIG | config_inst.cwc_tck_o                                                      | None       | N/A  | x93y119z0 |           1 |               0 |             100.000 | config_inst.cwc_tck_o | cwc_jtck                                         |
+| src_3      | gclk_3     | DR1_PHY_LSLICE | FPGA_TOP_U/FPGA_Reg_U/S_reset_cnt_reg[7]_syn_2.oqa                         | None       | N/A  | x70y50z0  |           1 |               4 |                     |                       | FPGA_TOP_U/FPGA_Reg_U/S_reset_cnt[7]             |
+| src_4      | gclk_4     | DR1_PHY_GCLK   | FPGA_TOP_U/LVDS_3489$DR1_LOGIC_BUFG_RX_CLK.clkout                          | None       | T    | x79y59z17 |           1 |               0 |                     |                       | FPGA_TOP_U/S_DATA_CLK_D                          |
+| src_5      | gclk_5     | DR1_PHY_PLL    | CPU_ARM/design_0/PLL_0/dr1_phy_pll_63064c9f2a60_Inst/u_DR1_PHY_PLL.clkc[0] | None       | N/A  | x123y39z0 |           1 |               0 |              20.000 | SYSCLK_50M            | CPU_ARM/design_0/PLL_0/clk0_buf                  |
+| src_6      | gclk_6     | DR1_PHY_PAD    | DATA_CLK_P_syn_2.di                                                        | None       | N/A  | x123y41z0 |           1 |               0 |                     |                       | DATA_CLK_P_dup_1                                 |
++------------+------------+----------------+----------------------------------------------------------------------------+------------+------+-----------+-------------+-----------------+---------------------+-----------------------+--------------------------------------------------+
+
+
+4. Local Clock Resource Stat.
++-----------+----------------+-----------------------------------------------------------------------+------------+------+-----------+-------------+-------------+--------------+-----------------------+----------------------------------------------------------------------------+
+| Local Idx | Type           | Inst.Pin                                                              | Constraint | site | Location  | Clock Loads | Total Loads | Clock Period | Clock                 | Net                                                                        |
++-----------+----------------+-----------------------------------------------------------------------+------------+------+-----------+-------------+-------------+--------------+-----------------------+----------------------------------------------------------------------------+
+| local_9   | DR1_PHY_SCLK   | FPGA_TOP_U/FPGA_Reg_U/BUFG_RESET_N_auto_created_sclk_s_0_l_bk4.clkout | None       | S0 L | x79y19z3  |           0 |          48 |              |                       | FPGA_TOP_U/FPGA_Reg_U/BUFG_RESET_N_auto_created_sclk_s_0_l_bk4_sclk_outnet |
+| local_12  | DR1_PHY_SCLK   | FPGA_TOP_U/FPGA_Reg_U/BUFG_RESET_N_auto_created_sclk_s_1_l_bk6.clkout | None       | S1 L | x79y59z5  |           0 |          25 |              |                       | FPGA_TOP_U/FPGA_Reg_U/BUFG_RESET_N_auto_created_sclk_s_1_l_bk6_sclk_outnet |
+| local_14  | DR1_PHY_LSLICE | FPGA_TOP_U/FPGA_Reg_U/S_reset_cnt_reg[7]_syn_2.oqa                    | None       | N/A  | x70y50z0  |           1 |           5 |              |                       | FPGA_TOP_U/FPGA_Reg_U/S_reset_cnt[7]                                       |
+| local_18  | DR1_PHY_PAD    | DATA_CLK_P_syn_2.di                                                   | None       | N/A  | x123y41z0 |           1 |           1 |              |                       | DATA_CLK_P_dup_1                                                           |
+| local_21  | DR1_PHY_CONFIG | config_inst.cwc_tck_o                                                 | None       | N/A  | x93y119z0 |           1 |           1 |      100.000 | config_inst.cwc_tck_o | cwc_jtck                                                                   |
++-----------+----------------+-----------------------------------------------------------------------+------------+------+-----------+-------------+-------------+--------------+-----------------------+----------------------------------------------------------------------------+
+
+
+5. Clock Region Resource Stat.
++-------------------+------------------+------------------+------------------+------------------+------------------+------------------+------------------+
+|                   |   Global Clock   | PH1_PHY_SCLK_V2  | PH1_PHY_LCLK_V2  | PH1_PHY_MLCLK_V2 | PH1_PHY_HP_MLCLK |  PH1_PHY_IOCLK   | PH1_PHY_HP_IOCLK |
++-------------------+--------+---------+--------+---------+--------+---------+--------+---------+--------+---------+--------+---------+--------+---------+
+| Clock Region Name | Used   | Avail   | Used   | Avail   | Used   | Avail   | Used   | Avail   | Used   | Avail   | Used   | Avail   | Used   | Avail   |
++-------------------+--------+---------+--------+---------+--------+---------+--------+---------+--------+---------+--------+---------+--------+---------+
+| X0Y0              |      4 |      12 |      0 |       0 |      0 |       0 |      0 |       0 |      0 |       0 |      0 |       0 |      0 |       0 |
+| X1Y0              |      3 |      12 |      0 |       0 |      0 |       0 |      0 |       0 |      0 |       0 |      0 |       0 |      0 |       0 |
+| X0Y1              |      6 |      12 |      0 |       0 |      0 |       0 |      0 |       0 |      0 |       0 |      0 |       0 |      0 |       0 |
+| X1Y1              |      4 |      12 |      0 |       0 |      0 |       0 |      0 |       0 |      0 |       0 |      0 |       0 |      0 |       0 |
+| X0Y2              |      1 |      12 |      0 |       0 |      0 |       0 |      0 |       0 |      0 |       0 |      0 |       0 |      0 |       0 |
+| X1Y2              |      1 |      12 |      0 |       0 |      0 |       0 |      0 |       0 |      0 |       0 |      0 |       0 |      0 |       0 |
++-------------------+--------+---------+--------+---------+--------+---------+--------+---------+--------+---------+--------+---------+--------+---------+
+
+
+6. Track Utilization.
++----+----+----+
+|    | X0 | X1 |
++----+----+----+
+| Y2 |  1 |  1 |
+| Y1 |  6 |  4 |
+| Y0 |  4 |  3 |
++----+----+----+
+
+
+7. Global Clock gclk_0 Stat.
++------------+--------------+-------------------------------------------+-------------------+------------+-------------+----------------+----------+---------------------------------+---------------------+------------------+--------------------+---------------------+---------------------------+----------------+
+| Global Idx | Type         | Driver.Pin                                | Driver Region (D) | Clock      | Period (ns) | Waveform (ns)  | Root (R) | Net                             | FanoutGroup1        | FanoutGroup2     | FanoutGroup3       | FanoutGroup4        | FanoutGroup5              | FanoutGroup6   |
++------------+--------------+-------------------------------------------+-------------------+------------+-------------+----------------+----------+---------------------------------+---------------------+------------------+--------------------+---------------------+---------------------------+----------------+
+| gclk_0     | DR1_PHY_GCLK | FPGA_TOP_U/SYS_CLK_U/bufg_feedback.clkout | B                 | SYSCLK_50M |      20.000 | {0.000 10.000} | N/A      | FPGA_TOP_U/FPGA_Reg_U/I_sys_clk | DR1_PHY_LSLICE(822) | DR1_PHY_ERAM(24) | DR1_PHY_MSLICE(24) | DR1_PHY_FIFOCTRL(5) | DR1_PHY_SHIFTERHARDCON(3) | DR1_PHY_PLL(2) |
++------------+--------------+-------------------------------------------+-------------------+------------+-------------+----------------+----------+---------------------------------+---------------------+------------------+--------------------+---------------------+---------------------------+----------------+
++----+-----+----+
+|    | X0  | X1 |
++----+-----+----+
+| Y2 |   0 |  0 |
+| Y1 | 669 | 75 |
+| Y0 | 133 |  3 |
++----+-----+----+
+
+
+8. Global Clock gclk_1 Stat.
++------------+--------------+--------------------------------------------------------------------------+-------------------+------------+-------------+----------------+----------+--------------------------------------------------------+---------------------+--------------------+-----------------+---------------------------+
+| Global Idx | Type         | Driver.Pin                                                               | Driver Region (D) | Clock      | Period (ns) | Waveform (ns)  | Root (R) | Net                                                    | FanoutGroup1        | FanoutGroup2       | FanoutGroup3    | FanoutGroup4              |
++------------+--------------+--------------------------------------------------------------------------+-------------------+------------+-------------+----------------+----------+--------------------------------------------------------+---------------------+--------------------+-----------------+---------------------------+
+| gclk_1     | DR1_PHY_GCLK | auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/clka_created_gclkinst.clkout | B                 | SYSCLK_50M |      20.000 | {0.000 10.000} | N/A      | auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/clka_syn_1 | DR1_PHY_LSLICE(613) | DR1_PHY_MSLICE(16) | DR1_PHY_ERAM(2) | DR1_PHY_SHIFTERHARDCON(2) |
++------------+--------------+--------------------------------------------------------------------------+-------------------+------------+-------------+----------------+----------+--------------------------------------------------------+---------------------+--------------------+-----------------+---------------------------+
++----+-----+-----+
+|    | X0  | X1  |
++----+-----+-----+
+| Y2 |   0 |   0 |
+| Y1 | 391 | 136 |
+| Y0 | 105 |   1 |
++----+-----+-----+
+
+
+9. Global Clock gclk_2 Stat.
++------------+--------------+----------------------------------+-------------------+-----------------------+-------------+----------------+----------+----------------+---------------------+
+| Global Idx | Type         | Driver.Pin                       | Driver Region (D) | Clock                 | Period (ns) | Waveform (ns)  | Root (R) | Net            | FanoutGroup1        |
++------------+--------------+----------------------------------+-------------------+-----------------------+-------------+----------------+----------+----------------+---------------------+
+| gclk_2     | DR1_PHY_GCLK | cwc_jtck_created_gclkinst.clkout | T                 | config_inst.cwc_tck_o |     100.000 | {0.000 50.000} | N/A      | cwc_jtck_syn_1 | DR1_PHY_LSLICE(566) |
++------------+--------------+----------------------------------+-------------------+-----------------------+-------------+----------------+----------+----------------+---------------------+
++----+-----+-----+
+|    | X0  | X1  |
++----+-----+-----+
+| Y2 |   0 |   0 |
+| Y1 | 360 | 123 |
+| Y0 |  83 |   0 |
++----+-----+-----+
+
+
+10. Global Clock gclk_3 Stat.
++------------+--------------+-------------------------------------------+-------------------+-------+-------------+---------------+----------+---------------------------------+--------------------+
+| Global Idx | Type         | Driver.Pin                                | Driver Region (D) | Clock | Period (ns) | Waveform (ns) | Root (R) | Net                             | FanoutGroup1       |
++------------+--------------+-------------------------------------------+-------------------+-------+-------------+---------------+----------+---------------------------------+--------------------+
+| gclk_3     | DR1_PHY_GCLK | FPGA_TOP_U/FPGA_Reg_U/BUFG_RESET_N.clkout | B                 |       |             |               | N/A      | FPGA_TOP_U/FPGA_Reg_U/S_reset_n | DR1_PHY_LSLICE(73) |
++------------+--------------+-------------------------------------------+-------------------+-------+-------------+---------------+----------+---------------------------------+--------------------+
++----+----+----+
+|    | X0 | X1 |
++----+----+----+
+| Y2 |  0 |  0 |
+| Y1 | 25 |  0 |
+| Y0 | 48 |  0 |
++----+----+----+
+
+
+11. Global Clock gclk_4 Stat.
++------------+--------------+-----------------------------+-------------------+-------+-------------+---------------+----------+--------------------------+--------------------+----------------+-----------------+---------------------+
+| Global Idx | Type         | Driver.Pin                  | Driver Region (D) | Clock | Period (ns) | Waveform (ns) | Root (R) | Net                      | FanoutGroup1       | FanoutGroup2   | FanoutGroup3    | FanoutGroup4        |
++------------+--------------+-----------------------------+-------------------+-------+-------------+---------------+----------+--------------------------+--------------------+----------------+-----------------+---------------------+
+| gclk_4     | DR1_PHY_GCLK | FPGA_TOP_U/BUFG_inst.clkout | T                 |       |             |               | N/A      | FPGA_TOP_U/S_DATA_CLK_D0 | DR1_PHY_LSLICE(29) | DR1_PHY_PAD(8) | DR1_PHY_ERAM(6) | DR1_PHY_FIFOCTRL(3) |
++------------+--------------+-----------------------------+-------------------+-------+-------------+---------------+----------+--------------------------+--------------------+----------------+-----------------+---------------------+
++----+----+----+
+|    | X0 | X1 |
++----+----+----+
+| Y2 |  0 |  4 |
+| Y1 | 31 | 11 |
+| Y0 |  0 |  0 |
++----+----+----+
+
+
+12. Global Clock gclk_5 Stat.
++------------+--------------+---------------------------------------------+-------------------+------------+-------------+----------------+----------+--------------------------------------------------------------------------------+--------------------+-----------------------------+----------------+
+| Global Idx | Type         | Driver.Pin                                  | Driver Region (D) | Clock      | Period (ns) | Waveform (ns)  | Root (R) | Net                                                                            | FanoutGroup1       | FanoutGroup2                | FanoutGroup3   |
++------------+--------------+---------------------------------------------+-------------------+------------+-------------+----------------+----------+--------------------------------------------------------------------------------+--------------------+-----------------------------+----------------+
+| gclk_5     | DR1_PHY_GCLK | CPU_ARM/design_0/PLL_0/bufg_feedback.clkout | B                 | SYSCLK_50M |      20.000 | {0.000 10.000} | N/A      | CPU_ARM/design_0/Processor_System_Reset_0/proc_sys_reset_a51ad0454263_Inst/clk | DR1_PHY_LSLICE(25) | DR1_PHY_PROCESSOR_SYSTEM(2) | DR1_PHY_PLL(1) |
++------------+--------------+---------------------------------------------+-------------------+------------+-------------+----------------+----------+--------------------------------------------------------------------------------+--------------------+-----------------------------+----------------+
++----+----+----+
+|    | X0 | X1 |
++----+----+----+
+| Y2 |  1 |  0 |
+| Y1 | 26 |  0 |
+| Y0 |  0 |  1 |
++----+----+----+
+
+
+13. Global Clock gclk_6 Stat.
++------------+--------------+---------------------------------------------------+-------------------+-------+-------------+---------------+----------+-------------------------+-----------------+
+| Global Idx | Type         | Driver.Pin                                        | Driver Region (D) | Clock | Period (ns) | Waveform (ns) | Root (R) | Net                     | FanoutGroup1    |
++------------+--------------+---------------------------------------------------+-------------------+-------+-------------+---------------+----------+-------------------------+-----------------+
+| gclk_6     | DR1_PHY_GCLK | FPGA_TOP_U/LVDS_3489$DR1_LOGIC_BUFG_RX_CLK.clkout | T                 |       |             |               | N/A      | FPGA_TOP_U/S_DATA_CLK_D | DR1_PHY_GCLK(1) |
++------------+--------------+---------------------------------------------------+-------------------+-------+-------------+---------------+----------+-------------------------+-----------------+
++----+----+----+
+|    | X0 | X1 |
++----+----+----+
+| Y2 |  0 |  0 |
+| Y1 |  1 |  0 |
+| Y0 |  0 |  0 |
++----+----+----+
+
+
+14. Region X0Y0
++---------+-------+--------------+------------+-------------+-------------+-----------------------------------------------------------------------------------------------------------+---------------------+-------------------+---------------------------+
+| Idx     | Track | Type         | Constraint | Clock Loads | Total Loads | Net                                                                                                       | FanoutGroup1        | FanoutGroup2      | FanoutGroup3              |
++---------+-------+--------------+------------+-------------+-------------+-----------------------------------------------------------------------------------------------------------+---------------------+-------------------+---------------------------+
+| gclk_0  | 0     | DR1_PHY_GCLK | None       |         133 |         133 | FPGA_TOP_U/FPGA_Reg_U/I_sys_clk                                                                           | DR1_PHY_LSLICE(124) | DR1_PHY_MSLICE(8) | DR1_PHY_SHIFTERHARDCON(1) |
+| gclk_1  | 1     | DR1_PHY_GCLK | None       |         105 |         105 | auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/clka_syn_1                                                    | DR1_PHY_LSLICE(105) |                   |                           |
+| gclk_2  | 2     | DR1_PHY_GCLK | None       |          83 |          83 | cwc_jtck_syn_1                                                                                            | DR1_PHY_LSLICE(83)  |                   |                           |
+| gclk_3  | 3     | DR1_PHY_GCLK | None       |           0 |          48 | FPGA_TOP_U/FPGA_Reg_U/S_reset_n                                                                           | DR1_PHY_LSLICE(48)  |                   |                           |
+|         |       |              |            |             |             |                                                                                                           |                     |                   |                           |
+| local_4 | N/A   | DR1_PHY_SCLK | None       |         133 |         133 | FPGA_TOP_U/SYS_CLK_U/bufg_feedback_auto_created_sclk_s_0_l_bk1_sclk_outnet                                | DR1_PHY_LSLICE(124) | DR1_PHY_MSLICE(8) | DR1_PHY_SHIFTERHARDCON(1) |
+| local_6 | N/A   | DR1_PHY_SCLK | None       |         105 |         105 | auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/clka_created_gclkinst_auto_created_sclk_s_0_l_bk2_sclk_outnet | DR1_PHY_LSLICE(105) |                   |                           |
+| local_7 | N/A   | DR1_PHY_SCLK | None       |          83 |          83 | cwc_jtck_created_gclkinst_auto_created_sclk_s_0_l_bk3_sclk_outnet                                         | DR1_PHY_LSLICE(83)  |                   |                           |
+| local_9 | N/A   | DR1_PHY_SCLK | None       |           0 |          48 | FPGA_TOP_U/FPGA_Reg_U/BUFG_RESET_N_auto_created_sclk_s_0_l_bk4_sclk_outnet                                | DR1_PHY_LSLICE(48)  |                   |                           |
++---------+-------+--------------+------------+-------------+-------------+-----------------------------------------------------------------------------------------------------------+---------------------+-------------------+---------------------------+
+
+
+15. Region X1Y0
++----------+-------+--------------+------------+-------------+-------------+-----------------------------------------------------------------------------------------------------------+-------------------+-------------------+
+| Idx      | Track | Type         | Constraint | Clock Loads | Total Loads | Net                                                                                                       | FanoutGroup1      | FanoutGroup2      |
++----------+-------+--------------+------------+-------------+-------------+-----------------------------------------------------------------------------------------------------------+-------------------+-------------------+
+| gclk_0   | 1     | DR1_PHY_GCLK | None       |           3 |           3 | FPGA_TOP_U/FPGA_Reg_U/I_sys_clk                                                                           | DR1_PHY_PLL(2)    | DR1_PHY_LSLICE(1) |
+| gclk_1   | 2     | DR1_PHY_GCLK | None       |           1 |           1 | auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/clka_syn_1                                                    | DR1_PHY_LSLICE(1) |                   |
+| gclk_5   | 0     | DR1_PHY_GCLK | None       |           1 |           1 | CPU_ARM/design_0/Processor_System_Reset_0/proc_sys_reset_a51ad0454263_Inst/clk                            | DR1_PHY_PLL(1)    |                   |
+|          |       |              |            |             |             |                                                                                                           |                   |                   |
+| local_16 | N/A   | DR1_PHY_SCLK | None       |           3 |           3 | FPGA_TOP_U/SYS_CLK_U/bufg_feedback_auto_created_sclk_s_0_r_bk2_sclk_outnet                                | DR1_PHY_PLL(2)    | DR1_PHY_LSLICE(1) |
+| local_17 | N/A   | DR1_PHY_PAD  | None       |           1 |           1 | auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/clka                                                          | DR1_PHY_PLL(1)    |                   |
+| local_22 | N/A   | DR1_PHY_SCLK | None       |           1 |           1 | CPU_ARM/design_0/PLL_0/bufg_feedback_auto_created_sclk_s_0_r_bk1_sclk_outnet                              | DR1_PHY_PLL(1)    |                   |
+| local_23 | N/A   | DR1_PHY_SCLK | None       |           1 |           1 | auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/clka_created_gclkinst_auto_created_sclk_s_0_r_bk3_sclk_outnet | DR1_PHY_LSLICE(1) |                   |
++----------+-------+--------------+------------+-------------+-------------+-----------------------------------------------------------------------------------------------------------+-------------------+-------------------+
+
+
+16. Region X0Y1
++----------+-------+----------------+------------+-------------+-------------+-----------------------------------------------------------------------------------------------------------+---------------------+-----------------------------+---------------------+---------------------------+---------------------------+
+| Idx      | Track | Type           | Constraint | Clock Loads | Total Loads | Net                                                                                                       | FanoutGroup1        | FanoutGroup2                | FanoutGroup3        | FanoutGroup4              | FanoutGroup5              |
++----------+-------+----------------+------------+-------------+-------------+-----------------------------------------------------------------------------------------------------------+---------------------+-----------------------------+---------------------+---------------------------+---------------------------+
+| gclk_0   | 0     | DR1_PHY_GCLK   | None       |         669 |         669 | FPGA_TOP_U/FPGA_Reg_U/I_sys_clk                                                                           | DR1_PHY_LSLICE(631) | DR1_PHY_ERAM(24)            | DR1_PHY_MSLICE(8)   | DR1_PHY_FIFOCTRL(5)       | DR1_PHY_SHIFTERHARDCON(1) |
+| gclk_1   | 1     | DR1_PHY_GCLK   | None       |         391 |         391 | auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/clka_syn_1                                                    | DR1_PHY_LSLICE(380) | DR1_PHY_MSLICE(8)           | DR1_PHY_ERAM(2)     | DR1_PHY_SHIFTERHARDCON(1) |                           |
+| gclk_2   | 2     | DR1_PHY_GCLK   | None       |         360 |         360 | cwc_jtck_syn_1                                                                                            | DR1_PHY_LSLICE(360) |                             |                     |                           |                           |
+| gclk_3   | 5     | DR1_PHY_GCLK   | None       |           0 |          25 | FPGA_TOP_U/FPGA_Reg_U/S_reset_n                                                                           | DR1_PHY_LSLICE(25)  |                             |                     |                           |                           |
+| gclk_4   | 3     | DR1_PHY_GCLK   | None       |          31 |          31 | FPGA_TOP_U/S_DATA_CLK_D0                                                                                  | DR1_PHY_LSLICE(22)  | DR1_PHY_ERAM(6)             | DR1_PHY_FIFOCTRL(3) |                           |                           |
+| gclk_5   | 4     | DR1_PHY_GCLK   | None       |          26 |          26 | CPU_ARM/design_0/Processor_System_Reset_0/proc_sys_reset_a51ad0454263_Inst/clk                            | DR1_PHY_LSLICE(25)  | DR1_PHY_PROCESSOR_SYSTEM(1) |                     |                           |                           |
+| gclk_6   | N/A   | DR1_PHY_GCLK   | None       |           1 |           1 | FPGA_TOP_U/S_DATA_CLK_D                                                                                   | DR1_PHY_GCLK(1)     |                             |                     |                           |                           |
+|          |       |                |            |             |             |                                                                                                           |                     |                             |                     |                           |                           |
+| local_0  | N/A   | DR1_PHY_SCLK   | None       |         669 |         669 | FPGA_TOP_U/SYS_CLK_U/bufg_feedback_auto_created_sclk_s_1_l_bk1_sclk_outnet                                | DR1_PHY_LSLICE(631) | DR1_PHY_ERAM(24)            | DR1_PHY_MSLICE(8)   | DR1_PHY_FIFOCTRL(5)       | DR1_PHY_SHIFTERHARDCON(1) |
+| local_1  | N/A   | DR1_PHY_SCLK   | None       |         391 |         391 | auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/clka_created_gclkinst_auto_created_sclk_s_1_l_bk2_sclk_outnet | DR1_PHY_LSLICE(380) | DR1_PHY_MSLICE(8)           | DR1_PHY_ERAM(2)     | DR1_PHY_SHIFTERHARDCON(1) |                           |
+| local_2  | N/A   | DR1_PHY_SCLK   | None       |         360 |         360 | cwc_jtck_created_gclkinst_auto_created_sclk_s_1_l_bk3_sclk_outnet                                         | DR1_PHY_LSLICE(360) |                             |                     |                           |                           |
+| local_10 | N/A   | DR1_PHY_SCLK   | None       |          31 |          31 | FPGA_TOP_U/BUFG_inst_auto_created_sclk_s_1_l_bk4_sclk_outnet                                              | DR1_PHY_LSLICE(22)  | DR1_PHY_ERAM(6)             | DR1_PHY_FIFOCTRL(3) |                           |                           |
+| local_11 | N/A   | DR1_PHY_SCLK   | None       |          26 |          26 | CPU_ARM/design_0/PLL_0/bufg_feedback_auto_created_sclk_s_1_l_bk5_sclk_outnet                              | DR1_PHY_LSLICE(25)  | DR1_PHY_PROCESSOR_SYSTEM(1) |                     |                           |                           |
+| local_12 | N/A   | DR1_PHY_SCLK   | None       |           0 |          25 | FPGA_TOP_U/FPGA_Reg_U/BUFG_RESET_N_auto_created_sclk_s_1_l_bk6_sclk_outnet                                | DR1_PHY_LSLICE(25)  |                             |                     |                           |                           |
+| local_14 | N/A   | DR1_PHY_LSLICE | None       |           1 |           5 | FPGA_TOP_U/FPGA_Reg_U/S_reset_cnt[7]                                                                      | DR1_PHY_LSLICE(4)   | DR1_PHY_GCLK(1)             |                     |                           |                           |
+| local_17 | N/A   | DR1_PHY_PAD    | None       |           1 |           1 | auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/clka                                                          | DR1_PHY_GCLK(1)     |                             |                     |                           |                           |
+| local_18 | N/A   | DR1_PHY_PAD    | None       |           1 |           1 | DATA_CLK_P_dup_1                                                                                          | DR1_PHY_GCLK(1)     |                             |                     |                           |                           |
+| local_19 | N/A   | DR1_PHY_PLL    | None       |           1 |           1 | CPU_ARM/design_0/PLL_0/clk0_buf                                                                           | DR1_PHY_GCLK(1)     |                             |                     |                           |                           |
+| local_20 | N/A   | DR1_PHY_PLL    | None       |           1 |           1 | FPGA_TOP_U/SYS_CLK_U/clk0_buf                                                                             | DR1_PHY_GCLK(1)     |                             |                     |                           |                           |
+| local_21 | N/A   | DR1_PHY_CONFIG | None       |           1 |           1 | cwc_jtck                                                                                                  | DR1_PHY_GCLK(1)     |                             |                     |                           |                           |
++----------+-------+----------------+------------+-------------+-------------+-----------------------------------------------------------------------------------------------------------+---------------------+-----------------------------+---------------------+---------------------------+---------------------------+
+
+
+17. Region X1Y1
++----------+-------+--------------+------------+-------------+-------------+-----------------------------------------------------------------------------------------------------------+---------------------+-------------------+---------------------------+
+| Idx      | Track | Type         | Constraint | Clock Loads | Total Loads | Net                                                                                                       | FanoutGroup1        | FanoutGroup2      | FanoutGroup3              |
++----------+-------+--------------+------------+-------------+-------------+-----------------------------------------------------------------------------------------------------------+---------------------+-------------------+---------------------------+
+| gclk_0   | 2     | DR1_PHY_GCLK | None       |          75 |          75 | FPGA_TOP_U/FPGA_Reg_U/I_sys_clk                                                                           | DR1_PHY_LSLICE(66)  | DR1_PHY_MSLICE(8) | DR1_PHY_SHIFTERHARDCON(1) |
+| gclk_1   | 0     | DR1_PHY_GCLK | None       |         136 |         136 | auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/clka_syn_1                                                    | DR1_PHY_LSLICE(127) | DR1_PHY_MSLICE(8) | DR1_PHY_SHIFTERHARDCON(1) |
+| gclk_2   | 1     | DR1_PHY_GCLK | None       |         123 |         123 | cwc_jtck_syn_1                                                                                            | DR1_PHY_LSLICE(123) |                   |                           |
+| gclk_4   | 3     | DR1_PHY_GCLK | None       |          11 |          11 | FPGA_TOP_U/S_DATA_CLK_D0                                                                                  | DR1_PHY_LSLICE(7)   | DR1_PHY_PAD(4)    |                           |
+|          |       |              |            |             |             |                                                                                                           |                     |                   |                           |
+| local_3  | N/A   | DR1_PHY_SCLK | None       |         136 |         136 | auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/clka_created_gclkinst_auto_created_sclk_s_1_r_bk1_sclk_outnet | DR1_PHY_LSLICE(127) | DR1_PHY_MSLICE(8) | DR1_PHY_SHIFTERHARDCON(1) |
+| local_5  | N/A   | DR1_PHY_SCLK | None       |         123 |         123 | cwc_jtck_created_gclkinst_auto_created_sclk_s_1_r_bk2_sclk_outnet                                         | DR1_PHY_LSLICE(123) |                   |                           |
+| local_8  | N/A   | DR1_PHY_SCLK | None       |          75 |          75 | FPGA_TOP_U/SYS_CLK_U/bufg_feedback_auto_created_sclk_s_1_r_bk3_sclk_outnet                                | DR1_PHY_LSLICE(66)  | DR1_PHY_MSLICE(8) | DR1_PHY_SHIFTERHARDCON(1) |
+| local_13 | N/A   | DR1_PHY_SCLK | None       |          11 |          11 | FPGA_TOP_U/BUFG_inst_auto_created_sclk_s_1_r_bk4_sclk_outnet                                              | DR1_PHY_LSLICE(7)   | DR1_PHY_PAD(4)    |                           |
++----------+-------+--------------+------------+-------------+-------------+-----------------------------------------------------------------------------------------------------------+---------------------+-------------------+---------------------------+
+
+
+18. Region X0Y2
++----------+-------+--------------+------------+-------------+-------------+--------------------------------------------------------------------------------+-----------------------------+
+| Idx      | Track | Type         | Constraint | Clock Loads | Total Loads | Net                                                                            | FanoutGroup1                |
++----------+-------+--------------+------------+-------------+-------------+--------------------------------------------------------------------------------+-----------------------------+
+| gclk_5   | 0     | DR1_PHY_GCLK | None       |           1 |           1 | CPU_ARM/design_0/Processor_System_Reset_0/proc_sys_reset_a51ad0454263_Inst/clk | DR1_PHY_PROCESSOR_SYSTEM(1) |
+|          |       |              |            |             |             |                                                                                |                             |
+| local_24 | N/A   | DR1_PHY_SCLK | None       |           1 |           1 | CPU_ARM/design_0/PLL_0/bufg_feedback_auto_created_sclk_s_2_l_bk1_sclk_outnet   | DR1_PHY_PROCESSOR_SYSTEM(1) |
++----------+-------+--------------+------------+-------------+-------------+--------------------------------------------------------------------------------+-----------------------------+
+
+
+19. Region X1Y2
++----------+-------+--------------+------------+-------------+-------------+--------------------------------------------------------------+----------------+
+| Idx      | Track | Type         | Constraint | Clock Loads | Total Loads | Net                                                          | FanoutGroup1   |
++----------+-------+--------------+------------+-------------+-------------+--------------------------------------------------------------+----------------+
+| gclk_4   | 0     | DR1_PHY_GCLK | None       |           4 |           4 | FPGA_TOP_U/S_DATA_CLK_D0                                     | DR1_PHY_PAD(4) |
+|          |       |              |            |             |             |                                                              |                |
+| local_15 | N/A   | DR1_PHY_SCLK | None       |           4 |           4 | FPGA_TOP_U/BUFG_inst_auto_created_sclk_s_2_r_bk1_sclk_outnet | DR1_PHY_PAD(4) |
++----------+-------+--------------+------------+-------------+-------------+--------------------------------------------------------------+----------------+
+
+
+
+-----------------------------------------------------------------------------------------------------
+----------------------------------------B. Clock Buffer Info.----------------------------------------
+-----------------------------------------------------------------------------------------------------
+
+1.Clock Buffer Index.
++---------+--------------+-----------+--------+--------+-----------------------------------------------------------------------------------------------+
+| Index   | Type         | Location  | Sector | Fanout | Buffer                                                                                        |
++---------+--------------+-----------+--------+--------+-----------------------------------------------------------------------------------------------+
+| gclk_1  | DR1_PHY_GCLK | x79y59z0  |      1 |      4 | FPGA_TOP_U/SYS_CLK_U/bufg_feedback                                                            |
+| gclk_2  | DR1_PHY_GCLK | x79y59z2  |      1 |      4 | auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/clka_created_gclkinst                             |
+| gclk_3  | DR1_PHY_GCLK | x79y59z1  |      1 |      3 | CPU_ARM/design_0/PLL_0/bufg_feedback                                                          |
+| gclk_4  | DR1_PHY_GCLK | x79y59z18 |      1 |      3 | FPGA_TOP_U/BUFG_inst                                                                          |
+| gclk_5  | DR1_PHY_GCLK | x79y59z16 |      1 |      3 | cwc_jtck_created_gclkinst                                                                     |
+| gclk_6  | DR1_PHY_GCLK | x79y59z3  |      1 |      2 | FPGA_TOP_U/FPGA_Reg_U/BUFG_RESET_N                                                            |
+| gclk_7  | DR1_PHY_GCLK | x79y59z17 |      1 |      1 | FPGA_TOP_U/LVDS_3489$DR1_LOGIC_BUFG_RX_CLK                                                    |
+|         |              |           |        |        |                                                                                               |
+| sclk_1  | DR1_PHY_SCLK | x79y59z0  |      1 |    669 | FPGA_TOP_U/SYS_CLK_U/bufg_feedback_auto_created_sclk_s_1_l_bk1                                |
+| sclk_2  | DR1_PHY_SCLK | x79y59z1  |      1 |    391 | auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/clka_created_gclkinst_auto_created_sclk_s_1_l_bk2 |
+| sclk_3  | DR1_PHY_SCLK | x79y59z2  |      1 |    360 | cwc_jtck_created_gclkinst_auto_created_sclk_s_1_l_bk3                                         |
+| sclk_4  | DR1_PHY_SCLK | x79y59z12 |      1 |    136 | auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/clka_created_gclkinst_auto_created_sclk_s_1_r_bk1 |
+| sclk_5  | DR1_PHY_SCLK | x79y19z0  |      0 |    133 | FPGA_TOP_U/SYS_CLK_U/bufg_feedback_auto_created_sclk_s_0_l_bk1                                |
+| sclk_6  | DR1_PHY_SCLK | x79y59z13 |      1 |    123 | cwc_jtck_created_gclkinst_auto_created_sclk_s_1_r_bk2                                         |
+| sclk_7  | DR1_PHY_SCLK | x79y19z1  |      0 |    105 | auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/clka_created_gclkinst_auto_created_sclk_s_0_l_bk2 |
+| sclk_8  | DR1_PHY_SCLK | x79y19z2  |      0 |     83 | cwc_jtck_created_gclkinst_auto_created_sclk_s_0_l_bk3                                         |
+| sclk_9  | DR1_PHY_SCLK | x79y59z14 |      1 |     75 | FPGA_TOP_U/SYS_CLK_U/bufg_feedback_auto_created_sclk_s_1_r_bk3                                |
+| sclk_10 | DR1_PHY_SCLK | x79y19z3  |      0 |     48 | FPGA_TOP_U/FPGA_Reg_U/BUFG_RESET_N_auto_created_sclk_s_0_l_bk4                                |
+| sclk_11 | DR1_PHY_SCLK | x79y59z3  |      1 |     31 | FPGA_TOP_U/BUFG_inst_auto_created_sclk_s_1_l_bk4                                              |
+| sclk_12 | DR1_PHY_SCLK | x79y59z4  |      1 |     26 | CPU_ARM/design_0/PLL_0/bufg_feedback_auto_created_sclk_s_1_l_bk5                              |
+| sclk_13 | DR1_PHY_SCLK | x79y59z5  |      1 |     25 | FPGA_TOP_U/FPGA_Reg_U/BUFG_RESET_N_auto_created_sclk_s_1_l_bk6                                |
+| sclk_14 | DR1_PHY_SCLK | x79y59z15 |      1 |     11 | FPGA_TOP_U/BUFG_inst_auto_created_sclk_s_1_r_bk4                                              |
+| sclk_15 | DR1_PHY_SCLK | x79y99z12 |      2 |      4 | FPGA_TOP_U/BUFG_inst_auto_created_sclk_s_2_r_bk1                                              |
+| sclk_16 | DR1_PHY_SCLK | x79y19z13 |      0 |      3 | FPGA_TOP_U/SYS_CLK_U/bufg_feedback_auto_created_sclk_s_0_r_bk2                                |
+| sclk_17 | DR1_PHY_SCLK | x79y19z12 |      0 |      1 | CPU_ARM/design_0/PLL_0/bufg_feedback_auto_created_sclk_s_0_r_bk1                              |
+| sclk_18 | DR1_PHY_SCLK | x79y19z14 |      0 |      1 | auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/clka_created_gclkinst_auto_created_sclk_s_0_r_bk3 |
+| sclk_19 | DR1_PHY_SCLK | x79y99z0  |      2 |      1 | CPU_ARM/design_0/PLL_0/bufg_feedback_auto_created_sclk_s_2_l_bk1                              |
++---------+--------------+-----------+--------+--------+-----------------------------------------------------------------------------------------------+
+
+2.Clock Buffer Driver Stat.
++---------+-----------+------+--------------------------+----------------+------------+
+| Index   | Location  | Site | DriverType.Pin           | DriverLocation | DriverSite |
++---------+-----------+------+--------------------------+----------------+------------+
+| gclk_1  | x79y59z0  | B    | DR1_PHY_PLL.clkc[0]      | x123y0z0       | S0 R       |
+| gclk_2  | x79y59z2  | B    | DR1_PHY_PAD.di           | x123y17z2      | S0 R       |
+| gclk_3  | x79y59z1  | B    | DR1_PHY_PLL.clkc[0]      | x123y39z0      | S0 R       |
+| gclk_4  | x79y59z18 | T    | DR1_PHY_GCLK.clkout      | x79y59z17      | S1 R       |
+| gclk_5  | x79y59z16 | T    | DR1_PHY_CONFIG.cwc_tck_o | x93y119z0      | S2 R       |
+| gclk_6  | x79y59z3  | B    | DR1_PHY_LSLICE.oqa       | x70y50z0       | S1 L       |
+| gclk_7  | x79y59z17 | T    | DR1_PHY_PAD.di           | x123y41z0      | S1 R       |
+|         |           |      |                          |                |            |
+| sclk_1  | x79y59z0  | S1 L | DR1_PHY_GCLK.clkout      | x79y59z0       | S1 R       |
+| sclk_2  | x79y59z1  | S1 L | DR1_PHY_GCLK.clkout      | x79y59z2       | S1 R       |
+| sclk_3  | x79y59z2  | S1 L | DR1_PHY_GCLK.clkout      | x79y59z16      | S1 R       |
+| sclk_4  | x79y59z12 | S1 R | DR1_PHY_GCLK.clkout      | x79y59z2       | S1 R       |
+| sclk_5  | x79y19z0  | S0 L | DR1_PHY_GCLK.clkout      | x79y59z0       | S1 R       |
+| sclk_6  | x79y59z13 | S1 R | DR1_PHY_GCLK.clkout      | x79y59z16      | S1 R       |
+| sclk_7  | x79y19z1  | S0 L | DR1_PHY_GCLK.clkout      | x79y59z2       | S1 R       |
+| sclk_8  | x79y19z2  | S0 L | DR1_PHY_GCLK.clkout      | x79y59z16      | S1 R       |
+| sclk_9  | x79y59z14 | S1 R | DR1_PHY_GCLK.clkout      | x79y59z0       | S1 R       |
+| sclk_10 | x79y19z3  | S0 L | DR1_PHY_GCLK.clkout      | x79y59z3       | S1 R       |
+| sclk_11 | x79y59z3  | S1 L | DR1_PHY_GCLK.clkout      | x79y59z18      | S1 R       |
+| sclk_12 | x79y59z4  | S1 L | DR1_PHY_GCLK.clkout      | x79y59z1       | S1 R       |
+| sclk_13 | x79y59z5  | S1 L | DR1_PHY_GCLK.clkout      | x79y59z3       | S1 R       |
+| sclk_14 | x79y59z15 | S1 R | DR1_PHY_GCLK.clkout      | x79y59z18      | S1 R       |
+| sclk_15 | x79y99z12 | S2 R | DR1_PHY_GCLK.clkout      | x79y59z18      | S1 R       |
+| sclk_16 | x79y19z13 | S0 R | DR1_PHY_GCLK.clkout      | x79y59z0       | S1 R       |
+| sclk_17 | x79y19z12 | S0 R | DR1_PHY_GCLK.clkout      | x79y59z1       | S1 R       |
+| sclk_18 | x79y19z14 | S0 R | DR1_PHY_GCLK.clkout      | x79y59z2       | S1 R       |
+| sclk_19 | x79y99z0  | S2 L | DR1_PHY_GCLK.clkout      | x79y59z1       | S1 R       |
++---------+-----------+------+--------------------------+----------------+------------+
+
+3.Clock Buffer Fanout Stat.
++---------+-----------------------------+-----------------------------+---------------------------+---------------------------+---------------------------+
+| Index   | FanoutGroup1                | FanoutGroup2                | FanoutGroup3              | FanoutGroup4              | FanoutGroup5              |
++---------+-----------------------------+-----------------------------+---------------------------+---------------------------+---------------------------+
+| gclk_1  | DR1_PHY_SCLK(4)             |                             |                           |                           |                           |
+| gclk_2  | DR1_PHY_SCLK(4)             |                             |                           |                           |                           |
+| gclk_3  | DR1_PHY_SCLK(3)             |                             |                           |                           |                           |
+| gclk_4  | DR1_PHY_SCLK(3)             |                             |                           |                           |                           |
+| gclk_5  | DR1_PHY_SCLK(3)             |                             |                           |                           |                           |
+| gclk_6  | DR1_PHY_SCLK(2)             |                             |                           |                           |                           |
+| gclk_7  | DR1_PHY_GCLK(1)             |                             |                           |                           |                           |
+|         |                             |                             |                           |                           |                           |
+| sclk_1  | DR1_PHY_LSLICE(631)         | DR1_PHY_ERAM(24)            | DR1_PHY_MSLICE(8)         | DR1_PHY_FIFOCTRL(5)       | DR1_PHY_SHIFTERHARDCON(1) |
+| sclk_2  | DR1_PHY_LSLICE(380)         | DR1_PHY_MSLICE(8)           | DR1_PHY_ERAM(2)           | DR1_PHY_SHIFTERHARDCON(1) |                           |
+| sclk_3  | DR1_PHY_LSLICE(360)         |                             |                           |                           |                           |
+| sclk_4  | DR1_PHY_LSLICE(127)         | DR1_PHY_MSLICE(8)           | DR1_PHY_SHIFTERHARDCON(1) |                           |                           |
+| sclk_5  | DR1_PHY_LSLICE(124)         | DR1_PHY_MSLICE(8)           | DR1_PHY_SHIFTERHARDCON(1) |                           |                           |
+| sclk_6  | DR1_PHY_LSLICE(123)         |                             |                           |                           |                           |
+| sclk_7  | DR1_PHY_LSLICE(105)         |                             |                           |                           |                           |
+| sclk_8  | DR1_PHY_LSLICE(83)          |                             |                           |                           |                           |
+| sclk_9  | DR1_PHY_LSLICE(66)          | DR1_PHY_MSLICE(8)           | DR1_PHY_SHIFTERHARDCON(1) |                           |                           |
+| sclk_10 | DR1_PHY_LSLICE(48)          |                             |                           |                           |                           |
+| sclk_11 | DR1_PHY_LSLICE(22)          | DR1_PHY_ERAM(6)             | DR1_PHY_FIFOCTRL(3)       |                           |                           |
+| sclk_12 | DR1_PHY_LSLICE(25)          | DR1_PHY_PROCESSOR_SYSTEM(1) |                           |                           |                           |
+| sclk_13 | DR1_PHY_LSLICE(25)          |                             |                           |                           |                           |
+| sclk_14 | DR1_PHY_LSLICE(7)           | DR1_PHY_PAD(4)              |                           |                           |                           |
+| sclk_15 | DR1_PHY_PAD(4)              |                             |                           |                           |                           |
+| sclk_16 | DR1_PHY_PLL(2)              | DR1_PHY_LSLICE(1)           |                           |                           |                           |
+| sclk_17 | DR1_PHY_PLL(1)              |                             |                           |                           |                           |
+| sclk_18 | DR1_PHY_LSLICE(1)           |                             |                           |                           |                           |
+| sclk_19 | DR1_PHY_PROCESSOR_SYSTEM(1) |                             |                           |                           |                           |
++---------+-----------------------------+-----------------------------+---------------------------+---------------------------+---------------------------+
+
+
+-------------------------------------------------------------------------------------------
+----------------------------------------C. IP Stat.----------------------------------------
+-------------------------------------------------------------------------------------------
+
+1.IP List.
++-------+------+----------+------+----------+
+| Index | Bank | Location | Side | Instance |
++-------+------+----------+------+----------+
+
+2.IP Clock Topo Stat.
++--------+--------+-------+----+--------+--------+---------+
+| Driver | Buffer | Inpin | IP | Outpin | Buffer | Fanouts |
++--------+--------+-------+----+--------+--------+---------+

@@ -1,0 +1,22 @@
+Location         : D:\anlogic\dixinadc\project\TD\anlogic_sdr_Runs\phy_1
+Running with     : Tang Dynasty v6.3.193540
+                   Copyright (c) 2012-2026 Anlogic Inc.
+Top Model        : FPGA_Z7020_TOP_PIN
+Device           : DR1M90GEG484
+Speed            : 2
+
+Timing Mode      : manhattan
+Setup            : WNS  -961ps  TNS   -23807ps  NUM_FEPS    62
+Hold             : WNS 2147483647ps  TNS        0ps  NUM_FEPS     0
+
+Flow Statistics  :
+---------------------------------------------------------------------------------------------------
+     command     |  #calls  |  wall time   |  cpu time(s)  |  used memory(mb)  |  peak memory(mb)  
+---------------------------------------------------------------------------------------------------
+      place      |    1     |  1m22s(98%)  |   343(100%)   |       1254        |       1254        
+  import_device  |    1     |    1s(1%)    |     0(0%)     |        393        |        393        
+    import_db    |    4     |    0s(0%)    |     0(0%)     |        781        |        781        
+      pack       |    1     |    0s(0%)    |     0(0%)     |        865        |        865        
+---------------------------------------------------------------------------------------------------
+      total      |    7     |    1m23s     |      343      |       1254        |       1254        
+---------------------------------------------------------------------------------------------------

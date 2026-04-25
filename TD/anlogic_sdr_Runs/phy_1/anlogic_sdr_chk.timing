@@ -1,0 +1,646 @@
+Table of Contents
+-----------------
+1. checking no clock(0) (HIGH)
+2. checking clock definition(0) (HIGH)
+3. checking dummy node(3) (HIGH)
+4. checking invalid constraint(0) (HIGH)
+5. checking pll/clock buffer clock constraints(0) (HIGH)
+6. checking combinational loops(0) (HIGH)
+7. checking soft fifo timing exception constraints(0) (HIGH)
+8. checking no path constraints(0) (MEDIUM)
+9. checking shadowed/ignored timing exception constraints(8) (MEDIUM)
+10. checking no input delay(26) (MEDIUM)
+11. checking no output delay(31) (MEDIUM)
+12. checking partial input delay(0) (MEDIUM)
+13. checking partial output delay(0) (MEDIUM)
+14. checking abnormal input delay(0) (MEDIUM)
+
+
+1. checking nets with no clock driven. (HIGH)
+---------------------------------------------
+2. checking clock definition problems. (HIGH)
+---------------------------------------------
+2.1 There are 0 leaf clock pins driven by multiple clocks. (HIGH)
+
+
+2.2 There are 0 clocks created on internal clock network. (HIGH)
+
+
+2.3 There are 0 unexpandable clock sets. (HIGH)
+
+
+2.4 There are 0 local clocks. (HIGH)
+
+
+2.5 There are 0 generated clocks that are not connected to their master clocks. (HIGH)
+
+
+3. checking dummy nodes. (HIGH)
+---------------------------------------------
+There are 3 nodes are dangling. (HIGH)
+
+DummyNode in Model: DR1_PHY_ERAM
+	FPGA_TOP_U/ADC_Interface_U/FIFO_50_U1/soft_fifo_c9319bef8023_Inst/soft_fifo_core_inst/al_soft_fifo_ktZv2ExW/al_soft_fifo_S8GQVwdk/al_soft_fifo_CMEB9ZlH_c9319bef8023_syn_14.orsta
+	FPGA_TOP_U/ADC_Interface_U/FIFO_50_U1/soft_fifo_c9319bef8023_Inst/soft_fifo_core_inst/al_soft_fifo_ktZv2ExW/al_soft_fifo_S8GQVwdk/al_soft_fifo_CMEB9ZlH_c9319bef8023_syn_14.orstb
+	FPGA_TOP_U/DAC_Interface_U/FIFO_50_U0/soft_fifo_c9319bef8023_Inst/soft_fifo_core_inst/al_soft_fifo_ktZv2ExW/al_soft_fifo_S8GQVwdk/al_soft_fifo_CMEB9ZlH_c9319bef8023_syn_14.orsta
+	FPGA_TOP_U/DAC_Interface_U/FIFO_50_U0/soft_fifo_c9319bef8023_Inst/soft_fifo_core_inst/al_soft_fifo_ktZv2ExW/al_soft_fifo_S8GQVwdk/al_soft_fifo_CMEB9ZlH_c9319bef8023_syn_14.orstb
+	FPGA_TOP_U/DAC_Interface_U/FIFO_50_U1/soft_fifo_c9319bef8023_Inst/soft_fifo_core_inst/al_soft_fifo_ktZv2ExW/al_soft_fifo_S8GQVwdk/al_soft_fifo_CMEB9ZlH_c9319bef8023_syn_14.orsta
+	FPGA_TOP_U/DAC_Interface_U/FIFO_50_U1/soft_fifo_c9319bef8023_Inst/soft_fifo_core_inst/al_soft_fifo_ktZv2ExW/al_soft_fifo_S8GQVwdk/al_soft_fifo_CMEB9ZlH_c9319bef8023_syn_14.orstb
+	FPGA_TOP_U/DAC_Interface_U/FIFO_64_32_U/soft_fifo_d24ddfe74d7a_Inst/soft_fifo_core_inst/al_soft_fifo_ktZv2ExW/al_soft_fifo_S8GQVwdk/al_soft_fifo_CMEB9ZlH_d24ddfe74d7a_syn_14.orstb
+	FPGA_TOP_U/DAC_Interface_U/FIFO_64_32_U/soft_fifo_d24ddfe74d7a_Inst/soft_fifo_core_inst/al_soft_fifo_ktZv2ExW/al_soft_fifo_S8GQVwdk/al_soft_fifo_CMEB9ZlH_d24ddfe74d7a_syn_25.orstb
+	FPGA_TOP_U/DAC_Interface_U/FIFO_64_32_U/soft_fifo_d24ddfe74d7a_Inst/soft_fifo_core_inst/al_soft_fifo_ktZv2ExW/al_soft_fifo_S8GQVwdk/al_soft_fifo_CMEB9ZlH_d24ddfe74d7a_syn_36.orstb
+	FPGA_TOP_U/ADC_Interface_U/FIFO_64_U1/soft_fifo_d24ddfe74d7a_Inst/soft_fifo_core_inst/al_soft_fifo_ktZv2ExW/al_soft_fifo_S8GQVwdk/al_soft_fifo_CMEB9ZlH_d24ddfe74d7a_syn_46.orstb
+	FPGA_TOP_U/ADC_Interface_U/FIFO_64_U1/soft_fifo_d24ddfe74d7a_Inst/soft_fifo_core_inst/al_soft_fifo_ktZv2ExW/al_soft_fifo_S8GQVwdk/al_soft_fifo_CMEB9ZlH_d24ddfe74d7a_syn_13.orstb
+	FPGA_TOP_U/ADC_Interface_U/FIFO_64_U1/soft_fifo_d24ddfe74d7a_Inst/soft_fifo_core_inst/al_soft_fifo_ktZv2ExW/al_soft_fifo_S8GQVwdk/al_soft_fifo_CMEB9ZlH_d24ddfe74d7a_syn_79.orstb
+	FPGA_TOP_U/ADC_Interface_U/FIFO_64_U1/soft_fifo_d24ddfe74d7a_Inst/soft_fifo_core_inst/al_soft_fifo_ktZv2ExW/al_soft_fifo_S8GQVwdk/al_soft_fifo_CMEB9ZlH_d24ddfe74d7a_syn_57.orstb
+	FPGA_TOP_U/ADC_Interface_U/FIFO_64_U1/soft_fifo_d24ddfe74d7a_Inst/soft_fifo_core_inst/al_soft_fifo_ktZv2ExW/al_soft_fifo_S8GQVwdk/al_soft_fifo_CMEB9ZlH_d24ddfe74d7a_syn_24.orstb
+	FPGA_TOP_U/ADC_Interface_U/FIFO_64_U1/soft_fifo_d24ddfe74d7a_Inst/soft_fifo_core_inst/al_soft_fifo_ktZv2ExW/al_soft_fifo_S8GQVwdk/al_soft_fifo_CMEB9ZlH_d24ddfe74d7a_syn_35.orstb
+	FPGA_TOP_U/ADC_Interface_U/FIFO_64_U1/soft_fifo_d24ddfe74d7a_Inst/soft_fifo_core_inst/al_soft_fifo_ktZv2ExW/al_soft_fifo_S8GQVwdk/al_soft_fifo_CMEB9ZlH_d24ddfe74d7a_syn_68.orstb
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_77.doa_extra[0]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_77.doa[3]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_77.doa[2]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_77.doa[1]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_77.doa[0]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_71.doa_extra[0]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_71.doa[3]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_71.doa[2]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_71.doa[1]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_71.doa[0]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_65.doa_extra[0]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_65.doa[3]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_65.doa[2]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_65.doa[1]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_65.doa[0]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_59.doa_extra[0]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_59.doa[3]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_59.doa[2]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_59.doa[1]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_59.doa[0]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_53.doa_extra[0]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_53.doa[3]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_53.doa[2]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_53.doa[1]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_53.doa[0]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_47.doa_extra[0]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_47.doa[3]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_47.doa[2]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_47.doa[1]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_47.doa[0]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_41.doa_extra[0]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_41.doa[3]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_41.doa[2]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_41.doa[1]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_41.doa[0]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_35.doa_extra[0]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_35.doa[3]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_35.doa[2]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_35.doa[1]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_35.doa[0]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_29.doa_extra[0]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_29.doa[3]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_29.doa[2]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_29.doa[1]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_29.doa[0]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_23.doa_extra[0]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_23.doa[3]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_23.doa[2]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_23.doa[1]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_23.doa[0]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_17.doa_extra[0]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_17.doa[3]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_17.doa[2]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_17.doa[1]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_17.doa[0]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa_extra[0]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[3]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[2]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[1]
+	FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[0]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_66.doa[0]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_55.doa_extra[1]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_55.doa[7]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_55.doa[6]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_55.doa[5]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_55.doa[4]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_55.doa_extra[0]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_55.doa[3]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_55.doa[2]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_55.doa[1]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_55.doa[0]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_44.doa_extra[1]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_44.doa[7]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_44.doa[6]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_44.doa[5]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_44.doa[4]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_44.doa_extra[0]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_44.doa[3]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_44.doa[2]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_44.doa[1]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_44.doa[0]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_33.doa_extra[1]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_33.doa[7]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_33.doa[6]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_33.doa[5]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_33.doa[4]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_33.doa_extra[0]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_33.doa[3]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_33.doa[2]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_33.doa[1]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_33.doa[0]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_22.doa_extra[1]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_22.doa[7]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_22.doa[6]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_22.doa[5]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_22.doa[4]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_22.doa_extra[0]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_22.doa[3]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_22.doa[2]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_22.doa[1]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_22.doa[0]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa_extra[1]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[7]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[6]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[5]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[4]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa_extra[0]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[3]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[2]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[1]
+	FPGA_TOP_U/ADC_Interface_U/U_IQwatcher/ChipWatcher_Inst/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[0]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_284.doa[3]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_284.doa[2]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_284.doa[1]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_284.doa[0]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_263.doa_extra[3]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_263.doa[15]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_263.doa[14]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_263.doa[13]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_263.doa[12]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_263.doa_extra[2]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_263.doa[11]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_263.doa[10]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_263.doa[9]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_263.doa[8]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_263.doa_extra[1]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_263.doa[7]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_263.doa[6]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_263.doa[5]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_263.doa[4]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_263.doa_extra[0]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_263.doa[3]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_263.doa[2]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_263.doa[1]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_263.doa[0]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_242.doa_extra[3]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_242.doa[15]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_242.doa[14]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_242.doa[13]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_242.doa[12]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_242.doa_extra[2]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_242.doa[11]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_242.doa[10]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_242.doa[9]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_242.doa[8]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_242.doa_extra[1]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_242.doa[7]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_242.doa[6]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_242.doa[5]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_242.doa[4]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_242.doa_extra[0]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_242.doa[3]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_242.doa[2]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_242.doa[1]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_242.doa[0]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_221.doa_extra[3]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_221.doa[15]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_221.doa[14]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_221.doa[13]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_221.doa[12]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_221.doa_extra[2]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_221.doa[11]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_221.doa[10]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_221.doa[9]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_221.doa[8]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_221.doa_extra[1]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_221.doa[7]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_221.doa[6]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_221.doa[5]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_221.doa[4]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_221.doa_extra[0]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_221.doa[3]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_221.doa[2]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_221.doa[1]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_221.doa[0]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_200.doa_extra[3]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_200.doa[15]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_200.doa[14]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_200.doa[13]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_200.doa[12]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_200.doa_extra[2]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_200.doa[11]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_200.doa[10]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_200.doa[9]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_200.doa[8]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_200.doa_extra[1]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_200.doa[7]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_200.doa[6]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_200.doa[5]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_200.doa[4]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_200.doa_extra[0]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_200.doa[3]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_200.doa[2]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_200.doa[1]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_200.doa[0]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_179.doa_extra[3]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_179.doa[15]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_179.doa[14]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_179.doa[13]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_179.doa[12]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_179.doa_extra[2]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_179.doa[11]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_179.doa[10]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_179.doa[9]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_179.doa[8]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_179.doa_extra[1]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_179.doa[7]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_179.doa[6]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_179.doa[5]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_179.doa[4]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_179.doa_extra[0]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_179.doa[3]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_179.doa[2]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_179.doa[1]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_179.doa[0]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_158.doa_extra[3]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_158.doa[15]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_158.doa[14]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_158.doa[13]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_158.doa[12]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_158.doa_extra[2]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_158.doa[11]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_158.doa[10]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_158.doa[9]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_158.doa[8]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_158.doa_extra[1]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_158.doa[7]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_158.doa[6]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_158.doa[5]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_158.doa[4]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_158.doa_extra[0]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_158.doa[3]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_158.doa[2]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_158.doa[1]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_158.doa[0]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_137.doa_extra[3]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_137.doa[15]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_137.doa[14]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_137.doa[13]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_137.doa[12]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_137.doa_extra[2]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_137.doa[11]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_137.doa[10]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_137.doa[9]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_137.doa[8]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_137.doa_extra[1]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_137.doa[7]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_137.doa[6]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_137.doa[5]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_137.doa[4]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_137.doa_extra[0]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_137.doa[3]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_137.doa[2]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_137.doa[1]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_137.doa[0]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_116.doa_extra[3]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_116.doa[15]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_116.doa[14]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_116.doa[13]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_116.doa[12]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_116.doa_extra[2]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_116.doa[11]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_116.doa[10]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_116.doa[9]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_116.doa[8]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_116.doa_extra[1]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_116.doa[7]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_116.doa[6]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_116.doa[5]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_116.doa[4]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_116.doa_extra[0]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_116.doa[3]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_116.doa[2]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_116.doa[1]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_116.doa[0]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_95.doa_extra[3]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_95.doa[15]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_95.doa[14]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_95.doa[13]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_95.doa[12]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_95.doa_extra[2]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_95.doa[11]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_95.doa[10]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_95.doa[9]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_95.doa[8]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_95.doa_extra[1]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_95.doa[7]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_95.doa[6]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_95.doa[5]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_95.doa[4]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_95.doa_extra[0]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_95.doa[3]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_95.doa[2]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_95.doa[1]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_95.doa[0]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_74.doa_extra[3]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_74.doa[15]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_74.doa[14]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_74.doa[13]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_74.doa[12]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_74.doa_extra[2]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_74.doa[11]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_74.doa[10]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_74.doa[9]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_74.doa[8]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_74.doa_extra[1]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_74.doa[7]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_74.doa[6]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_74.doa[5]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_74.doa[4]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_74.doa_extra[0]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_74.doa[3]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_74.doa[2]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_74.doa[1]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_74.doa[0]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_53.doa_extra[3]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_53.doa[15]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_53.doa[14]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_53.doa[13]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_53.doa[12]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_53.doa_extra[2]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_53.doa[11]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_53.doa[10]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_53.doa[9]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_53.doa[8]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_53.doa_extra[1]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_53.doa[7]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_53.doa[6]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_53.doa[5]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_53.doa[4]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_53.doa_extra[0]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_53.doa[3]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_53.doa[2]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_53.doa[1]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_53.doa[0]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_32.doa_extra[3]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_32.doa[15]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_32.doa[14]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_32.doa[13]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_32.doa[12]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_32.doa_extra[2]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_32.doa[11]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_32.doa[10]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_32.doa[9]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_32.doa[8]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_32.doa_extra[1]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_32.doa[7]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_32.doa[6]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_32.doa[5]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_32.doa[4]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_32.doa_extra[0]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_32.doa[3]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_32.doa[2]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_32.doa[1]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_32.doa[0]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa_extra[3]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[15]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[14]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[13]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[12]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa_extra[2]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[11]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[10]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[9]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[8]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa_extra[1]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[7]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[6]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[5]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[4]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa_extra[0]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[3]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[2]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[1]
+	auto_created_cwc1/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[0]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_53.doa[6]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_53.doa[5]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_53.doa[4]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_53.doa_extra[0]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_53.doa[3]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_53.doa[2]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_53.doa[1]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_53.doa[0]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_32.doa_extra[3]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_32.doa[15]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_32.doa[14]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_32.doa[13]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_32.doa[12]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_32.doa_extra[2]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_32.doa[11]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_32.doa[10]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_32.doa[9]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_32.doa[8]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_32.doa_extra[1]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_32.doa[7]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_32.doa[6]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_32.doa[5]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_32.doa[4]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_32.doa_extra[0]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_32.doa[3]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_32.doa[2]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_32.doa[1]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_32.doa[0]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa_extra[3]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[15]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[14]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[13]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[12]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa_extra[2]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[11]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[10]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[9]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[8]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa_extra[1]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[7]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[6]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[5]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[4]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa_extra[0]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[3]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[2]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[1]
+	auto_created_cwc2/wrapper_cwc_top/U_cwc_ram/mem_syn_11.doa[0]
+
+DummyNode in Model: DR1_PHY_LSLICE
+	debug_hub_top/u_debughub/slave_control[0]_reg[183:0][109]_syn_2.ofa
+	FPGA_TOP_U/LVDS_3489$U_DATA_CLK_IDELAY_syn_3.ofb
+	debug_hub_top/u_debughub/slave_gen[2]$U_handshake_sync_ctrl_k/bus_data_r_aclk_reg[266]_syn_2.ofa
+	debug_hub_top/u_debughub/slave_gen[2]$U_handshake_sync_ctrl_k/bus_data_r_aclk_reg[266]_syn_2.ofb
+	debug_hub_top/u_debughub/slave_gen[2]$U_handshake_sync_ctrl_k/bus_data_r_aclk_reg[264]_syn_2.ofa
+	debug_hub_top/u_debughub/slave_gen[2]$U_handshake_sync_ctrl_k/bus_data_r_aclk_reg[264]_syn_2.ofb
+	FPGA_TOP_U/FPGA_Reg_U/O_HP0_Address_Base_reg[13]_syn_2.ofa
+	debug_hub_top/u_debughub/slave_control[2]_reg[262]_syn_2.ofa
+	debug_hub_top/u_debughub/slave_gen[2]$U_register_k/ip_ctrl_reg[272]_syn_2.ofa
+	FPGA_TOP_U/FPGA_Reg_U/O_HP0_Address_Base_reg[24]_syn_2.ofb
+	auto_created_cwc1/wrapper_cwc_top/_al_n1_syn_4.ofb
+
+DummyNode in Model: DR1_PHY_PAD
+	DATA_CLK_P_syn_2.indly_en
+
+4. checking invalid constraints. (HIGH)
+---------------------------------------------
+There are 0 invalid constraints. (HIGH)
+
+
+5. checking PLL/buffer clocks. (HIGH)
+---------------------------------------------
+PLL/buffer inst: CPU_ARM/design_0/design_0_PLL_0_Inst/dr1_phy_pll_63064c9f2a60_Inst/u_DR1_PHY_PLL
+{
+	There are 0 clock pins that have no clock constraints. (HIGH)
+
+
+	There are 0 clocks whose clock frequency do not match the PLL setting. (HIGH)
+
+
+}
+
+PLL/buffer inst: FPGA_TOP_U/SYS_CLK_U/dr1_phy_pll_5fae269c6054_Inst/u_DR1_PHY_PLL
+{
+	There are 0 clock pins that have no clock constraints. (HIGH)
+
+
+	There are 0 clocks whose clock frequency do not match the PLL setting. (HIGH)
+
+
+}
+
+6. checking combinational loops. (HIGH)
+---------------------------------------------
+There are 0 combinational loops. (HIGH)
+
+
+7. checking soft fifo set_max_delay constraints. (HIGH)
+---------------------------------------------
+There are 0 max-delay datapath-only paths that are part of the provided async clock paths, whereas the timing between other registers is not relaxed or ignored. (HIGH)
+
+
+8. checking no path constraints. (MEDIUM)
+---------------------------------------------
+There are 0 constraints that have no timing paths. (MEDIUM)
+
+
+9. checking path exception constraints shadowed/ignored by other constraints. (MEDIUM)
+---------------------------------------------
+
+MCP/SMD Summary
+--------------------
+
+		Max Check
+		--------------------
+		     Total    Dominated     Shadowed      Ignored   Constraint
+		         8            0            0            8   set_max_delay -from [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/primary_addr_gray_reg_w[*]}] -to [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/sync_r1_w[*]}] -datapath_only 3.700
+		         8            0            0            8   set_max_delay -from [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/primary_addr_gray_reg_r[*]}] -to [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/sync_r1_r[*]}] -datapath_only 3.700
+		         8            0            0            8   set_max_delay -from [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/primary_addr_gray_reg_w[*]}] -to [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/sync_r1_w[*]}] -datapath_only 3.700
+		         8            0            0            8   set_max_delay -from [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/primary_addr_gray_reg_r[*]}] -to [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/sync_r1_r[*]}] -datapath_only 3.700
+		         8            0            0            8   set_max_delay -from [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/primary_addr_gray_reg_w[*]}] -to [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/sync_r1_w[*]}] -datapath_only 3.700
+		         8            0            0            8   set_max_delay -from [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/primary_addr_gray_reg_r[*]}] -to [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/sync_r1_r[*]}] -datapath_only 3.700
+		        11           11            0            0   set_max_delay -from [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/primary_addr_gray_reg_w[*]}] -to [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/sync_r1_w[*]}] -datapath_only 3.700
+		        11           11            0            0   set_max_delay -from [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/primary_addr_gray_reg_r[*]}] -to [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/sync_r1_r[*]}] -datapath_only 3.700
+		        11            0            0           11   set_max_delay -from [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/primary_addr_gray_reg_w[*]}] -to [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/sync_r1_w[*]}] -datapath_only 3.700
+		        11            0            0           11   set_max_delay -from [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/primary_addr_gray_reg_r[*]}] -to [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/sync_r1_r[*]}] -datapath_only 3.700
+
+		Min Check
+		--------------------
+		     Total    Dominated     Shadowed      Ignored   Constraint
+
+10. checking no input delay (MEDIUM)
+--------------------------
+There are 26 input ports that with no input delay specified. (MEDIUM)
+
+	CTRL_OUT0
+	CTRL_OUT1
+	CTRL_OUT2
+	CTRL_OUT3
+	CTRL_OUT4
+	CTRL_OUT5
+	CTRL_OUT6
+	CTRL_OUT7
+	RX_D0_P
+	RX_D1_P
+	RX_D2_P
+	RX_D3_P
+	RX_D4_P
+	RX_D5_P
+	RX_FRAME_P
+	SPI0_spi0_miso_io
+	SPI0_spi0_mosi_io
+	SPI0_spi0_sclk_io
+	SPI0_spi0_ss_0_io
+	SPI_DO
+	TX_D0_P
+	TX_D1_P
+	TX_D2_P
+	TX_D3_P
+	TX_D4_P
+	TX_D5_P
+
+11. checking no output delay (MEDIUM)
+--------------------------
+There are 31 output ports that with no output delay specified. (MEDIUM)
+
+	CLK_OUT
+	CTRL_IN0
+	CTRL_IN1
+	CTRL_IN2
+	CTRL_IN3
+	ENABLE
+	EN_AGC
+	RESETB
+	RX_D0_P
+	RX_D1_P
+	RX_D2_P
+	RX_D3_P
+	RX_D4_P
+	RX_D5_P
+	SPI0_spi0_miso_io
+	SPI0_spi0_mosi_io
+	SPI0_spi0_sclk_io
+	SPI0_spi0_ss_0_io
+	SPI_CLK
+	SPI_DI
+	SPI_ENB
+	SYNC_IN
+	S_FB_CLK
+	S_TX_PFRAME
+	TXNRX
+	TX_D0_P
+	TX_D1_P
+	TX_D2_P
+	TX_D3_P
+	TX_D4_P
+	TX_D5_P
+
+12. checking partial input delay (MEDIUM)
+--------------------------
+There are 0 input ports with partial input delay specified. (MEDIUM)
+
+
+13. checking partial output delay (MEDIUM)
+--------------------------
+There are 0 output ports with partial output delay specified. (MEDIUM)
+
+
+14. checking abnormal set_input_delay constraints. (MEDIUM)
+---------------------------------------------
+There are 0 abnormal set_input_delay constraints. (MEDIUM)
+
+

@@ -1,0 +1,168 @@
+standard
+***Report Model: FPGA_Z7020_TOP_PIN Device: DR1M90GEG484***
+
+IO Statistics
+#IO                        43
+  #input                   12
+  #output                  15
+  #inout                   16
+
+Gate Statistics
+#Basic gates             9629
+  #and                    694
+  #nand                     0
+  #or                     306
+  #nor                      0
+  #xor                    243
+  #xnor                     0
+  #buf                      0
+  #not                    255
+  #bufif1                   2
+  #MX21                   570
+  #FADD                     0
+  #DFF                   7559
+  #LATCH                    0
+#MACRO_ADD                116
+#MACRO_EQ                 202
+#MACRO_MUX               3732
+#MACRO_OTHERS              50
+
+LUT Statistics
+#Total_luts               598
+  #lut4                   354
+  #lut5                    96
+  #lut6                   148
+  #lut5_mx41                0
+  #lut4_alu1b               0
+
+Report Hierarchy Area:
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+|Instance                                                                               |Module                                                  |gates  |seq    |macros |
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+|top                                                                                    |FPGA_Z7020_TOP_PIN                                      |2070   |7559   |368    |
+|  CPU_ARM                                                                              |design_0_wrapper                                        |486    |2222   |54     |
+|    design_0                                                                           |design_0                                                |486    |2222   |54     |
+|      design_0_ARM_Processor_System_0_Inst                                             |design_0_ARM_Processor_System_0                         |0      |0      |0      |
+|        ARM_Processor_System_4bef71d81efc_Inst                                         |ARM_Processor_System_4bef71d81efc                       |0      |0      |0      |
+|      design_0_AXI_Protocol_Converter_0_Inst                                           |design_0_AXI_Protocol_Converter_0                       |276    |2061   |41     |
+|        axi_protocol_converter_merge_8352fa4de27c_Inst                                 |axi_protocol_converter_merge_8352fa4de27c               |276    |2061   |41     |
+|          conversion_to_lite$axi_axilite                                               |axi_protocol_converter_lite_8352fa4de27c                |276    |2061   |41     |
+|            RD$ar_channel                                                              |axi_protocol_converter_lite_ar_8352fa4de27c             |99     |70     |13     |
+|              ar_cmd_fsm_0                                                             |axi_protocol_converter_lite_rd_cmd_fsm_8352fa4de27c     |12     |4      |0      |
+|              cmd_translator_0                                                         |axi_protocol_converter_lite_cmd_translator_8352fa4de27c |85     |54     |13     |
+|                incr_cmd                                                               |axi_protocol_converter_lite_incr_cmd_8352fa4de27c       |27     |17     |5      |
+|                wrap_cmd                                                               |axi_protocol_converter_lite_wrap_cmd_8352fa4de27c       |58     |36     |6      |
+|            RD$r_channel                                                               |axi_protocol_converter_lite_r_8352fa4de27c              |20     |1496   |8      |
+|              rd_data_fifo_0                                                           |axi_protocol_converter_lite_simple_fifo_8352fa4de27c    |7      |1061   |4      |
+|              transaction_fifo_0                                                       |axi_protocol_converter_lite_simple_fifo_8352fa4de27c    |6      |421    |4      |
+|            SI_REG                                                                     |axi_register_slice_top_8352fa4de27c                     |40     |336    |0      |
+|              ar_slice                                                                 |axi_register_slice_c_8352fa4de27c                       |9      |108    |0      |
+|              aw_slice                                                                 |axi_register_slice_c_8352fa4de27c                       |14     |106    |0      |
+|              b_slice                                                                  |axi_register_slice_c_8352fa4de27c                       |8      |28     |0      |
+|              r_slice                                                                  |axi_register_slice_c_8352fa4de27c                       |8      |94     |0      |
+|            WR$aw_channel                                                              |axi_protocol_converter_lite_aw_8352fa4de27c             |93     |74     |12     |
+|              cmd_fsm_aw                                                               |axi_protocol_converter_lite_wr_cmd_fsm_8352fa4de27c     |9      |4      |0      |
+|              cmd_translator_w                                                         |axi_protocol_converter_lite_cmd_translator_8352fa4de27c |83     |54     |12     |
+|                incr_cmd                                                               |axi_protocol_converter_lite_incr_cmd_8352fa4de27c       |25     |17     |4      |
+|                wrap_cmd                                                               |axi_protocol_converter_lite_wrap_cmd_8352fa4de27c       |58     |36     |6      |
+|            WR$b_channel                                                               |axi_protocol_converter_lite_b_8352fa4de27c              |24     |84     |8      |
+|              bid_fifo                                                                 |axi_protocol_converter_lite_simple_fifo_8352fa4de27c    |5      |66     |3      |
+|              bresp_fifo                                                               |axi_protocol_converter_lite_simple_fifo_8352fa4de27c    |5      |6      |2      |
+|      design_0_PLL_0_Inst                                                              |design_0_PLL_0                                          |0      |0      |1      |
+|        dr1_phy_pll_63064c9f2a60_Inst                                                  |dr1_phy_pll_63064c9f2a60                                |0      |0      |0      |
+|      design_0_Processor_System_Reset_0_Inst                                           |design_0_Processor_System_Reset_0                       |23     |42     |6      |
+|        proc_sys_reset_a51ad0454263_Inst                                               |proc_sys_reset_a51ad0454263                             |23     |42     |6      |
+|          u_low_per_fun                                                                |low_per_fun_a51ad0454263                                |14     |26     |0      |
+|          u_sequence                                                                   |sequence_psr_a51ad0454263                               |8      |15     |6      |
+|            u_upcnt_n                                                                  |upcnt_n_a51ad0454263                                    |1      |6      |1      |
+|      design_0_axi_amm_bridge_v1_0_14_top_0_Inst                                       |design_0_axi_amm_bridge_v1_0_14_top_0                   |183    |119    |2      |
+|        axi_amm_bridge_v1_0_14_top                                                     |axi_amm_bridge_v1_0_14_top                              |183    |119    |2      |
+|          AXI_LITE$I_AVA_MASTER_LITE                                                   |axi_amm_bridge_v1_0_14_lite                             |183    |119    |2      |
+|  FPGA_TOP_U                                                                           |FPGA_TOP                                                |1578   |5317   |312    |
+|    ADC_Interface_U                                                                    |ADC_Interface                                           |285    |2292   |104    |
+|      FIFO_50_U1                                                                       |DR1_SOFT_FIFO50                                         |39     |154    |7      |
+|        soft_fifo_c9319bef8023_Inst                                                    |soft_fifo_c9319bef8023                                  |39     |154    |7      |
+|          soft_fifo_core_inst                                                          |soft_fifo_core_c9319bef8023                             |39     |154    |7      |
+|            al_soft_fifo_ELyPIOfr                                                      |al_soft_fifo_J5Dq79mN_c9319bef8023                      |5      |25     |4      |
+|            al_soft_fifo_Z4TViUmh                                                      |al_soft_fifo_pXuL5aOr_c9319bef8023                      |5      |33     |3      |
+|              al_soft_fifo_dq_Clcs1                                                    |al_soft_fifo_OpkF4eWF_c9319bef8023                      |1      |32     |1      |
+|            al_soft_fifo_ktZv2ExW                                                      |al_soft_fifo_CMEB9ZlH_c9319bef8023                      |1      |32     |0      |
+|              al_soft_fifo_S8GQVwdk                                                    |al_soft_fifo_4aZDqQTX_c9319bef8023                      |0      |32     |0      |
+|            cdc$cross_inst                                                             |al_soft_fifo_zlzAoo5o_c9319bef8023                      |28     |64     |0      |
+|      FIFO_64_U1                                                                       |Soft_FIFO_64                                            |51     |231    |7      |
+|        soft_fifo_d24ddfe74d7a_Inst                                                    |soft_fifo_d24ddfe74d7a                                  |51     |231    |7      |
+|          soft_fifo_core_inst                                                          |soft_fifo_core_d24ddfe74d7a                             |51     |231    |7      |
+|            al_soft_fifo_ELyPIOfr                                                      |al_soft_fifo_J5Dq79mN_d24ddfe74d7a                      |5      |34     |4      |
+|            al_soft_fifo_Z4TViUmh                                                      |al_soft_fifo_pXuL5aOr_d24ddfe74d7a                      |5      |45     |3      |
+|              al_soft_fifo_dq_Clcs1                                                    |al_soft_fifo_OpkF4eWF_d24ddfe74d7a                      |1      |44     |1      |
+|            al_soft_fifo_ktZv2ExW                                                      |al_soft_fifo_CMEB9ZlH_d24ddfe74d7a                      |1      |64     |0      |
+|              al_soft_fifo_S8GQVwdk                                                    |al_soft_fifo_4aZDqQTX_d24ddfe74d7a                      |0      |64     |0      |
+|            cdc$cross_inst                                                             |al_soft_fifo_zlzAoo5o_d24ddfe74d7a                      |40     |88     |0      |
+|      U0_PRBS_SEQ_CHECKER_IQ                                                           |prbs_seq_checker_IQ                                     |35     |189    |8      |
+|      U1_PRBS_SEQ_CHECKER_IQ                                                           |prbs_seq_checker_IQ                                     |34     |189    |8      |
+|      U_ADC_RXFIFO_50_CWC                                                              |ADC_RXFIFO_50_CWC                                       |0      |582    |0      |
+|        ChipWatcher_Inst                                                               |                                                        |0      |582    |0      |
+|          wrapper_cwc_top                                                              |                                                        |0      |582    |0      |
+|            CAPTURE_CTRL_NOT_EXIST$watch_pipe                                          |                                                        |0      |106    |0      |
+|            U_cwc                                                                      |                                                        |0      |454    |0      |
+|              CAPT_CTRL_NOT_EXIST$U_emb_ctrl                                           |                                                        |0      |67     |0      |
+|              U_cwc_bus_top                                                            |                                                        |0      |123    |0      |
+|                CWC_BUS_DETECTOR[0]$BUS_DETECTOR$BIT_EDGE_TRIG_NOT_EXIST$U_cwc_bus_det |                                                        |0      |22     |0      |
+|                CWC_BUS_DETECTOR[1]$NON_BUS_DETECTOR$U_cwc_bus_det                     |                                                        |0      |12     |0      |
+|                CWC_BUS_DETECTOR[2]$BUS_DETECTOR$BIT_EDGE_TRIG_NOT_EXIST$U_cwc_bus_det |                                                        |0      |89     |0      |
+|            U_cwc_ram                                                                  |                                                        |0      |0      |0      |
+|            status_pipe                                                                |                                                        |0      |18     |0      |
+|      U_IQwatcher                                                                      |IQwatcher                                               |0      |567    |0      |
+|        ChipWatcher_Inst                                                               |                                                        |0      |567    |0      |
+|          wrapper_cwc_top                                                              |                                                        |0      |567    |0      |
+|            CAPTURE_CTRL_NOT_EXIST$watch_pipe                                          |                                                        |0      |106    |0      |
+|            U_cwc                                                                      |                                                        |0      |440    |0      |
+|              CAPT_CTRL_NOT_EXIST$U_emb_ctrl                                           |                                                        |0      |62     |0      |
+|              U_cwc_bus_top                                                            |                                                        |0      |130    |0      |
+|                CWC_BUS_DETECTOR[0]$BUS_DETECTOR$BIT_EDGE_TRIG_NOT_EXIST$U_cwc_bus_det |                                                        |0      |30     |0      |
+|                CWC_BUS_DETECTOR[1]$BUS_DETECTOR$BIT_EDGE_TRIG_NOT_EXIST$U_cwc_bus_det |                                                        |0      |30     |0      |
+|                CWC_BUS_DETECTOR[2]$BUS_DETECTOR$BIT_EDGE_TRIG_NOT_EXIST$U_cwc_bus_det |                                                        |0      |10     |0      |
+|                CWC_BUS_DETECTOR[3]$BUS_DETECTOR$BIT_EDGE_TRIG_NOT_EXIST$U_cwc_bus_det |                                                        |0      |30     |0      |
+|                CWC_BUS_DETECTOR[4]$BUS_DETECTOR$BIT_EDGE_TRIG_NOT_EXIST$U_cwc_bus_det |                                                        |0      |30     |0      |
+|            U_cwc_ram                                                                  |                                                        |0      |0      |0      |
+|            status_pipe                                                                |                                                        |0      |17     |0      |
+|    Burst_Control_U                                                                    |Burst_Control1                                          |192    |201    |32     |
+|    DAC_Interface_U                                                                    |DAC_Interface                                           |331    |656    |52     |
+|      FIFO_50_U0                                                                       |DR1_SOFT_FIFO50                                         |39     |151    |8      |
+|        soft_fifo_c9319bef8023_Inst                                                    |soft_fifo_c9319bef8023                                  |39     |151    |8      |
+|          soft_fifo_core_inst                                                          |soft_fifo_core_c9319bef8023                             |39     |151    |8      |
+|            al_soft_fifo_ELyPIOfr                                                      |al_soft_fifo_J5Dq79mN_c9319bef8023                      |5      |23     |4      |
+|            al_soft_fifo_Z4TViUmh                                                      |al_soft_fifo_pXuL5aOr_c9319bef8023                      |5      |40     |4      |
+|              al_soft_fifo_dq_Clcs1                                                    |al_soft_fifo_OpkF4eWF_c9319bef8023                      |1      |32     |1      |
+|            al_soft_fifo_ktZv2ExW                                                      |al_soft_fifo_CMEB9ZlH_c9319bef8023                      |1      |24     |0      |
+|              al_soft_fifo_S8GQVwdk                                                    |al_soft_fifo_4aZDqQTX_c9319bef8023                      |0      |24     |0      |
+|            cdc$cross_inst                                                             |al_soft_fifo_zlzAoo5o_c9319bef8023                      |28     |64     |0      |
+|      FIFO_50_U1                                                                       |DR1_SOFT_FIFO50                                         |39     |144    |7      |
+|        soft_fifo_c9319bef8023_Inst                                                    |soft_fifo_c9319bef8023                                  |39     |144    |7      |
+|          soft_fifo_core_inst                                                          |soft_fifo_core_c9319bef8023                             |39     |144    |7      |
+|            al_soft_fifo_ELyPIOfr                                                      |al_soft_fifo_J5Dq79mN_c9319bef8023                      |5      |23     |4      |
+|            al_soft_fifo_Z4TViUmh                                                      |al_soft_fifo_pXuL5aOr_c9319bef8023                      |5      |33     |3      |
+|              al_soft_fifo_dq_Clcs1                                                    |al_soft_fifo_OpkF4eWF_c9319bef8023                      |1      |32     |1      |
+|            al_soft_fifo_ktZv2ExW                                                      |al_soft_fifo_CMEB9ZlH_c9319bef8023                      |1      |24     |0      |
+|              al_soft_fifo_S8GQVwdk                                                    |al_soft_fifo_4aZDqQTX_c9319bef8023                      |0      |24     |0      |
+|            cdc$cross_inst                                                             |al_soft_fifo_zlzAoo5o_c9319bef8023                      |28     |64     |0      |
+|      FIFO_64_32_U                                                                     |Soft_FIFO_64                                            |51     |200    |8      |
+|        soft_fifo_d24ddfe74d7a_Inst                                                    |soft_fifo_d24ddfe74d7a                                  |51     |200    |8      |
+|          soft_fifo_core_inst                                                          |soft_fifo_core_d24ddfe74d7a                             |51     |200    |8      |
+|            al_soft_fifo_ELyPIOfr                                                      |al_soft_fifo_J5Dq79mN_d24ddfe74d7a                      |5      |30     |4      |
+|            al_soft_fifo_Z4TViUmh                                                      |al_soft_fifo_pXuL5aOr_d24ddfe74d7a                      |5      |56     |4      |
+|              al_soft_fifo_dq_Clcs1                                                    |al_soft_fifo_OpkF4eWF_d24ddfe74d7a                      |1      |44     |1      |
+|            al_soft_fifo_ktZv2ExW                                                      |al_soft_fifo_CMEB9ZlH_d24ddfe74d7a                      |1      |26     |0      |
+|              al_soft_fifo_S8GQVwdk                                                    |al_soft_fifo_4aZDqQTX_d24ddfe74d7a                      |0      |26     |0      |
+|            cdc$cross_inst                                                             |al_soft_fifo_zlzAoo5o_d24ddfe74d7a                      |40     |88     |0      |
+|      U_PRBS_GENERATOR_IQ                                                              |prbs_generator_IQ                                       |26     |32     |0      |
+|      u_fb_clk_en                                                                      |cdc_level_sync                                          |0      |5      |0      |
+|      u_tx_frame_en                                                                    |cdc_level_sync                                          |0      |5      |0      |
+|    ERAM_Interface_U                                                                   |ERAME_Interface                                         |5      |47     |4      |
+|      RX_ERAM_u1                                                                       |RX_ERAM                                                 |0      |0      |1      |
+|        ram_15d6d20984a1_Inst                                                          |ram_15d6d20984a1                                        |0      |0      |1      |
+|    FPGA_Reg_U                                                                         |FPGA_Reg                                                |751    |1904   |100    |
+|    SYS_CLK_U                                                                          |PLLF9F0D0P0_0                                           |0      |0      |1      |
+|      dr1_phy_pll_5fae269c6054_Inst                                                    |dr1_phy_pll_5fae269c6054                                |0      |0      |0      |
+|    u_cdc_pulse                                                                        |cdc_pulse_toggle                                        |2      |4      |0      |
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------+

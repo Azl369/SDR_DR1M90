@@ -1,0 +1,513 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chip_watcher_data>
+<cwc_data version="1.0">
+    <instance name="FPGA_TOP_U/ADC_Interface_U/U_ADC_RXFIFO_50_CWC">
+        <watcher_nodes>
+            <bus name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[49:0]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[49:0]" bus_radix="0" synchronizable="true" color="#00ff00" order="2">
+                <net_in_bus name="[49]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[49]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[48]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[48]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[47]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[47]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[46]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[46]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[45]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[45]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[44]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[44]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[43]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[43]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[42]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[42]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[41]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[41]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[40]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[40]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[39]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[39]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[38]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[38]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[37]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[37]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[36]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[36]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[35]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[35]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[34]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[34]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[33]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[33]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[32]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[32]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[31]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[31]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[30]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[30]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[29]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[29]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[28]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[28]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[27]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[27]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[26]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[26]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[25]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[25]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[24]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[24]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[23]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[23]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[22]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[22]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[21]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[21]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[20]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[20]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[19]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[19]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[18]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[18]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[17]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[17]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[16]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[16]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[15]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[15]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[14]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[14]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[13]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[13]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[12]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[12]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[11]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[11]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[10]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[10]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[9]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[9]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[8]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[8]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[7]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[7]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[6]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[6]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[5]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[5]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[4]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[4]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[3]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[3]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[2]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[2]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[1]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[1]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[0]" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_data[0]" synchronizable="true" color="#00ff00"/>
+            </bus>
+            <net name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_read_en" original_name="FPGA_TOP_U/ADC_Interface_U/S_data_fifo_read_en" synchronizable="true" color="#00ff00"/>
+            <bus name="FPGA_TOP_U/ADC_Interface_U/S_rd_data_count[7:0]" original_name="FPGA_TOP_U/ADC_Interface_U/S_rd_data_count[7:0]" bus_radix="0" synchronizable="true" color="#00ff00" order="2">
+                <net_in_bus name="[7]" original_name="FPGA_TOP_U/ADC_Interface_U/S_rd_data_count[7]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[6]" original_name="FPGA_TOP_U/ADC_Interface_U/S_rd_data_count[6]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[5]" original_name="FPGA_TOP_U/ADC_Interface_U/S_rd_data_count[5]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[4]" original_name="FPGA_TOP_U/ADC_Interface_U/S_rd_data_count[4]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[3]" original_name="FPGA_TOP_U/ADC_Interface_U/S_rd_data_count[3]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[2]" original_name="FPGA_TOP_U/ADC_Interface_U/S_rd_data_count[2]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[1]" original_name="FPGA_TOP_U/ADC_Interface_U/S_rd_data_count[1]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[0]" original_name="FPGA_TOP_U/ADC_Interface_U/S_rd_data_count[0]" synchronizable="true" color="#00ff00"/>
+            </bus>
+        </watcher_nodes>
+        <trigger_config/>
+    </instance>
+    <instance name="FPGA_TOP_U/ADC_Interface_U/U_IQwatcher">
+        <watcher_nodes>
+            <bus name="FPGA_TOP_U/ADC_Interface_U/FPGA_TOP_U/ADC_Interface_U/U_IQwatcher:probe2[0:1]" original_name="FPGA_TOP_U/ADC_Interface_U/FPGA_TOP_U/ADC_Interface_U/U_IQwatcher:probe2[0:1]" bus_radix="0" synchronizable="true" color="#00ff00" order="2">
+                <net_in_bus name="FPGA_TOP_U/ADC_Interface_U/I_RX_FRAME" original_name="FPGA_TOP_U/ADC_Interface_U/I_RX_FRAME" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="FPGA_TOP_U/ADC_Interface_U/S_RX_FRAME_P" original_name="FPGA_TOP_U/ADC_Interface_U/S_RX_FRAME_P" synchronizable="true" color="#00ff00"/>
+            </bus>
+            <bus name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_I[11:0]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_I[11:0]" bus_radix="2" synchronizable="true" color="#00ff00" order="2">
+                <net_in_bus name="[11]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_I[11]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[10]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_I[10]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[9]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_I[9]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[8]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_I[8]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[7]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_I[7]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[6]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_I[6]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[5]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_I[5]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[4]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_I[4]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[3]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_I[3]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[2]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_I[2]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[1]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_I[1]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[0]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_I[0]" synchronizable="true" color="#00ff00"/>
+            </bus>
+            <bus name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_N[11:0]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_N[11:0]" bus_radix="2" synchronizable="true" color="#00ff00" order="2">
+                <net_in_bus name="[11]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_N[11]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[10]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_N[10]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[9]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_N[9]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[8]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_N[8]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[7]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_N[7]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[6]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_N[6]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[5]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_N[5]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[4]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_N[4]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[3]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_N[3]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[2]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_N[2]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[1]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_N[1]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[0]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_N[0]" synchronizable="true" color="#00ff00"/>
+            </bus>
+            <bus name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_P[11:0]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_P[11:0]" bus_radix="2" synchronizable="true" color="#00ff00" order="2">
+                <net_in_bus name="[11]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_P[11]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[10]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_P[10]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[9]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_P[9]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[8]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_P[8]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[7]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_P[7]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[6]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_P[6]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[5]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_P[5]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[4]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_P[4]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[3]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_P[3]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[2]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_P[2]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[1]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_P[1]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[0]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_P[0]" synchronizable="true" color="#00ff00"/>
+            </bus>
+            <bus name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_Q[11:0]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_Q[11:0]" bus_radix="2" synchronizable="true" color="#00ff00" order="2">
+                <net_in_bus name="[11]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_Q[11]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[10]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_Q[10]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[9]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_Q[9]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[8]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_Q[8]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[7]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_Q[7]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[6]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_Q[6]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[5]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_Q[5]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[4]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_Q[4]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[3]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_Q[3]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[2]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_Q[2]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[1]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_Q[1]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[0]" original_name="FPGA_TOP_U/ADC_Interface_U/S_P0_DATA_Q[0]" synchronizable="true" color="#00ff00"/>
+            </bus>
+        </watcher_nodes>
+        <trigger_config/>
+    </instance>
+    <instance name="auto_created_cwc1">
+        <watcher_nodes>
+            <net name="FPGA_TOP_U/I_S00_AXI_awready" original_name="FPGA_TOP_U/I_S00_AXI_awready" synchronizable="true" color="#00ff00"/>
+            <bus name="FPGA_TOP_U/I_S00_AXI_bresp[1:0]" original_name="FPGA_TOP_U/I_S00_AXI_bresp[1:0]" bus_radix="0" synchronizable="true" color="#00ff00" order="2">
+                <net_in_bus name="[1]" original_name="FPGA_TOP_U/I_S00_AXI_bresp[1]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[0]" original_name="FPGA_TOP_U/I_S00_AXI_bresp[0]" synchronizable="true" color="#00ff00"/>
+            </bus>
+            <net name="FPGA_TOP_U/I_S00_AXI_bvalid" original_name="FPGA_TOP_U/I_S00_AXI_bvalid" synchronizable="true" color="#00ff00"/>
+            <net name="FPGA_TOP_U/I_S00_AXI_wready" original_name="FPGA_TOP_U/I_S00_AXI_wready" synchronizable="true" color="#00ff00"/>
+            <bus name="FPGA_TOP_U/O_S00_AXI_awaddr[31:0]" original_name="FPGA_TOP_U/O_S00_AXI_awaddr[31:0]" bus_radix="0" synchronizable="true" color="#00ff00" order="2">
+                <net_in_bus name="[31]" original_name="FPGA_TOP_U/O_S00_AXI_awaddr[31]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[30]" original_name="FPGA_TOP_U/O_S00_AXI_awaddr[30]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[29]" original_name="FPGA_TOP_U/O_S00_AXI_awaddr[29]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[28]" original_name="FPGA_TOP_U/O_S00_AXI_awaddr[28]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[27]" original_name="FPGA_TOP_U/O_S00_AXI_awaddr[27]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[26]" original_name="FPGA_TOP_U/O_S00_AXI_awaddr[26]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[25]" original_name="FPGA_TOP_U/O_S00_AXI_awaddr[25]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[24]" original_name="FPGA_TOP_U/O_S00_AXI_awaddr[24]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[23]" original_name="FPGA_TOP_U/O_S00_AXI_awaddr[23]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[22]" original_name="FPGA_TOP_U/O_S00_AXI_awaddr[22]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[21]" original_name="FPGA_TOP_U/O_S00_AXI_awaddr[21]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[20]" original_name="FPGA_TOP_U/O_S00_AXI_awaddr[20]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[19]" original_name="FPGA_TOP_U/O_S00_AXI_awaddr[19]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[18]" original_name="FPGA_TOP_U/O_S00_AXI_awaddr[18]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[17]" original_name="FPGA_TOP_U/O_S00_AXI_awaddr[17]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[16]" original_name="FPGA_TOP_U/O_S00_AXI_awaddr[16]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[15]" original_name="FPGA_TOP_U/O_S00_AXI_awaddr[15]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[14]" original_name="FPGA_TOP_U/O_S00_AXI_awaddr[14]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[13]" original_name="FPGA_TOP_U/O_S00_AXI_awaddr[13]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[12]" original_name="FPGA_TOP_U/O_S00_AXI_awaddr[12]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[11]" original_name="FPGA_TOP_U/O_S00_AXI_awaddr[11]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[10]" original_name="FPGA_TOP_U/O_S00_AXI_awaddr[10]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[9]" original_name="FPGA_TOP_U/O_S00_AXI_awaddr[9]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[8]" original_name="FPGA_TOP_U/O_S00_AXI_awaddr[8]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[7]" original_name="FPGA_TOP_U/O_S00_AXI_awaddr[7]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[6]" original_name="FPGA_TOP_U/O_S00_AXI_awaddr[6]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[5]" original_name="FPGA_TOP_U/O_S00_AXI_awaddr[5]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[4]" original_name="FPGA_TOP_U/O_S00_AXI_awaddr[4]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[3]" original_name="FPGA_TOP_U/O_S00_AXI_awaddr[3]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[2]" original_name="FPGA_TOP_U/O_S00_AXI_awaddr[2]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[1]" original_name="FPGA_TOP_U/O_S00_AXI_awaddr[1]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[0]" original_name="FPGA_TOP_U/O_S00_AXI_awaddr[0]" synchronizable="true" color="#00ff00"/>
+            </bus>
+            <net name="FPGA_TOP_U/O_S00_AXI_bready" original_name="FPGA_TOP_U/O_S00_AXI_bready" synchronizable="true" color="#00ff00"/>
+            <bus name="FPGA_TOP_U/O_S00_AXI_wdata[63:0]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[63:0]" bus_radix="0" synchronizable="true" color="#00ff00" order="2">
+                <net_in_bus name="[63]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[63]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[62]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[62]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[61]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[61]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[60]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[60]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[59]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[59]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[58]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[58]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[57]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[57]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[56]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[56]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[55]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[55]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[54]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[54]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[53]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[53]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[52]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[52]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[51]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[51]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[50]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[50]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[49]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[49]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[48]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[48]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[47]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[47]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[46]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[46]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[45]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[45]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[44]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[44]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[43]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[43]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[42]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[42]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[41]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[41]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[40]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[40]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[39]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[39]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[38]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[38]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[37]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[37]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[36]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[36]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[35]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[35]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[34]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[34]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[33]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[33]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[32]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[32]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[31]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[31]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[30]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[30]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[29]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[29]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[28]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[28]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[27]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[27]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[26]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[26]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[25]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[25]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[24]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[24]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[23]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[23]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[22]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[22]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[21]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[21]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[20]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[20]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[19]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[19]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[18]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[18]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[17]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[17]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[16]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[16]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[15]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[15]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[14]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[14]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[13]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[13]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[12]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[12]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[11]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[11]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[10]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[10]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[9]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[9]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[8]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[8]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[7]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[7]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[6]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[6]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[5]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[5]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[4]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[4]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[3]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[3]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[2]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[2]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[1]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[1]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[0]" original_name="FPGA_TOP_U/O_S00_AXI_wdata[0]" synchronizable="true" color="#00ff00"/>
+            </bus>
+            <net name="FPGA_TOP_U/O_S00_AXI_wlast" original_name="FPGA_TOP_U/O_S00_AXI_wlast" synchronizable="true" color="#00ff00"/>
+            <bus name="FPGA_TOP_U/O_S00_AXI_wstrb[7:0]" original_name="FPGA_TOP_U/O_S00_AXI_wstrb[7:0]" bus_radix="0" synchronizable="true" color="#00ff00" order="2">
+                <net_in_bus name="[7]" original_name="FPGA_TOP_U/O_S00_AXI_wstrb[7]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[6]" original_name="FPGA_TOP_U/O_S00_AXI_wstrb[6]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[5]" original_name="FPGA_TOP_U/O_S00_AXI_wstrb[5]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[4]" original_name="FPGA_TOP_U/O_S00_AXI_wstrb[4]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[3]" original_name="FPGA_TOP_U/O_S00_AXI_wstrb[3]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[2]" original_name="FPGA_TOP_U/O_S00_AXI_wstrb[2]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[1]" original_name="FPGA_TOP_U/O_S00_AXI_wstrb[1]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[0]" original_name="FPGA_TOP_U/O_S00_AXI_wstrb[0]" synchronizable="true" color="#00ff00"/>
+            </bus>
+            <net name="FPGA_TOP_U/O_S00_AXI_wvalid" original_name="FPGA_TOP_U/O_S00_AXI_wvalid" synchronizable="true" color="#00ff00"/>
+            <bus name="FPGA_TOP_U/S_HP0_Address_Base1[31:0]" original_name="FPGA_TOP_U/S_HP0_Address_Base1[31:0]" bus_radix="0" synchronizable="true" color="#00ff00" order="2">
+                <net_in_bus name="[31]" original_name="FPGA_TOP_U/S_HP0_Address_Base1[31]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[30]" original_name="FPGA_TOP_U/S_HP0_Address_Base1[30]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[29]" original_name="FPGA_TOP_U/S_HP0_Address_Base1[29]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[28]" original_name="FPGA_TOP_U/S_HP0_Address_Base1[28]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[27]" original_name="FPGA_TOP_U/S_HP0_Address_Base1[27]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[26]" original_name="FPGA_TOP_U/S_HP0_Address_Base1[26]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[25]" original_name="FPGA_TOP_U/S_HP0_Address_Base1[25]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[24]" original_name="FPGA_TOP_U/S_HP0_Address_Base1[24]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[23]" original_name="FPGA_TOP_U/S_HP0_Address_Base1[23]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[22]" original_name="FPGA_TOP_U/S_HP0_Address_Base1[22]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[21]" original_name="FPGA_TOP_U/S_HP0_Address_Base1[21]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[20]" original_name="FPGA_TOP_U/S_HP0_Address_Base1[20]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[19]" original_name="FPGA_TOP_U/S_HP0_Address_Base1[19]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[18]" original_name="FPGA_TOP_U/S_HP0_Address_Base1[18]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[17]" original_name="FPGA_TOP_U/S_HP0_Address_Base1[17]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[16]" original_name="FPGA_TOP_U/S_HP0_Address_Base1[16]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[15]" original_name="FPGA_TOP_U/S_HP0_Address_Base1[15]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[14]" original_name="FPGA_TOP_U/S_HP0_Address_Base1[14]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[13]" original_name="FPGA_TOP_U/S_HP0_Address_Base1[13]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[12]" original_name="FPGA_TOP_U/S_HP0_Address_Base1[12]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[11]" original_name="FPGA_TOP_U/S_HP0_Address_Base1[11]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[10]" original_name="FPGA_TOP_U/S_HP0_Address_Base1[10]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[9]" original_name="FPGA_TOP_U/S_HP0_Address_Base1[9]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[8]" original_name="FPGA_TOP_U/S_HP0_Address_Base1[8]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[7]" original_name="FPGA_TOP_U/S_HP0_Address_Base1[7]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[6]" original_name="FPGA_TOP_U/S_HP0_Address_Base1[6]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[5]" original_name="FPGA_TOP_U/S_HP0_Address_Base1[5]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[4]" original_name="FPGA_TOP_U/S_HP0_Address_Base1[4]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[3]" original_name="FPGA_TOP_U/S_HP0_Address_Base1[3]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[2]" original_name="FPGA_TOP_U/S_HP0_Address_Base1[2]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[1]" original_name="FPGA_TOP_U/S_HP0_Address_Base1[1]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[0]" original_name="FPGA_TOP_U/S_HP0_Address_Base1[0]" synchronizable="true" color="#00ff00"/>
+            </bus>
+            <bus name="FPGA_TOP_U/S_HP0_BURST_LEN[7:0]" original_name="FPGA_TOP_U/S_HP0_BURST_LEN[7:0]" bus_radix="0" synchronizable="true" color="#00ff00" order="2">
+                <net_in_bus name="[7]" original_name="FPGA_TOP_U/S_HP0_BURST_LEN[7]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[6]" original_name="FPGA_TOP_U/S_HP0_BURST_LEN[6]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[5]" original_name="FPGA_TOP_U/S_HP0_BURST_LEN[5]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[4]" original_name="FPGA_TOP_U/S_HP0_BURST_LEN[4]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[3]" original_name="FPGA_TOP_U/S_HP0_BURST_LEN[3]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[2]" original_name="FPGA_TOP_U/S_HP0_BURST_LEN[2]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[1]" original_name="FPGA_TOP_U/S_HP0_BURST_LEN[1]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[0]" original_name="FPGA_TOP_U/S_HP0_BURST_LEN[0]" synchronizable="true" color="#00ff00"/>
+            </bus>
+            <bus name="FPGA_TOP_U/S_HP0_WR_LEN1[31:0]" original_name="FPGA_TOP_U/S_HP0_WR_LEN1[31:0]" bus_radix="0" synchronizable="true" color="#00ff00" order="2">
+                <net_in_bus name="[31]" original_name="FPGA_TOP_U/S_HP0_WR_LEN1[31]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[30]" original_name="FPGA_TOP_U/S_HP0_WR_LEN1[30]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[29]" original_name="FPGA_TOP_U/S_HP0_WR_LEN1[29]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[28]" original_name="FPGA_TOP_U/S_HP0_WR_LEN1[28]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[27]" original_name="FPGA_TOP_U/S_HP0_WR_LEN1[27]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[26]" original_name="FPGA_TOP_U/S_HP0_WR_LEN1[26]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[25]" original_name="FPGA_TOP_U/S_HP0_WR_LEN1[25]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[24]" original_name="FPGA_TOP_U/S_HP0_WR_LEN1[24]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[23]" original_name="FPGA_TOP_U/S_HP0_WR_LEN1[23]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[22]" original_name="FPGA_TOP_U/S_HP0_WR_LEN1[22]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[21]" original_name="FPGA_TOP_U/S_HP0_WR_LEN1[21]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[20]" original_name="FPGA_TOP_U/S_HP0_WR_LEN1[20]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[19]" original_name="FPGA_TOP_U/S_HP0_WR_LEN1[19]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[18]" original_name="FPGA_TOP_U/S_HP0_WR_LEN1[18]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[17]" original_name="FPGA_TOP_U/S_HP0_WR_LEN1[17]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[16]" original_name="FPGA_TOP_U/S_HP0_WR_LEN1[16]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[15]" original_name="FPGA_TOP_U/S_HP0_WR_LEN1[15]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[14]" original_name="FPGA_TOP_U/S_HP0_WR_LEN1[14]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[13]" original_name="FPGA_TOP_U/S_HP0_WR_LEN1[13]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[12]" original_name="FPGA_TOP_U/S_HP0_WR_LEN1[12]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[11]" original_name="FPGA_TOP_U/S_HP0_WR_LEN1[11]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[10]" original_name="FPGA_TOP_U/S_HP0_WR_LEN1[10]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[9]" original_name="FPGA_TOP_U/S_HP0_WR_LEN1[9]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[8]" original_name="FPGA_TOP_U/S_HP0_WR_LEN1[8]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[7]" original_name="FPGA_TOP_U/S_HP0_WR_LEN1[7]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[6]" original_name="FPGA_TOP_U/S_HP0_WR_LEN1[6]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[5]" original_name="FPGA_TOP_U/S_HP0_WR_LEN1[5]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[4]" original_name="FPGA_TOP_U/S_HP0_WR_LEN1[4]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[3]" original_name="FPGA_TOP_U/S_HP0_WR_LEN1[3]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[2]" original_name="FPGA_TOP_U/S_HP0_WR_LEN1[2]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[1]" original_name="FPGA_TOP_U/S_HP0_WR_LEN1[1]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[0]" original_name="FPGA_TOP_U/S_HP0_WR_LEN1[0]" synchronizable="true" color="#00ff00"/>
+            </bus>
+            <bus name="FPGA_TOP_U/S_fifo64_data_rx_count[10:0]" original_name="FPGA_TOP_U/S_fifo64_data_rx_count[10:0]" bus_radix="0" synchronizable="true" color="#00ff00" order="2">
+                <net_in_bus name="[10]" original_name="FPGA_TOP_U/S_fifo64_data_rx_count[10]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[9]" original_name="FPGA_TOP_U/S_fifo64_data_rx_count[9]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[8]" original_name="FPGA_TOP_U/S_fifo64_data_rx_count[8]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[7]" original_name="FPGA_TOP_U/S_fifo64_data_rx_count[7]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[6]" original_name="FPGA_TOP_U/S_fifo64_data_rx_count[6]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[5]" original_name="FPGA_TOP_U/S_fifo64_data_rx_count[5]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[4]" original_name="FPGA_TOP_U/S_fifo64_data_rx_count[4]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[3]" original_name="FPGA_TOP_U/S_fifo64_data_rx_count[3]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[2]" original_name="FPGA_TOP_U/S_fifo64_data_rx_count[2]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[1]" original_name="FPGA_TOP_U/S_fifo64_data_rx_count[1]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[0]" original_name="FPGA_TOP_U/S_fifo64_data_rx_count[0]" synchronizable="true" color="#00ff00"/>
+            </bus>
+            <bus name="FPGA_TOP_U/S_fifo64_read_data[63:0]" original_name="FPGA_TOP_U/S_fifo64_read_data[63:0]" bus_radix="0" synchronizable="true" color="#00ff00" order="2">
+                <net_in_bus name="[63]" original_name="FPGA_TOP_U/S_fifo64_read_data[63]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[62]" original_name="FPGA_TOP_U/S_fifo64_read_data[62]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[61]" original_name="FPGA_TOP_U/S_fifo64_read_data[61]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[60]" original_name="FPGA_TOP_U/S_fifo64_read_data[60]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[59]" original_name="FPGA_TOP_U/S_fifo64_read_data[59]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[58]" original_name="FPGA_TOP_U/S_fifo64_read_data[58]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[57]" original_name="FPGA_TOP_U/S_fifo64_read_data[57]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[56]" original_name="FPGA_TOP_U/S_fifo64_read_data[56]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[55]" original_name="FPGA_TOP_U/S_fifo64_read_data[55]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[54]" original_name="FPGA_TOP_U/S_fifo64_read_data[54]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[53]" original_name="FPGA_TOP_U/S_fifo64_read_data[53]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[52]" original_name="FPGA_TOP_U/S_fifo64_read_data[52]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[51]" original_name="FPGA_TOP_U/S_fifo64_read_data[51]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[50]" original_name="FPGA_TOP_U/S_fifo64_read_data[50]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[49]" original_name="FPGA_TOP_U/S_fifo64_read_data[49]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[48]" original_name="FPGA_TOP_U/S_fifo64_read_data[48]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[47]" original_name="FPGA_TOP_U/S_fifo64_read_data[47]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[46]" original_name="FPGA_TOP_U/S_fifo64_read_data[46]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[45]" original_name="FPGA_TOP_U/S_fifo64_read_data[45]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[44]" original_name="FPGA_TOP_U/S_fifo64_read_data[44]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[43]" original_name="FPGA_TOP_U/S_fifo64_read_data[43]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[42]" original_name="FPGA_TOP_U/S_fifo64_read_data[42]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[41]" original_name="FPGA_TOP_U/S_fifo64_read_data[41]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[40]" original_name="FPGA_TOP_U/S_fifo64_read_data[40]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[39]" original_name="FPGA_TOP_U/S_fifo64_read_data[39]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[38]" original_name="FPGA_TOP_U/S_fifo64_read_data[38]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[37]" original_name="FPGA_TOP_U/S_fifo64_read_data[37]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[36]" original_name="FPGA_TOP_U/S_fifo64_read_data[36]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[35]" original_name="FPGA_TOP_U/S_fifo64_read_data[35]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[34]" original_name="FPGA_TOP_U/S_fifo64_read_data[34]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[33]" original_name="FPGA_TOP_U/S_fifo64_read_data[33]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[32]" original_name="FPGA_TOP_U/S_fifo64_read_data[32]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[31]" original_name="FPGA_TOP_U/S_fifo64_read_data[31]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[30]" original_name="FPGA_TOP_U/S_fifo64_read_data[30]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[29]" original_name="FPGA_TOP_U/S_fifo64_read_data[29]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[28]" original_name="FPGA_TOP_U/S_fifo64_read_data[28]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[27]" original_name="FPGA_TOP_U/S_fifo64_read_data[27]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[26]" original_name="FPGA_TOP_U/S_fifo64_read_data[26]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[25]" original_name="FPGA_TOP_U/S_fifo64_read_data[25]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[24]" original_name="FPGA_TOP_U/S_fifo64_read_data[24]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[23]" original_name="FPGA_TOP_U/S_fifo64_read_data[23]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[22]" original_name="FPGA_TOP_U/S_fifo64_read_data[22]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[21]" original_name="FPGA_TOP_U/S_fifo64_read_data[21]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[20]" original_name="FPGA_TOP_U/S_fifo64_read_data[20]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[19]" original_name="FPGA_TOP_U/S_fifo64_read_data[19]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[18]" original_name="FPGA_TOP_U/S_fifo64_read_data[18]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[17]" original_name="FPGA_TOP_U/S_fifo64_read_data[17]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[16]" original_name="FPGA_TOP_U/S_fifo64_read_data[16]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[15]" original_name="FPGA_TOP_U/S_fifo64_read_data[15]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[14]" original_name="FPGA_TOP_U/S_fifo64_read_data[14]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[13]" original_name="FPGA_TOP_U/S_fifo64_read_data[13]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[12]" original_name="FPGA_TOP_U/S_fifo64_read_data[12]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[11]" original_name="FPGA_TOP_U/S_fifo64_read_data[11]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[10]" original_name="FPGA_TOP_U/S_fifo64_read_data[10]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[9]" original_name="FPGA_TOP_U/S_fifo64_read_data[9]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[8]" original_name="FPGA_TOP_U/S_fifo64_read_data[8]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[7]" original_name="FPGA_TOP_U/S_fifo64_read_data[7]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[6]" original_name="FPGA_TOP_U/S_fifo64_read_data[6]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[5]" original_name="FPGA_TOP_U/S_fifo64_read_data[5]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[4]" original_name="FPGA_TOP_U/S_fifo64_read_data[4]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[3]" original_name="FPGA_TOP_U/S_fifo64_read_data[3]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[2]" original_name="FPGA_TOP_U/S_fifo64_read_data[2]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[1]" original_name="FPGA_TOP_U/S_fifo64_read_data[1]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[0]" original_name="FPGA_TOP_U/S_fifo64_read_data[0]" synchronizable="true" color="#00ff00"/>
+            </bus>
+            <net name="FPGA_TOP_U/S_fifo64_read_data_en" original_name="FPGA_TOP_U/S_fifo64_read_data_en" synchronizable="true" color="#00ff00"/>
+            <net name="FPGA_TOP_U/S_fifo64_read_en" original_name="FPGA_TOP_U/S_fifo64_read_en" synchronizable="true" color="#00ff00"/>
+            <bus name="FPGA_TOP_U/S_trig_restart[1:0]" original_name="FPGA_TOP_U/S_trig_restart[1:0]" bus_radix="0" synchronizable="true" color="#00ff00" order="2">
+                <net_in_bus name="[1]" original_name="FPGA_TOP_U/S_trig_restart[1]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[0]" original_name="FPGA_TOP_U/S_trig_restart[0]" synchronizable="true" color="#00ff00"/>
+            </bus>
+        </watcher_nodes>
+        <trigger_config/>
+    </instance>
+    <instance name="auto_created_cwc2">
+        <watcher_nodes>
+            <bus name="FPGA_TOP_U/ADC_Interface_U/S_RX_FRAME[3:0]" original_name="FPGA_TOP_U/ADC_Interface_U/S_RX_FRAME[3:0]" bus_radix="0" synchronizable="true" color="#00ff00" order="2">
+                <net_in_bus name="[3]" original_name="FPGA_TOP_U/ADC_Interface_U/S_RX_FRAME[3]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[2]" original_name="FPGA_TOP_U/ADC_Interface_U/S_RX_FRAME[2]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[1]" original_name="FPGA_TOP_U/ADC_Interface_U/S_RX_FRAME[1]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[0]" original_name="FPGA_TOP_U/ADC_Interface_U/S_RX_FRAME[0]" synchronizable="true" color="#00ff00"/>
+            </bus>
+            <bus name="FPGA_TOP_U/ADC_Interface_U/S_RX_FRAME_6bit[5:0]" original_name="FPGA_TOP_U/ADC_Interface_U/S_RX_FRAME_6bit[5:0]" bus_radix="0" synchronizable="true" color="#00ff00" order="2">
+                <net_in_bus name="[5]" original_name="FPGA_TOP_U/ADC_Interface_U/S_RX_FRAME_6bit[5]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[4]" original_name="FPGA_TOP_U/ADC_Interface_U/S_RX_FRAME_6bit[4]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[3]" original_name="FPGA_TOP_U/ADC_Interface_U/S_RX_FRAME_6bit[3]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[2]" original_name="FPGA_TOP_U/ADC_Interface_U/S_RX_FRAME_6bit[2]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[1]" original_name="FPGA_TOP_U/ADC_Interface_U/S_RX_FRAME_6bit[1]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[0]" original_name="FPGA_TOP_U/ADC_Interface_U/S_RX_FRAME_6bit[0]" synchronizable="true" color="#00ff00"/>
+            </bus>
+            <net name="FPGA_TOP_U/ADC_Interface_U/S_capture_en" original_name="FPGA_TOP_U/ADC_Interface_U/S_capture_en" synchronizable="true" color="#00ff00"/>
+            <net name="FPGA_TOP_U/ADC_Interface_U/S_fifo0_write_en" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo0_write_en" synchronizable="true" color="#00ff00"/>
+            <net name="FPGA_TOP_U/ADC_Interface_U/S_fifo1_write_en" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo1_write_en" synchronizable="true" color="#00ff00"/>
+            <bus name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_i[15:0]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_i[15:0]" bus_radix="2" synchronizable="true" color="#00ff00" order="2">
+                <net_in_bus name="[15]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_i[15]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[14]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_i[14]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[13]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_i[13]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[12]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_i[12]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[11]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_i[11]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[10]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_i[10]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[9]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_i[9]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[8]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_i[8]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[7]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_i[7]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[6]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_i[6]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[5]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_i[5]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[4]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_i[4]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[3]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_i[3]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[2]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_i[2]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[1]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_i[1]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[0]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_i[0]" synchronizable="true" color="#00ff00"/>
+            </bus>
+            <group name="new_group" original_name="new_group" bus_radix="4" color="#00ff00">
+                <net_in_group name="[11]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_i[11]" color="#00ff00"/>
+                <net_in_group name="[10]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_i[10]" color="#00ff00"/>
+                <net_in_group name="[9]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_i[9]" color="#00ff00"/>
+                <net_in_group name="[8]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_i[8]" color="#00ff00"/>
+                <net_in_group name="[7]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_i[7]" color="#00ff00"/>
+                <net_in_group name="[6]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_i[6]" color="#00ff00"/>
+                <net_in_group name="[5]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_i[5]" color="#00ff00"/>
+                <net_in_group name="[4]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_i[4]" color="#00ff00"/>
+                <net_in_group name="[3]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_i[3]" color="#00ff00"/>
+                <net_in_group name="[2]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_i[2]" color="#00ff00"/>
+                <net_in_group name="[1]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_i[1]" color="#00ff00"/>
+                <net_in_group name="[0]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_i[0]" color="#00ff00"/>
+            </group>
+            <bus name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_q[15:0]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_q[15:0]" bus_radix="0" synchronizable="true" color="#00ff00" order="2">
+                <net_in_bus name="[15]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_q[15]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[14]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_q[14]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[13]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_q[13]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[12]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_q[12]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[11]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_q[11]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[10]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_q[10]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[9]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_q[9]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[8]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_q[8]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[7]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_q[7]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[6]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_q[6]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[5]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_q[5]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[4]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_q[4]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[3]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_q[3]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[2]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_q[2]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[1]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_q[1]" synchronizable="true" color="#00ff00"/>
+                <net_in_bus name="[0]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_q[0]" synchronizable="true" color="#00ff00"/>
+            </bus>
+            <group name="new_group" original_name="new_group" bus_radix="2" color="#00ff00">
+                <net_in_group name="[11]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_q[11]" color="#00ff00"/>
+                <net_in_group name="[10]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_q[10]" color="#00ff00"/>
+                <net_in_group name="[9]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_q[9]" color="#00ff00"/>
+                <net_in_group name="[8]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_q[8]" color="#00ff00"/>
+                <net_in_group name="[7]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_q[7]" color="#00ff00"/>
+                <net_in_group name="[6]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_q[6]" color="#00ff00"/>
+                <net_in_group name="[5]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_q[5]" color="#00ff00"/>
+                <net_in_group name="[4]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_q[4]" color="#00ff00"/>
+                <net_in_group name="[3]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_q[3]" color="#00ff00"/>
+                <net_in_group name="[2]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_q[2]" color="#00ff00"/>
+                <net_in_group name="[1]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_q[1]" color="#00ff00"/>
+                <net_in_group name="[0]" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_data_q[0]" color="#00ff00"/>
+            </group>
+            <net name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_en" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_en" synchronizable="true" color="#00ff00"/>
+            <net name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_en_tmp" original_name="FPGA_TOP_U/ADC_Interface_U/S_fifo_write_en_tmp" synchronizable="true" color="#00ff00"/>
+        </watcher_nodes>
+        <trigger_config/>
+    </instance>
+</cwc_data>

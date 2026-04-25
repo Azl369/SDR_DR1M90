@@ -1,0 +1,11 @@
+`define ChipWatcher_1_P0_Available
+`define ChipWatcher_1_P10_Available
+`define ChipWatcher_1_P1_Available
+`define ChipWatcher_1_P2_Available
+`define ChipWatcher_1_P3_Available
+`define ChipWatcher_1_P4_Available
+`define ChipWatcher_1_P5_Available
+`define ChipWatcher_1_P6_Available
+`define ChipWatcher_1_P7_Available
+`define ChipWatcher_1_P8_Available
+`define ChipWatcher_1_P9_Available

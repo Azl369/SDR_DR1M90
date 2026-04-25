@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PackProject Version="110">
+    <ProjectName Name="axilite2avalonmm" Path="E:/internal/dixinadc/project/axilite2avalon/axilite2avalonmm" Step="0"/>
+    <CompFile Filename="Component.xml"/>
+    <Dependency Filename="Dependency.tcl"/>
+    <Layout Filename="Layout.tcl"/>
+    <AbstractionInfo Count="1">
+        <Library Name="AXI4MM_rtl" Path="D:/Anlogic/ip/interface/AXI4_v1_0/AXI4MM_rtl.xml"/>
+    </AbstractionInfo>
+    <Filesets Path="E:/internal/dixinadc/project/axilite2avalon/axilite2avalonmm">
+        <Fileset Name="axilite2avalonmm_files"/>
+    </Filesets>
+    <Ports>
+        <Port Name="s_axi_aclk" Width=""/>
+        <Port Name="s_axi_aresetn" Width=""/>
+        <Port Name="s_axi_awid" Width="4"/>
+        <Port Name="s_axi_awaddr" Width="10"/>
+        <Port Name="s_axi_awlen" Width="8"/>
+        <Port Name="s_axi_awsize" Width="3"/>
+        <Port Name="s_axi_awburst" Width="2"/>
+        <Port Name="s_axi_awvalid" Width=""/>
+        <Port Name="s_axi_awready" Width=""/>
+        <Port Name="s_axi_wdata" Width="32"/>
+        <Port Name="s_axi_wstrb" Width="4"/>
+        <Port Name="s_axi_wlast" Width=""/>
+        <Port Name="s_axi_wvalid" Width=""/>
+        <Port Name="s_axi_wready" Width=""/>
+        <Port Name="s_axi_bid" Width="4"/>
+        <Port Name="s_axi_bresp" Width="2"/>
+        <Port Name="s_axi_bvalid" Width=""/>
+        <Port Name="s_axi_bready" Width=""/>
+        <Port Name="s_axi_arid" Width="4"/>
+        <Port Name="s_axi_araddr" Width="10"/>
+        <Port Name="s_axi_arlen" Width="8"/>
+        <Port Name="s_axi_arsize" Width="3"/>
+        <Port Name="s_axi_arburst" Width="2"/>
+        <Port Name="s_axi_arvalid" Width=""/>
+        <Port Name="s_axi_arready" Width=""/>
+        <Port Name="s_axi_rid" Width="4"/>
+        <Port Name="s_axi_rdata" Width="32"/>
+        <Port Name="s_axi_rresp" Width="2"/>
+        <Port Name="s_axi_rlast" Width=""/>
+        <Port Name="s_axi_rvalid" Width=""/>
+        <Port Name="s_axi_rready" Width=""/>
+        <Port Name="avm_address" Width="10"/>
+        <Port Name="avm_write" Width=""/>
+        <Port Name="avm_read" Width=""/>
+        <Port Name="avm_byteenable" Width="4"/>
+        <Port Name="avm_writedata" Width="32"/>
+        <Port Name="avm_readdata" Width="32"/>
+        <Port Name="avm_resp" Width="2"/>
+        <Port Name="avm_readdatavalid" Width=""/>
+        <Port Name="avm_burstcount" Width="1"/>
+        <Port Name="avm_beginbursttransfer" Width=""/>
+        <Port Name="avm_writeresponsevalid" Width=""/>
+        <Port Name="avm_waitrequest" Width=""/>
+    </Ports>
+</PackProject>

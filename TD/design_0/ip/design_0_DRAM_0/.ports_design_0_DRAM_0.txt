@@ -1,0 +1,10 @@
+di; 1
+waddr; 1
+raddr; 1
+wclk; 1
+we; 1
+rclk; 0
+rrst; 0
+rce; 0
+rdoq; 0
+rdo; 1

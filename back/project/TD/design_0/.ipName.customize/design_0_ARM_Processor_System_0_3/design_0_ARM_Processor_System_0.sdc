@@ -1,0 +1,6 @@
+set_ip_property GBE0_TXCLK_FREQ  2.5 [get_cells {ARM_Processor_System_4bef71d81efc_Inst/DR1_PHY_PROCESSOR_SYSTEM_Inst}]
+set_ip_property IOPLL_400M_FREQ 400 [get_cells {ARM_Processor_System_4bef71d81efc_Inst/DR1_PHY_PROCESSOR_SYSTEM_Inst}] 
+set_ip_property P2F_CLK0_DIV 8 [get_cells {ARM_Processor_System_4bef71d81efc_Inst/DR1_PHY_PROCESSOR_SYSTEM_Inst}]
+set_ip_property P2F_CLK1_DIV 3 [get_cells {ARM_Processor_System_4bef71d81efc_Inst/DR1_PHY_PROCESSOR_SYSTEM_Inst}]
+set_ip_property P2F_CLK2_DIV 20 [get_cells {ARM_Processor_System_4bef71d81efc_Inst/DR1_PHY_PROCESSOR_SYSTEM_Inst}]
+set_ip_property P2F_CLK3_DIV 10 [get_cells {ARM_Processor_System_4bef71d81efc_Inst/DR1_PHY_PROCESSOR_SYSTEM_Inst}]

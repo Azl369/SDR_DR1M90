@@ -1,0 +1,61 @@
+standard
+***Report Model: FPGA_Z7020_TOP_PIN Device: DR1M90GEG484***
+
+IO Statistics
+#IO                        24
+  #input                    2
+  #output                  18
+  #inout                    4
+
+Gate Statistics
+#Basic gates              408
+  #and                     12
+  #nand                     0
+  #or                       4
+  #nor                      0
+  #xor                      0
+  #xnor                     0
+  #buf                      0
+  #not                     28
+  #bufif1                   2
+  #MX21                    42
+  #FADD                     0
+  #DFF                    320
+  #LATCH                    0
+#MACRO_ADD                 18
+#MACRO_EQ                  17
+#MACRO_MUX                 86
+#MACRO_OTHERS              21
+
+Report Hierarchy Area:
++----------------------------------------------------------------------------------------------------------+
+|Instance                                       |Module                            |gates  |seq    |macros |
++----------------------------------------------------------------------------------------------------------+
+|top                                            |FPGA_Z7020_TOP_PIN                |88     |320    |56     |
+|  CPU_ARM                                      |design_0_wrapper                  |27     |42     |11     |
+|    design_0                                   |design_0                          |27     |42     |11     |
+|      ARM_Processor_System_0                   |design_0_ARM_Processor_System_0   |0      |0      |0      |
+|        ARM_Processor_System_4bef71d81efc_Inst |ARM_Processor_System_4bef71d81efc |0      |0      |0      |
+|      PLL_0                                    |design_0_PLL_0                    |0      |0      |1      |
+|        dr1_phy_pll_63064c9f2a60_Inst          |dr1_phy_pll_63064c9f2a60          |0      |0      |0      |
+|      Processor_System_Reset_0                 |design_0_Processor_System_Reset_0 |23     |42     |6      |
+|        proc_sys_reset_a51ad0454263_Inst       |proc_sys_reset_a51ad0454263       |23     |42     |6      |
+|          u_low_per_fun                        |low_per_fun_a51ad0454263          |14     |26     |0      |
+|          u_sequence                           |sequence_psr_a51ad0454263         |8      |15     |6      |
+|            u_upcnt_n                          |upcnt_n_a51ad0454263              |1      |6      |1      |
+|  FPGA_TOP_U                                   |FPGA_TOP                          |59     |258    |43     |
+|    ADC_Interface_U                            |ADC_Interface                     |1      |97     |3      |
+|      FIFO_50_U1                               |DR1FIFO_50                        |0      |0      |1      |
+|        fifo_ddfbd3b28dad_Inst                 |fifo_ddfbd3b28dad                 |0      |0      |1      |
+|      FIFO_64_U1                               |FIFO64                            |0      |0      |1      |
+|        fifo_68aca6abbd78_Inst                 |fifo_68aca6abbd78                 |0      |0      |1      |
+|    DAC_Interface_U                            |DAC_Interface                     |18     |52     |15     |
+|      FIFO_50_U0                               |DR1FIFO_50                        |0      |0      |1      |
+|        fifo_ddfbd3b28dad_Inst                 |fifo_ddfbd3b28dad                 |0      |0      |1      |
+|      FIFO_50_U1                               |DR1FIFO_50                        |0      |0      |1      |
+|        fifo_ddfbd3b28dad_Inst                 |fifo_ddfbd3b28dad                 |0      |0      |1      |
+|      u_fb_clk_en                              |cdc_level_sync                    |0      |5      |0      |
+|    FPGA_Reg_U                                 |FPGA_Reg                          |38     |109    |22     |
+|    SYS_CLK_U                                  |PLLF9F0D0P0_0                     |0      |0      |1      |
+|      dr1_phy_pll_5fae269c6054_Inst            |dr1_phy_pll_5fae269c6054          |0      |0      |0      |
++----------------------------------------------------------------------------------------------------------+

@@ -1,0 +1,8 @@
+`define Master_AXI_GP0_Interface_4bef71d81efc
+`define Slave_AXI_HP0_Interface_4bef71d81efc
+`define SPI0_Available_4bef71d81efc
+`define SPI1_Available_4bef71d81efc
+`define Timer0_Available_4bef71d81efc
+`define p2f_clk1_Dot_Enable_4bef71d81efc
+`define p2f_clk2_Dot_Enable_4bef71d81efc
+`define p2f_clk3_Dot_Enable_4bef71d81efc

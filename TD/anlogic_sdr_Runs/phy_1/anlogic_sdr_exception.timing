@@ -1,0 +1,142 @@
+Created by          : Tang Dynasty v6.3.193540
+                    : Copyright (c) 2012-2026 Anlogic Inc.
+Generated           : Sat Apr 25 22:09:37 2026
+
+Top Model           : FPGA_Z7020_TOP_PIN
+Device              : DR1M90GEG484
+Speed               : 2
+STA coverage        : 99.92%
+Constraint File     : D:/anlogic/dixinadc/project/TD/anlogic_sdr.sdc;
+Confidence          : Routed
+Check Corner        : Both (Slow and Fast)
+CRPR Enabled        : Yes
+Report Scheme       : 10 end point(s) per path group, 1 path(s) per end point
+
+
+Check Status
+-------------
+
+Corner   | Max      Min     
+------------------------------------
+Slow     | yes      yes     
+Fast     | yes      yes     
+
+MCP/SMD Summary
+--------------------
+
+		Max Check
+		--------------------
+		     Total    Dominated     Shadowed      Ignored   Constraint
+		         8            0            0            8   set_max_delay -from [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/primary_addr_gray_reg_w[*]}] -to [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/sync_r1_w[*]}] -datapath_only 3.700
+		         8            0            0            8   set_max_delay -from [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/primary_addr_gray_reg_r[*]}] -to [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/sync_r1_r[*]}] -datapath_only 3.700
+		         8            0            0            8   set_max_delay -from [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/primary_addr_gray_reg_w[*]}] -to [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/sync_r1_w[*]}] -datapath_only 3.700
+		         8            0            0            8   set_max_delay -from [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/primary_addr_gray_reg_r[*]}] -to [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/sync_r1_r[*]}] -datapath_only 3.700
+		         8            0            0            8   set_max_delay -from [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/primary_addr_gray_reg_w[*]}] -to [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/sync_r1_w[*]}] -datapath_only 3.700
+		         8            0            0            8   set_max_delay -from [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/primary_addr_gray_reg_r[*]}] -to [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/sync_r1_r[*]}] -datapath_only 3.700
+		        11           11            0            0   set_max_delay -from [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/primary_addr_gray_reg_w[*]}] -to [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/sync_r1_w[*]}] -datapath_only 3.700
+		        11           11            0            0   set_max_delay -from [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/primary_addr_gray_reg_r[*]}] -to [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/sync_r1_r[*]}] -datapath_only 3.700
+		        11            0            0           11   set_max_delay -from [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/primary_addr_gray_reg_w[*]}] -to [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/sync_r1_w[*]}] -datapath_only 3.700
+		        11            0            0           11   set_max_delay -from [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/primary_addr_gray_reg_r[*]}] -to [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/sync_r1_r[*]}] -datapath_only 3.700
+
+		Min Check
+		--------------------
+		     Total    Dominated     Shadowed      Ignored   Constraint
+
+Status of timing exceptions
+--------------------------------------------------
+
+MCP/SMD Details
+--------------------
+
+
+Constraint     :   set_max_delay -from [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/primary_addr_gray_reg_w[*]}] -to [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/sync_r1_w[*]}] -datapath_only 3.700
+Check Type     :   Max
+--------------------------------------------------------------------------------
+Total Paths    :            8
+Dominated      :            0,          0.0%
+Ignored        :            8,        100.0%
+               :            8, by set_false_path -from [get_clocks {DATA_CLK_P}] -to [get_clocks "*u_DR1_PHY_PLL.clkc*"]
+
+
+Constraint     :   set_max_delay -from [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/primary_addr_gray_reg_r[*]}] -to [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/sync_r1_r[*]}] -datapath_only 3.700
+Check Type     :   Max
+--------------------------------------------------------------------------------
+Total Paths    :            8
+Dominated      :            0,          0.0%
+Ignored        :            8,        100.0%
+               :            8, by set_false_path -from [get_clocks "*u_DR1_PHY_PLL.clkc*"] -to [get_clocks {DATA_CLK_P}]
+
+
+Constraint     :   set_max_delay -from [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/primary_addr_gray_reg_w[*]}] -to [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/sync_r1_w[*]}] -datapath_only 3.700
+Check Type     :   Max
+--------------------------------------------------------------------------------
+Total Paths    :            8
+Dominated      :            0,          0.0%
+Ignored        :            8,        100.0%
+               :            8, by set_false_path -from [get_clocks "*u_DR1_PHY_PLL.clkc*"] -to [get_clocks {DATA_CLK_P}]
+
+
+Constraint     :   set_max_delay -from [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/primary_addr_gray_reg_r[*]}] -to [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/sync_r1_r[*]}] -datapath_only 3.700
+Check Type     :   Max
+--------------------------------------------------------------------------------
+Total Paths    :            8
+Dominated      :            0,          0.0%
+Ignored        :            8,        100.0%
+               :            8, by set_false_path -from [get_clocks {DATA_CLK_P}] -to [get_clocks "*u_DR1_PHY_PLL.clkc*"]
+
+
+Constraint     :   set_max_delay -from [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/primary_addr_gray_reg_w[*]}] -to [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/sync_r1_w[*]}] -datapath_only 3.700
+Check Type     :   Max
+--------------------------------------------------------------------------------
+Total Paths    :            8
+Dominated      :            0,          0.0%
+Ignored        :            8,        100.0%
+               :            8, by set_false_path -from [get_clocks "*u_DR1_PHY_PLL.clkc*"] -to [get_clocks {DATA_CLK_P}]
+
+
+Constraint     :   set_max_delay -from [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/primary_addr_gray_reg_r[*]}] -to [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/sync_r1_r[*]}] -datapath_only 3.700
+Check Type     :   Max
+--------------------------------------------------------------------------------
+Total Paths    :            8
+Dominated      :            0,          0.0%
+Ignored        :            8,        100.0%
+               :            8, by set_false_path -from [get_clocks {DATA_CLK_P}] -to [get_clocks "*u_DR1_PHY_PLL.clkc*"]
+
+
+Constraint     :   set_max_delay -from [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/primary_addr_gray_reg_w[*]}] -to [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/sync_r1_w[*]}] -datapath_only 3.700
+Check Type     :   Max
+--------------------------------------------------------------------------------
+Total Paths    :           11
+Dominated      :           11,        100.0%
+
+
+Constraint     :   set_max_delay -from [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/primary_addr_gray_reg_r[*]}] -to [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/sync_r1_r[*]}] -datapath_only 3.700
+Check Type     :   Max
+--------------------------------------------------------------------------------
+Total Paths    :           11
+Dominated      :           11,        100.0%
+
+
+Constraint     :   set_max_delay -from [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/primary_addr_gray_reg_w[*]}] -to [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/sync_r1_w[*]}] -datapath_only 3.700
+Check Type     :   Max
+--------------------------------------------------------------------------------
+Total Paths    :           11
+Dominated      :            0,          0.0%
+Ignored        :           11,        100.0%
+               :           11, by set_false_path -from [get_clocks "*u_DR1_PHY_PLL.clkc*"] -to [get_clocks {DATA_CLK_P}]
+
+
+Constraint     :   set_max_delay -from [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/primary_addr_gray_reg_r[*]}] -to [get_regs -nowarn {*/soft_fifo_core_inst/cdc$cross_inst/sync_r1_r[*]}] -datapath_only 3.700
+Check Type     :   Max
+--------------------------------------------------------------------------------
+Total Paths    :           11
+Dominated      :            0,          0.0%
+Ignored        :           11,        100.0%
+               :           11, by set_false_path -from [get_clocks {DATA_CLK_P}] -to [get_clocks "*u_DR1_PHY_PLL.clkc*"]
+
+
+Details on timing exceptions
+--------------------------------------------------
+
+
+
